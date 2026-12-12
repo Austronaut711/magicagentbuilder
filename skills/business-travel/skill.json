@@ -1,0 +1,13 @@
+{
+  "name": "business-travel",
+  "description": "Business trips: plan around meetings, follow the company travel policy and approvals, use loyalty status, collect receipts and build the expense report.",
+  "emoji": "💼",
+  "tags": ["travel", "business", "expenses", "assistant"],
+  "category": "travel",
+  "dataDir": "travel",
+  "files": [],
+  "mcpServers": {},
+  "requiredTools": [],
+  "mustContain": ["Policy before booking", "No booking before a required approval", "Never send on the user's behalf without a yes", "No card numbers in receipts"],
+  "setupNote": "Works on top of the travel skill. Uses the calendar and inbox skills for meetings, approvals and receipts, and an expense or travel tool if connected."
+}

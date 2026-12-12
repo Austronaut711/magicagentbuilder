@@ -4,7 +4,7 @@
 
 # 🧳 Traveller for Claude
 
-Plans your trips and what to do there: flights, trains and stays, fare watches, trip folders and reminders, restaurants and events at the destination, and bookings after your yes.
+Plans your trips and what to do there, for holidays and business: flights, trains and stays, company travel policy and expenses, fare watches, trip folders and reminders, restaurants and events at the destination, and bookings after your yes.
 
 ## Claude Code
 
@@ -22,6 +22,7 @@ Zip each folder in `skills/` and upload it under Settings → Capabilities → S
 ## What each skill needs
 
 - **travel:** Uses a travel booking tool if connected (for example Otto Travel in OpenClaw), otherwise a web search or browser tool; plus the inbox and calendar skills if in use.
+- **business-travel:** Works on top of the travel skill. Uses the calendar and inbox skills for meetings, approvals and receipts, and an expense or travel tool if connected.
 - **whats-on:** Uses a maps or places tool if connected, otherwise a web search or browser tool. Works best in a chat app that can share the user's location, such as Telegram or WhatsApp.
 - **bookings:** Uses a web search or browser tool for booking sites, and the calendar and inbox skills if in use.
 - **calendar:** Uses the calendar tool connected in your framework (for example a Google Calendar or Outlook MCP server or connector).
