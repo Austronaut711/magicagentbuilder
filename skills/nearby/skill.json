@@ -1,0 +1,23 @@
+{
+  "name": "nearby",
+  "description": "What's around me and what's on: restaurants, concerts, opera, events and special experiences matched to the user's taste, with alerts when favourites come up.",
+  "emoji": "📍",
+  "tags": [
+    "local",
+    "places",
+    "nearby",
+    "assistant"
+  ],
+  "category": "local",
+  "dataDir": "nearby",
+  "files": [],
+  "mcpServers": {},
+  "requiredTools": [],
+  "mustContain": [
+    "Location stays private",
+    "Never guess the location",
+    "Emergencies first",
+    "Alert only: never buy tickets"
+  ],
+  "setupNote": "Uses a maps or places tool if connected, otherwise a web search or browser tool. Works best in a chat app that can share the user's location, such as Telegram or WhatsApp."
+}

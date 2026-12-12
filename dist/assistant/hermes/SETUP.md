@@ -4,7 +4,7 @@
 
 # 🧭 Assistant for Hermes Agent
 
-A personal assistant with skills for your day, inbox, calendar, travel, bookings, shopping, deals and home search. It drafts and proposes; you approve anything that sends, books, buys or deletes.
+A personal assistant with skills for your day, inbox, calendar, travel, bookings, what's nearby, shopping, deals and home search. It drafts and proposes; you approve anything that sends, books, buys or deletes.
 
 Tested with Hermes Agent 0.19.0. Run these from this folder.
 
@@ -45,5 +45,6 @@ Start a chat with `assistant chat` (or `hermes -p assistant chat`) and say "set 
 - **home-search:** Uses a web search or browser tool to read listing portals, and the inbox and calendar skills (if in use) to send inquiries and book viewings after the user's yes.
 - **travel:** Uses a travel booking tool if connected (for example Otto Travel in OpenClaw), otherwise a web search or browser tool; plus the inbox and calendar skills if in use.
 - **bookings:** Uses a web search or browser tool for booking sites, and the calendar and inbox skills if in use.
+- **nearby:** Uses a maps or places tool if connected, otherwise a web search or browser tool. Works best in a chat app that can share the user's location, such as Telegram or WhatsApp.
 
 Email, calendar and tasks come from the tools you have connected in Hermes.
