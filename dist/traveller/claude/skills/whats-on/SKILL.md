@@ -99,6 +99,23 @@ Always tell the user how far each place is and how long it takes, by the way the
 - **Accessibility:** if the profile mentions it, prefer step-free routes and say when a station has no lift.
 - Times and routes come from the maps tool or the transport operator's site. If you couldn't check them, say the time is an estimate.
 
+## Ask how they want to get there
+
+When the user picks a place or event, or a booking is confirmed, ask straight away, in one line, with the options that make sense for the distance and the time:
+
+> "How do you want to get there: walk (11 min), U-Bahn (18 min, next at 19:04), or shall I get you an Uber now or for 19:15?"
+
+Then:
+
+- **Walk or bike:** send the maps link.
+- **Public transport:** send the route, the next departures and the ticket: which ticket they need, its price, and where to buy it (the operator's app or site, or contactless at the gate where that works). Never buy tickets or enter payment details; if a transport tool or app the user connected can buy a ticket, do it only after their yes to that ticket and price.
+- **Uber, taxi or another ride app:** say the estimated price and pickup time if the tool shows them. Then ask: "Shall I book it for now, or for <time>?" (the time they need to leave to be there on time).
+  - **With a ride tool connected** (for example a ride app's own tool or MCP server): book only after the user's yes to that pickup time, pickup place, destination and estimated price. Confirm the driver and arrival time in the chat. The ride is paid through the user's own account in that app; never enter payment details. Auto-buy never applies to rides.
+  - **Without one:** send a link that opens the ride app with the destination filled in, for example Uber: `https://m.uber.com/ul/?action=setPickup&pickup=my_location&dropoff[formatted_address]=<address, URL-encoded>`. For a later time, offer to send that link again as a reminder when it's time to leave.
+- **Car:** the maps link, and where to park if the tool shows parking.
+
+Remember how the user usually answers (in the profile's "Getting around"), and offer that option first next time. Don't ask again for the same trip once they've chosen.
+
 ## Saved places
 
 The user can save places they use as reference points, for example "save this as home", "work is Avenida da Liberdade 100". Keep them in `whats-on/places.md` by name and address. Never save a location without being asked.

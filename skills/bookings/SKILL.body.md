@@ -25,7 +25,7 @@ Read `profile.md` and `bookings/profile.md`. Ask only for what's missing: what, 
 1. **Find places** that fit: the user's regular places first (from the profile), then others nearby that match their preferences (cuisine, price, accessibility, distance).
 2. **Find slots** that fit the calendar and the profile's preferred times. Allow travel time from the previous calendar entry.
 3. **Propose** up to three options, one line each: place, date and time, distance, price level or cost, cancellation terms. Recommend one. Ask: "Shall I book it?"
-4. **On yes:** book with the user's name and contact from `profile.md`, and only the details the form needs (party size, service, a note the user approved). Then confirm in one line, add it to the calendar if in use, and log it in `bookings/upcoming.md`.
+4. **On yes:** book with the user's name and contact from `profile.md`, and only the details the form needs (party size, service, a note the user approved). Then confirm in one line, add it to the calendar if in use, and log it in `bookings/upcoming.md`. If the what's-on skill is in use, ask how they want to get there and follow its "Ask how they want to get there".
 
 ## Table watch
 
