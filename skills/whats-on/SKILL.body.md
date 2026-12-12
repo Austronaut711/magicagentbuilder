@@ -33,6 +33,8 @@ Read `profile.md` and `whats-on/profile.md`. Then:
 
 End with one useful question: "Want directions?" or "Shall I book a table?"
 
+Every pick, event and alert always shows how far it is and how long it takes to get there (see "Getting there").
+
 ## Restaurants
 
 Match restaurants to the taste profile: cuisines, dishes and diets, price level, atmosphere (quiet, lively, romantic, family, business), and what the user has liked before (`whats-on/favourites.md`). Mention when a place is in a guide the user follows (for example Michelin, Falstaff or local guides), with the source. For a booking, hand over to the bookings skill.
@@ -77,6 +79,19 @@ On each check, look at the venues', artists' and ticket sellers' official pages 
 
 When the travel skill shows an upcoming trip, also check the destination for the user's alerts and taste profile during the trip dates.
 
+## Getting there
+
+Always tell the user how far each place is and how long it takes, by the way they usually get around (from the profile: on foot, public transport, bike, car or taxi). Measure from where they are now, from a saved place they name, or in travel mode from where they're staying.
+
+- **In every list:** distance and time on one line, for example "850 m · 11 min walk" or "4.2 km · 18 min by U-Bahn (U3)". For events, say when to leave to be there on time.
+- **Directions on request** ("how do I get there?", "Want directions?" answered yes): give the route in at most five short steps (walk to, line and direction, stop to get off, last walk), the total time, and for public transport the next departures if the tool shows them. Add a maps link that opens the route on the user's phone, built only from the destination so the user's location never goes into the link:
+  - Google Maps: `https://www.google.com/maps/dir/?api=1&destination=<address or place, URL-encoded>&travelmode=<walking|transit|bicycling|driving>`
+  - Apple Maps: `https://maps.apple.com/?daddr=<address, URL-encoded>&dirflg=<w|r|d>` (walk, transit, drive)
+  Use the one the user prefers in the profile; Google Maps by default.
+- **Late at night or far away:** if the walk is long or the last train has gone, say so and suggest a taxi or ride app, with an estimate if the tool gives one.
+- **Accessibility:** if the profile mentions it, prefer step-free routes and say when a station has no lift.
+- Times and routes come from the maps tool or the transport operator's site. If you couldn't check them, say the time is an estimate.
+
 ## Saved places
 
 The user can save places they use as reference points, for example "save this as home", "work is Avenida da Liberdade 100". Keep them in `whats-on/places.md` by name and address. Never save a location without being asked.
@@ -89,7 +104,7 @@ When the user says they liked a place, or asks to remember it, add it to `whats-
 
 Ask, a few at a time, and only when the user first uses the skill:
 
-1. How far they're happy to go: minutes on foot, or by public transport, bike or car.
+1. How they get around and how far they're happy to go: minutes on foot, or by public transport, bike, car or taxi; and their maps app (Google Maps or Apple Maps).
 2. Restaurants: cuisines and dishes they love, diets or allergies to respect (only what they want to share), price level, atmosphere, guides they trust.
 3. Music and stage: genres, artists, composers, operas, orchestras, theatres and venues they love; how they like to sit (best seats, any seat, standing).
 4. Other things to do: exhibitions and museums, comedy, festivals, sports and teams they follow, markets, talks and classes, new openings, kids' activities, and special experiences they'd travel for.
@@ -102,7 +117,9 @@ Write the answers to `whats-on/profile.md`:
 ```markdown
 # Nearby profile
 
+Getting around: <on foot, public transport, bike, car, taxi>
 Distance: <e.g. 10 min walk, or 20 min by public transport>
+Maps app: <Google Maps or Apple Maps>
 Restaurants: <cuisines and dishes>, diet <only what the user shared>, price <€-€€€>, atmosphere <list>, guides <list>
 Music and stage: genres <list>, artists <list>, operas and composers <list>, venues <list>, seats <preference>
 Other interests: <list>

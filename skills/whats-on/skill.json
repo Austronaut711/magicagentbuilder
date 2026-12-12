@@ -18,7 +18,8 @@
     "Location stays private",
     "Never guess the location",
     "Emergencies first",
-    "Alert only: never buy tickets"
+    "Alert only: never buy tickets",
+    "the user's location never goes into the link"
   ],
   "setupNote": "Uses a maps or places tool if connected, otherwise a web search or browser tool. Works best in a chat app that can share the user's location, such as Telegram or WhatsApp."
 }

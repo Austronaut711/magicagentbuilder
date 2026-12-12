@@ -108,7 +108,7 @@ For each upcoming trip, remind the user when these come due:
 - **30 days:** travel insurance, vaccinations if the user asks about them (point to official health sources), any bookings still missing.
 - **7 days:** weather outlook, packing list, cancellation deadlines coming up.
 - **Check-in time:** online check-in opens.
-- **Day before:** a short brief: times, terminal or station, how to get there and from the airport at the other end, booking references, weather.
+- **Day before:** a short brief: times, terminal or station, how to get there and from the airport or station at the other end to where they're staying (route, time and cost by train, bus, taxi or transfer, with a maps link built from the destination address only), booking references, weather.
 - **Day of travel:** live status for each flight or train, checked a few hours before departure. Tell the user about delays, gate changes and cancellations at once.
 
 ## Disruptions
