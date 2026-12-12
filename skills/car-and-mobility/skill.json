@@ -1,0 +1,13 @@
+{
+  "name": "car-and-mobility",
+  "description": "Keep the car and getting around sorted: service and inspection dates, tyres, insurance, tolls and vignettes, parking, fuel and charging, rentals and passes.",
+  "emoji": "🚗",
+  "tags": ["car", "mobility", "ev", "parking", "assistant"],
+  "category": "mobility",
+  "dataDir": "mobility",
+  "files": [],
+  "mcpServers": {},
+  "requiredTools": [],
+  "mustContain": ["Nothing is paid or booked without a yes", "Legal deadlines from official sources", "Official sellers only", "No licence or ID numbers in files"],
+  "setupNote": "Uses a maps or places tool, or a web search or browser tool, for parking, fuel and charging; a parking, charging or rental app if connected; and calendar and travel skills if in use."
+}

@@ -4,7 +4,7 @@
 
 # 🧳 Traveller for OpenClaw
 
-Plans your trips and what to do there, for holidays and business: flights, trains and stays, company travel policy and expenses, fare watches, trip folders and reminders, restaurants and events at the destination, and bookings after your yes.
+Plans your trips and what to do there, for holidays and business: flights, trains and stays, company travel policy and expenses, fare watches, trip folders and reminders, restaurants and events at the destination, car trips, rentals and charging, and bookings after your yes.
 
 Tested with OpenClaw 2026.12.10. Run these from this folder.
 
@@ -26,6 +26,7 @@ openclaw skills install ./skills/whats-on --agent traveller
 openclaw skills install ./skills/bookings --agent traveller
 openclaw skills install ./skills/calendar --agent traveller
 openclaw skills install ./skills/inbox --agent traveller
+openclaw skills install ./skills/car-and-mobility --agent traveller
 openclaw skills check --agent traveller
 ```
 
@@ -39,5 +40,6 @@ Each skill should be listed under "Ready and visible to model". Then run `opencl
 - **bookings:** Uses a web search or browser tool for booking sites, and the calendar and inbox skills if in use.
 - **calendar:** Uses the calendar tool connected in your framework (for example a Google Calendar or Outlook MCP server or connector).
 - **inbox:** Uses the email tool connected in your framework (for example a Gmail or Outlook MCP server or connector).
+- **car-and-mobility:** Uses a maps or places tool, or a web search or browser tool, for parking, fuel and charging; a parking, charging or rental app if connected; and calendar and travel skills if in use.
 
 Email, calendar and tasks come from the tools you have connected in OpenClaw.

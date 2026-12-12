@@ -6,7 +6,7 @@ Pick an agent, pick your framework, and follow that framework's guide from top t
 
 | Agent | Id | What it does | Needs the AlfAI plugin |
 | --- | --- | --- | --- |
-| 🧭 Assistant | `assistant` | Your day, inbox, calendar, family, travel, bookings, what's on, shopping, deals, gifts, returns and home search | Yes |
+| 🧭 Assistant | `assistant` | Your day, inbox, calendar, family, travel, car and mobility, bookings, what's on, shopping, deals, gifts, returns and home search | Yes |
 | 🛒 Shopper | `shopper` | Shopping, deal hunting, gifts, returns and refunds at certified shops | Yes |
 | 🏠 Home Finder | `home-finder` | Finding a flat or house to rent or buy | No |
 | 🧳 Traveller | `traveller` | Trips and what to do there: journeys, stays, fare watches, restaurants and events at the destination | No |

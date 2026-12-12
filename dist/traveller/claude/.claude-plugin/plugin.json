@@ -2,7 +2,7 @@
   "name": "traveller",
   "displayName": "Traveller",
   "version": "0.1.0",
-  "description": "Plans your trips and what to do there, for holidays and business: flights, trains and stays, company travel policy and expenses, fare watches, trip folders and reminders, restaurants and events at the destination, and bookings after your yes.",
+  "description": "Plans your trips and what to do there, for holidays and business: flights, trains and stays, company travel policy and expenses, fare watches, trip folders and reminders, restaurants and events at the destination, car trips, rentals and charging, and bookings after your yes.",
   "author": {
     "name": "Magic Agent Builder"
   },
@@ -23,6 +23,10 @@
     "calendar",
     "scheduling",
     "email",
-    "triage"
+    "triage",
+    "car",
+    "mobility",
+    "ev",
+    "parking"
   ]
 }

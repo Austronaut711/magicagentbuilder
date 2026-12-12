@@ -8,7 +8,7 @@
     {
       "name": "assistant",
       "source": "./dist/assistant/claude",
-      "description": "A personal assistant with skills for your day, inbox, calendar, family, travel, bookings, what's on, shopping, deals, gifts, returns, your trusted circle of friends and home search. It drafts and proposes; you approve anything that sends, books, buys or deletes."
+      "description": "A personal assistant with skills for your day, inbox, calendar, family, travel, car and mobility, bookings, what's on, shopping, deals, gifts, returns, your trusted circle of friends and home search. It drafts and proposes; you approve anything that sends, books, buys or deletes."
     },
     {
       "name": "circle",
@@ -28,7 +28,7 @@
     {
       "name": "traveller",
       "source": "./dist/traveller/claude",
-      "description": "Plans your trips and what to do there, for holidays and business: flights, trains and stays, company travel policy and expenses, fare watches, trip folders and reminders, restaurants and events at the destination, and bookings after your yes."
+      "description": "Plans your trips and what to do there, for holidays and business: flights, trains and stays, company travel policy and expenses, fare watches, trip folders and reminders, restaurants and events at the destination, car trips, rentals and charging, and bookings after your yes."
     }
   ]
 }

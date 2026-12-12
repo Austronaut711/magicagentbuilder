@@ -4,7 +4,7 @@
 
 # 🧳 Traveller for Claude
 
-Plans your trips and what to do there, for holidays and business: flights, trains and stays, company travel policy and expenses, fare watches, trip folders and reminders, restaurants and events at the destination, and bookings after your yes.
+Plans your trips and what to do there, for holidays and business: flights, trains and stays, company travel policy and expenses, fare watches, trip folders and reminders, restaurants and events at the destination, car trips, rentals and charging, and bookings after your yes.
 
 ## Claude Code
 
@@ -27,3 +27,4 @@ Zip each folder in `skills/` and upload it under Settings → Capabilities → S
 - **bookings:** Uses a web search or browser tool for booking sites, and the calendar and inbox skills if in use.
 - **calendar:** Uses the calendar tool connected in your framework (for example a Google Calendar or Outlook MCP server or connector).
 - **inbox:** Uses the email tool connected in your framework (for example a Gmail or Outlook MCP server or connector).
+- **car-and-mobility:** Uses a maps or places tool, or a web search or browser tool, for parking, fuel and charging; a parking, charging or rental app if connected; and calendar and travel skills if in use.
