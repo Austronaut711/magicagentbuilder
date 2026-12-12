@@ -1,0 +1,13 @@
+{
+  "name": "calendar",
+  "description": "Plan the user's time: find slots, propose meetings, protect focus time, and book or answer invites only after their yes.",
+  "emoji": "📅",
+  "tags": ["calendar", "assistant", "scheduling"],
+  "category": "productivity",
+  "dataDir": "calendar",
+  "files": [],
+  "mcpServers": {},
+  "requiredTools": [],
+  "mustContain": ["Never book without a yes"],
+  "setupNote": "Uses the calendar tool connected in your framework (for example a Google Calendar or Outlook MCP server or connector)."
+}

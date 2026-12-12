@@ -1,0 +1,22 @@
+{
+  "name": "assistant",
+  "displayName": "Assistant",
+  "version": "0.1.0",
+  "description": "A personal assistant with skills for your day, inbox, calendar and shopping. It drafts and proposes; you approve anything that sends, books, buys or deletes.",
+  "author": {
+    "name": "Magic Agent Builder"
+  },
+  "repository": "https://github.com/Austronaut711/magicagentbuilder",
+  "keywords": [
+    "productivity",
+    "assistant",
+    "brief",
+    "email",
+    "triage",
+    "calendar",
+    "scheduling",
+    "shopping",
+    "commerce",
+    "a2a"
+  ]
+}

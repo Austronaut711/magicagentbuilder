@@ -1,0 +1,15 @@
+{
+  "name": "shopper",
+  "displayName": "Shopper",
+  "version": "0.1.0",
+  "description": "A shopping-only agent: finds what you need at certified web shops, compares quotes, and reserves only what you approve.",
+  "author": {
+    "name": "Magic Agent Builder"
+  },
+  "repository": "https://github.com/Austronaut711/magicagentbuilder",
+  "keywords": [
+    "shopping",
+    "commerce",
+    "a2a"
+  ]
+}

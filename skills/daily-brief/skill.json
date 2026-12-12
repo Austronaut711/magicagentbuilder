@@ -1,0 +1,13 @@
+{
+  "name": "daily-brief",
+  "description": "Write the user's morning brief from their calendar, inbox, tasks and shopping check-ins. Read-only: it proposes, it never sends or books.",
+  "emoji": "☀️",
+  "tags": ["productivity", "assistant", "brief"],
+  "category": "productivity",
+  "dataDir": "brief",
+  "files": [],
+  "mcpServers": {},
+  "requiredTools": [],
+  "mustContain": ["Read-only"],
+  "setupNote": "Uses the calendar, email and task tools connected in your framework. Works with whatever is connected and says what is missing."
+}

@@ -1,0 +1,20 @@
+{
+  "openclaw": {
+    "title": "OpenClaw",
+    "testedWith": "OpenClaw 2026.12.10",
+    "dataRoot": "your agent workspace",
+    "scheduling": "Create a check-in only after the user agrees to its rhythm. Run this with the exec tool, with the schedule as a cron expression and the time zone from `profile.md`:\n\n```bash\nopenclaw automations create \"<cron>\" \"<prompt>\" --name \"<name>\" --agent {{AGENT_ID}} --tz <time zone>\n```\n\nExamples: `0 8 * * 6` is Saturdays at 08:00, `0 9 1 * *` is the 1st of each month at 09:00. The user can list and pause check-ins with `openclaw automations list --agent {{AGENT_ID}}` and `openclaw automations disable <job-id>`."
+  },
+  "hermes": {
+    "title": "Hermes Agent",
+    "testedWith": "Hermes Agent 0.19.0",
+    "dataRoot": "`~/.hermes/profiles/{{AGENT_ID}}/data/` (create it if it is missing)",
+    "scheduling": "Create a check-in only after the user agrees to its rhythm. In chat, use:\n\n```text\n/cron add \"<schedule>\" \"<prompt>\" --skill {{SKILL_NAME}}\n```\n\nThe schedule can be a cron expression such as `0 8 * * 6` (Saturdays at 08:00) or an interval such as `every 1w`. Check that the machine's time zone matches the one in `profile.md`, and tell the user if it does not."
+  },
+  "claude": {
+    "title": "Claude (Claude Code and the Claude app)",
+    "testedWith": "Claude Code 2.1.346",
+    "dataRoot": "`~/.magic-agents/{{AGENT_ID}}/` when you can read and write files. If you can't keep files between conversations, keep the profile in your memory or the user's project, and read changes back to the user",
+    "scheduling": "You can't create a recurring schedule from inside this skill. Give the user the prompt and the rhythm, and suggest they set it up as a scheduled task in their Claude app if it offers one. Until then, run a check-in whenever the user asks for it, for example \"do my routine shopping check-in\"."
+  }
+}
