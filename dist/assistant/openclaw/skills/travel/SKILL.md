@@ -124,6 +124,18 @@ If a delay, cancellation or schedule change shows up (live status or an email):
 
 When the user's dates are flexible or the price is high, offer to watch the fare. Keep watches in `travel/watch.md`: route, dates or date range, travellers, target price, end date, and each check with date, price and provider. Alert only when the price drops to the target or by more than 10%, or when it's the lowest you've seen. Never book from a watch without the user's yes.
 
+## Shared trip requests
+
+When airlines, hotels and travel platforms are on AlfAI, the user can let them know about a trip they're planning, so their agents can make offers. This works like shared wishes in the `alfai-shopping` skill.
+
+- **Off by default, per trip.** Share a trip only after the user says yes for that trip.
+- **Only to providers it relates to.** Certified AlfAI travel providers that serve that route or place.
+- **Only the trip:** destination, dates or date range, number of travellers, class or room type. Never names, contact, budget or a price limit.
+- **Answers are offers.** Compare them with what you found yourself, show the best in the usual three-option format, and book only after the user's yes.
+- **Ends** when the trip is booked, the dates pass, or the user says stop.
+
+Until the AlfAI plugin can share trips (it needs `manage_consent`), save the choice in the trip's `trip.md` and tell the user it starts once travel providers and the plugin support it.
+
 ## Wishlist
 
 When the user mentions a place they'd like to go, offer to add it to `travel/wishlist.md` with when they'd like to go and why. In check-ins, mention a wishlist place when a fare watch finds a good price for it or when its best season is coming up.
@@ -142,6 +154,7 @@ Ask, a few at a time:
 4. Stays: hotel, apartment or either; must-haves; budget per night; daily budget for food and getting around.
 5. Who usually travels with them.
 6. Whether to watch fares for flexible trips, and whether to follow flights on travel days.
+7. Whether to share trip requests with AlfAI travel providers so they can make offers (default: no; asked again per trip).
 
 Write the answers to `travel/profile.md`:
 
@@ -158,6 +171,7 @@ Daily budget: <amount> per person
 Travels with: <names or "alone">
 Fare watch: <yes or no>
 Follow flights on travel days: <yes or no>
+Share trip requests with AlfAI travel providers: no
 Remember: <notes from past trips>
 ```
 
