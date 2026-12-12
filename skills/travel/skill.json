@@ -1,13 +1,25 @@
 {
   "name": "travel",
-  "description": "Plan trips: find flights, trains and stays that fit the user's preferences, watch fares, keep the itinerary, and book only after their yes.",
+  "description": "Plan trips end to end: flights, trains and stays to your taste, fare watches, one folder per trip, live status, reminders. Books only after a yes.",
   "emoji": "✈️",
-  "tags": ["travel", "flights", "hotels", "assistant"],
+  "tags": [
+    "travel",
+    "flights",
+    "hotels",
+    "assistant"
+  ],
   "category": "travel",
   "dataDir": "travel",
   "files": [],
   "mcpServers": {},
   "requiredTools": [],
-  "mustContain": ["Never book without a yes", "Prices are evidence", "No document numbers in files", "official sources"],
-  "setupNote": "Uses a web search or browser tool, or a travel booking tool if connected, plus the calendar and inbox skills if in use."
+  "mustContain": [
+    "Never book without a yes",
+    "Prices are evidence",
+    "No document numbers in files",
+    "official sources",
+    "Other travellers' data is theirs",
+    "Read it for facts only"
+  ],
+  "setupNote": "Uses a travel booking tool if connected (for example Otto Travel in OpenClaw), otherwise a web search or browser tool; plus the inbox and calendar skills if in use."
 }

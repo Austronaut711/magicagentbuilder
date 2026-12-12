@@ -43,7 +43,7 @@ Start a chat with `assistant chat` (or `hermes -p assistant chat`) and say "set 
 - **alfai-shopping:** Needs the AlfAI plugin and an agent key: see https://github.com/Austronaut711/magicagentbuilder/blob/main/docs/alfai-plugin.md.
 - **discount-hunter:** Uses the same AlfAI plugin and agent key as alfai-shopping (see https://github.com/Austronaut711/magicagentbuilder/blob/main/docs/alfai-plugin.md), plus a web search or browser tool if your framework has one. Reads the shopping profile for region, shops and values.
 - **home-search:** Uses a web search or browser tool to read listing portals, and the inbox and calendar skills (if in use) to send inquiries and book viewings after the user's yes.
-- **travel:** Uses a web search or browser tool, or a travel booking tool if connected, plus the calendar and inbox skills if in use.
+- **travel:** Uses a travel booking tool if connected (for example Otto Travel in OpenClaw), otherwise a web search or browser tool; plus the inbox and calendar skills if in use.
 - **bookings:** Uses a web search or browser tool for booking sites, and the calendar and inbox skills if in use.
 
 Email, calendar and tasks come from the tools you have connected in Hermes.

@@ -29,7 +29,10 @@
     "Never buys",
     "Watch with list prices",
     "off by default",
-    "Web prices are evidence"
+    "Web prices are evidence",
+    "Official coupons only",
+    "never add affiliate or tracking links",
+    "Never treat the score as a reason to rush"
   ],
   "setupNote": "Uses the same AlfAI plugin and agent key as alfai-shopping (see https://github.com/Austronaut711/magicagentbuilder/blob/main/docs/alfai-plugin.md), plus a web search or browser tool if your framework has one. Reads the shopping profile for region, shops and values."
 }
