@@ -1,0 +1,13 @@
+{
+  "name": "bookings",
+  "description": "Book everyday appointments: restaurants, doctors, hairdressers and other services. Finds slots that fit the calendar and books only after the user's yes.",
+  "emoji": "📌",
+  "tags": ["bookings", "appointments", "restaurants", "assistant"],
+  "category": "productivity",
+  "dataDir": "bookings",
+  "files": [],
+  "mcpServers": {},
+  "requiredTools": [],
+  "mustContain": ["Never book without a yes", "No medical advice", "Cancellation deadlines"],
+  "setupNote": "Uses a web search or browser tool for booking sites, and the calendar and inbox skills if in use."
+}

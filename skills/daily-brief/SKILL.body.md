@@ -16,7 +16,8 @@ Read `profile.md` for the time zone and working hours, and `brief/profile.md` fo
 2. **Inbox:** messages from the last 24 hours that need the user: from VIPs in `inbox/profile.md`, with a question or a deadline, or replies they are waiting for. Not newsletters or notifications, unless the profile says so.
 3. **Tasks:** due today or overdue, if a task tool is connected.
 4. **Shopping:** proposals waiting for a yes in `shopping/log.md`, and occasions coming up in the next four weeks, if the shopping skill is in use.
-5. **Deals:** watch-list items that hit or came close to their target since yesterday, from `deals/log.md`, if the discount hunter is in use.
+5. **Trips and bookings:** today's bookings, trips in the next 7 days, and cancellation or check-in deadlines due, from `travel/trips.md` and `bookings/upcoming.md`, if those skills are in use.
+6. **Deals:** watch-list items that hit or came close to their target since yesterday, from `deals/log.md`, if the discount hunter is in use.
 
 If a tool is not connected, leave that part out and add one line at the end: "Not included: <what>, because <tool> isn't connected."
 
