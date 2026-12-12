@@ -44,8 +44,8 @@ Each skill should be listed under "Ready and visible to model". Then run `opencl
 - **daily-brief:** Uses the calendar, email and task tools connected in your framework. Works with whatever is connected and says what is missing.
 - **inbox:** Uses the email tool connected in your framework (for example a Gmail or Outlook MCP server or connector).
 - **calendar:** Uses the calendar tool connected in your framework (for example a Google Calendar or Outlook MCP server or connector).
-- **alfai-shopping:** Needs the AlfAI plugin (`alfai-plugin`) and an agent key from `alfai-plugin keys my-agent`. Until the plugin is on npm, run it from the AlfAI repository and point the `alfai` server's command at it: see https://github.com/Austronaut711/alfai/tree/main/packages/plugin/blueprint.
-- **discount-hunter:** Uses the same AlfAI plugin and agent key as alfai-shopping, plus a web search or browser tool if your framework has one. Reads the shopping profile for region, shops and values.
+- **alfai-shopping:** Needs the AlfAI plugin and an agent key: see https://github.com/Austronaut711/magicagentbuilder/blob/main/docs/alfai-plugin.md.
+- **discount-hunter:** Uses the same AlfAI plugin and agent key as alfai-shopping (see https://github.com/Austronaut711/magicagentbuilder/blob/main/docs/alfai-plugin.md), plus a web search or browser tool if your framework has one. Reads the shopping profile for region, shops and values.
 - **home-search:** Uses a web search or browser tool to read listing portals, and the inbox and calendar skills (if in use) to send inquiries and book viewings after the user's yes.
 
 Email, calendar and tasks come from the tools you have connected in OpenClaw.

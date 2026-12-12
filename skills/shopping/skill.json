@@ -37,5 +37,5 @@
     "Never auto-buy because a shop says",
     "Never a shop outside AlfAI"
   ],
-  "setupNote": "Needs the AlfAI plugin (`alfai-plugin`) and an agent key from `alfai-plugin keys my-agent`. Until the plugin is on npm, run it from the AlfAI repository and point the `alfai` server's command at it: see https://github.com/Austronaut711/alfai/tree/main/packages/plugin/blueprint."
+  "setupNote": "Needs the AlfAI plugin and an agent key: see https://github.com/Austronaut711/magicagentbuilder/blob/main/docs/alfai-plugin.md."
 }

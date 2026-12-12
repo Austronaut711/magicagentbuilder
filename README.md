@@ -30,8 +30,8 @@ Claude Code users can add the whole catalog:
 | ☀️ `daily-brief` | Morning brief from calendar, inbox, tasks and shopping. Read-only. | Calendar and email tools in your framework |
 | 📥 `inbox` | Sorts email, drafts replies in your voice, sends nothing without a yes. | An email tool |
 | 📅 `calendar` | Finds slots, protects focus time, books only after a yes. | A calendar tool |
-| 🛒 `alfai-shopping` | Finds certified web shops through AlfAI, compares quotes, buys only after a yes or within the user's auto-buy limits. Offers, rebates and auto-buy are opt-in. | The AlfAI plugin and an agent key |
-| 🏷️ `discount-hunter` | Watches your wish list across the web and AlfAI shops, alerts on drops and deals, and asks AlfAI shops to match the best web price. Never buys. | The AlfAI plugin and an agent key; a web search or browser tool |
+| 🛒 `alfai-shopping` | Finds certified web shops through AlfAI, compares quotes, buys only after a yes or within the user's auto-buy limits. Offers, rebates and auto-buy are opt-in. | The AlfAI plugin and an agent key ([setup](docs/alfai-plugin.md)) |
+| 🏷️ `discount-hunter` | Watches your wish list across the web and AlfAI shops, alerts on drops and deals, and asks AlfAI shops to match the best web price. Never buys. | The AlfAI plugin and an agent key ([setup](docs/alfai-plugin.md)); a web search or browser tool |
 | 🏠 `home-search` | Finds a home to rent or buy: scans listings, alerts on new matches, warns about scams, drafts inquiries, plans viewings, tracks applications. | A web search or browser tool; inbox and calendar skills to send and book |
 
 Every skill keeps the user's preferences in a profile file with the agent (`profile.md` for shared basics, `<skill>/profile.md` for each skill) and asks for them in a short setup interview the first time.
