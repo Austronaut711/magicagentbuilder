@@ -68,7 +68,7 @@ Read `profile.md`, `shopping/profile.md` (region, preferred and avoided shops, v
 Then send one short message with only what matters:
 
 - **Target hit at an AlfAI shop:** item, shop, price, how much below target, stock, quote expiry. Ask: "Shall I reserve it?" On yes, hand over to `alfai-shopping`, which reserves after that yes.
-- **Target hit only on the web:** say which AlfAI shops you asked to match it and what they answered. Then follow the "Shops outside AlfAI" setting: with `reference only`, say the web price and that no certified shop matched yet; with `show`, also give the web shop and link, marked as not certified and not bought through the agent.
+- **Target hit only on the web:** say which AlfAI shops you asked to match it and what they answered. Then follow the "Shops outside AlfAI" setting: with `show`, give the web shop, its price with shipping and its link, marked as not certified and not bought through the agent (the user buys there themselves); with `reference only`, say the web price and that no certified shop matched yet.
 - **Close:** within 5% of target, or a drop of more than 10% since last time.
 - **Nothing:** say so in one line, or stay quiet if the user asked for that.
 
@@ -81,7 +81,7 @@ Ask, a few at a time:
 1. What to watch first, with target prices. Be exact: model, size, colour, condition (new or refurbished).
 2. How often to hunt: daily, twice a week, weekly (default: daily at 08:00, folded into the daily brief if that skill is in use).
 3. Alerts only when a target is hit, or also "close" items (default: both).
-4. Shops outside AlfAI: `reference only` (default) uses web prices to judge deals and to negotiate with AlfAI shops; `show` also lists the cheapest web shop and its link.
+4. Shops outside AlfAI: `show` (default) lists the cheapest web shop and its link next to the AlfAI offers; `reference only` uses web prices only to judge deals and to negotiate with AlfAI shops.
 5. Quiet when nothing changes (default: yes).
 
 Region, shops and values come from `shopping/profile.md`; run the shopping setup first if it does not exist. Write the answers under `## Hunt` at the top of `deals/watchlist.md`:
@@ -90,7 +90,7 @@ Region, shops and values come from `shopping/profile.md`; run the shopping setup
 ## Hunt
 Rhythm: daily 08:00
 Alert on: target, close
-Shops outside AlfAI: reference only
+Shops outside AlfAI: show
 Quiet when nothing changes: yes
 ```
 
