@@ -24,7 +24,7 @@ Already use Claude Code? Two commands:
 
 | Agent | What it's for | Skills |
 | --- | --- | --- |
-| 🧭 **Assistant** (`assistant`) | Your personal assistant for the whole day: brief, inbox, calendar, travel, bookings, what's on, shopping, deals and home search | daily-brief, inbox, calendar, travel, business-travel, bookings, whats-on, alfai-shopping, discount-hunter, home-search |
+| 🧭 **Assistant** (`assistant`) | Your personal assistant for the whole day: brief, inbox, calendar, family, travel, bookings, what's on, shopping, deals and home search | daily-brief, inbox, calendar, family, travel, business-travel, bookings, whats-on, alfai-shopping, discount-hunter, home-search |
 | 🛒 **Shopper** (`shopper`) | Shopping and deal hunting at certified shops | alfai-shopping, discount-hunter |
 | 🏠 **Home Finder** (`home-finder`) | Finding a flat or house to rent or buy | home-search, inbox, calendar |
 | 🧳 **Traveller** (`traveller`) | Planning trips and what to do there, for holidays and business: journeys, stays, fare watches, trip folders, company policy and expenses, restaurants and events at the destination | travel, business-travel, whats-on, bookings, calendar, inbox |
@@ -38,6 +38,7 @@ The assistant is the main agent: one profile, one set of approval rules, and eve
 | ☀️ `daily-brief` | A morning brief that fits on one phone screen: today's events, mail that needs you, tasks, bookings and trips, shopping proposals and deals. Read-only. | Calendar and email tools in your framework |
 | 📥 `inbox` | Sorts mail into "needs you", "can wait" and "FYI", drafts replies in your voice, flags phishing. Sends nothing without a yes. | An email tool |
 | 📅 `calendar` | Finds slots, proposes meetings, protects focus time, answers invites. Books only after a yes. | A calendar tool |
+| 👨‍👩‍👧 `family-organiser` | Runs the household: shared shopping and to-do lists, a family calendar with school dates, holidays and kids' activities, who drives whom, reminders for forms, birthdays and parties, activities and holiday camps, and a weekly overview. Splits tasks between partners by your agreement. Keeps children's details at home and never tracks anyone's location. | Calendar and inbox skills; what's-on and shopping if in use |
 | ✈️ `travel` | Compares flights, trains and stays against how you like to travel, watches fares, and keeps a folder per trip with itinerary, travellers, budget (planned and actual) and packing list. Imports bookings from confirmation emails, follows flights live on travel days, handles disruptions, and reminds you on a timeline from 90 days out. Books only after a yes and never stores passport or card numbers. | A travel booking tool if connected (e.g. Otto Travel), or a web search or browser tool |
 | 💼 `business-travel` | Business trips on top of travel: plans around your meetings with buffers, checks the company travel policy before every booking, drafts approval requests and waits for them, favours your loyalty status, warns the people you're meeting if you're late (after your yes), suggests work-friendly places, and collects receipts into an expense report for your expense tool. | The travel skill; calendar and inbox skills; an expense tool if connected |
 | 📌 `bookings` | Books restaurants, doctors, hairdressers and other services into free calendar slots, tries your regular places first, tracks cancellation deadlines and recurring appointments. Watches hard-to-get tables and alerts you the moment one opens; books only after your yes. No medical advice. | A web search or browser tool |
@@ -134,8 +135,8 @@ Never edit `dist/` by hand; CI fails if it doesn't match the build.
 
 | Framework | Version | What was checked |
 | --- | --- | --- |
-| OpenClaw | 2026.12.10 | Install guide run as written in a fresh home: agent created, AlfAI server `ok`, all ten skills "ready and visible to model"; Telegram, pairing and check-in commands exist |
-| Hermes Agent | 0.19.0 | Install guide run as written in a fresh home: profile created, AlfAI server enabled with 8 tools, all ten skills enabled; gateway, pairing and cron commands exist |
+| OpenClaw | 2026.12.10 | Install guide run as written in a fresh home: agent created, AlfAI server `ok`, all eleven skills "ready and visible to model"; Telegram, pairing and check-in commands exist |
+| Hermes Agent | 0.19.0 | Install guide run as written in a fresh home: profile created, AlfAI server enabled with 8 tools, all eleven skills enabled; gateway, pairing and cron commands exist |
 | Claude Code | 2.1.346 | `claude plugin validate` passes for all three plugins and the marketplace; `assistant` installs from GitHub and is enabled |
 
 ## Status and next steps

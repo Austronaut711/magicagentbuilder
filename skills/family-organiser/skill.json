@@ -1,0 +1,22 @@
+{
+  "name": "family-organiser",
+  "description": "Run the household: shared lists, a family calendar with school dates and kids' activities, who drives whom, reminders, and tasks split between partners.",
+  "emoji": "👨‍👩‍👧",
+  "tags": [
+    "family",
+    "household",
+    "kids",
+    "assistant"
+  ],
+  "category": "productivity",
+  "dataDir": "family",
+  "files": [],
+  "mcpServers": {},
+  "requiredTools": [],
+  "mustContain": [
+    "Children's details stay at home",
+    "Nothing goes to family members without a yes",
+    "Never track anyone's location"
+  ],
+  "setupNote": "Uses the calendar and inbox skills for the family calendar and school emails, whats-on for activities and camps, and alfai-shopping for the shopping list, if in use."
+}

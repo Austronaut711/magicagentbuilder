@@ -4,7 +4,7 @@
 
 # 🧭 Assistant for Claude
 
-A personal assistant with skills for your day, inbox, calendar, travel, bookings, what's on, shopping, deals and home search. It drafts and proposes; you approve anything that sends, books, buys or deletes.
+A personal assistant with skills for your day, inbox, calendar, family, travel, bookings, what's on, shopping, deals and home search. It drafts and proposes; you approve anything that sends, books, buys or deletes.
 
 ## Claude Code
 
@@ -24,6 +24,7 @@ Zip each folder in `skills/` and upload it under Settings → Capabilities → S
 - **daily-brief:** Uses the calendar, email and task tools connected in your framework. Works with whatever is connected and says what is missing.
 - **inbox:** Uses the email tool connected in your framework (for example a Gmail or Outlook MCP server or connector).
 - **calendar:** Uses the calendar tool connected in your framework (for example a Google Calendar or Outlook MCP server or connector).
+- **family-organiser:** Uses the calendar and inbox skills for the family calendar and school emails, whats-on for activities and camps, and alfai-shopping for the shopping list, if in use.
 - **alfai-shopping:** Needs the AlfAI plugin and an agent key: see https://github.com/Austronaut711/magicagentbuilder/blob/main/docs/alfai-plugin.md.
 - **discount-hunter:** Uses the same AlfAI plugin and agent key as alfai-shopping (see https://github.com/Austronaut711/magicagentbuilder/blob/main/docs/alfai-plugin.md), plus a web search or browser tool if your framework has one. Reads the shopping profile for region, shops and values.
 - **home-search:** Uses a web search or browser tool to read listing portals, and the inbox and calendar skills (if in use) to send inquiries and book viewings after the user's yes.
