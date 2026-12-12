@@ -87,6 +87,7 @@ Types: <promotions, rebates, price drops, back in stock, new products, personal 
 Categories: <list or "same as my interests">
 From: <all certified shops or "preferred shops only">
 How often: <as they come, daily digest, weekly digest>
+Share wishes with related shops: no
 ```
 
 `shopping/log.md` has one line per proposal or hold:

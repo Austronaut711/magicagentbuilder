@@ -69,6 +69,7 @@ Run this when the user says "set me up", asks for shopping check-ins, or `shoppi
 7. How hard to negotiate: none, gentle or firm.
 8. Whether to propose not-yet-certified shops (default: no).
 9. Whether to receive offers and rebates from shops (default: no). If yes, their filters. See "Offers and promotions".
+   Whether to share wish-list items with the shops they relate to (default: no). See "Shared wishes".
 
 10. Auto-buy (default: off). See "Auto-buy". Ask only if the user brings it up or asks how to save time; never push it.
 
@@ -105,11 +106,22 @@ Shops can send offers: promotions, rebates, price drops, back in stock, new prod
 
 - **Off by default.** Never turn offers on for the user, and never infer a yes. Ask once in the setup interview, in plain words: "Do you want shops to send you offers and rebates? You can change or stop this any time."
 - **The user's filters.** If they say yes, ask which offer types, which categories, which shops (all certified shops, or only preferred ones) and how often (as they come, daily digest, weekly digest). Save it under `## Offers` in `shopping/profile.md`.
-- **Filters stay private.** Shops never see the user's filters, budget or wish list. Filter what arrives here, against the profile.
+- **Filters stay private.** Shops never see the user's filters, budget or whole wish list. Filter what arrives here, against the profile. The one thing a shop may see is a shared wish (below).
 - **Changing or stopping.** When the user says "stop offers", "no more promotions" or similar, set `Receive: no` at once, withdraw the consent if the tool is available, and confirm in one line.
 - **Showing offers.** Show only offers that pass the filters and the region and shop rules in "How to buy". Group them in the digest rhythm the user chose. An offer is not a quote: to buy, run "How to buy" from step 6 and ask for a yes as always.
 
-If the plugin has `manage_consent` and `list_offers`, use them to register the user's choice and fetch offers. If it does not, save the setting, tell the user it is saved and that offers start once their AlfAI plugin supports them.
+## Shared wishes
+
+The user can let certified shops know about items on their wish list (`deals/watchlist.md`), so shops can answer with product details, upcoming sales and offers for exactly those items.
+
+- **Off by default.** Sharing is a separate setting from offers. Turn it on only when the user says so, and read back what will be shared.
+- **Only to shops it relates to.** A wish goes only to certified AlfAI shops whose directory categories match the item and that serve the user's region. Never to all shops, never to shops to avoid, and only to preferred shops if the profile says so.
+- **Only the item.** Share the item description and what a shop needs to match it: model, size, colour, condition, quantity, delivery country, and by when. Never the target or max price, the budget, other wish-list items, the user's name or contact. Shops see the request as coming from the user's agent key, nothing more.
+- **Per item.** Each item on the watch list has `share: yes` or `share: no` (default `no` until the user turns sharing on, then ask whether to share all items or pick). The user can stop sharing one item or all at any time: "stop sharing my wish list" sets every item to `no` and withdraws the shares at once.
+- **Answers are offers.** What shops send back follows the offer rules above: filtered here, shown in the user's digest rhythm, and never a reason to rush. Buying still runs through "How to buy" and the user's yes or auto-buy limits.
+- **Ends with the wish.** When an item is bought, removed or past its end date, withdraw its share.
+
+If the plugin has `manage_consent` and `list_offers`, use them to register the user's choices (offers and shared wishes) and fetch offers. If it does not, save the setting, tell the user it is saved and that offers start once their AlfAI plugin supports them.
 
 ## Check-ins
 
