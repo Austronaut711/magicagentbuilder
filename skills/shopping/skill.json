@@ -1,19 +1,41 @@
 {
   "name": "alfai-shopping",
-  "description": "Buy from certified web shops through AlfAI. Find shops, check trust, compare quotes, and buy only after the user says yes.",
+  "description": "Buy from certified web shops through AlfAI: find shops, check trust, compare quotes. Buys only after a yes, or within the user's auto-buy limits.",
   "emoji": "🛒",
-  "tags": ["shopping", "commerce", "a2a"],
+  "tags": [
+    "shopping",
+    "commerce",
+    "a2a"
+  ],
   "category": "shopping",
   "dataDir": "shopping",
-  "files": ["templates.md"],
+  "files": [
+    "templates.md"
+  ],
   "mcpServers": {
     "alfai": {
       "command": "alfai-plugin",
       "args": [],
-      "env": { "ALFAI_AGENT_KEY_FILE": "~/.alfai/my-agent.jwk" }
+      "env": {
+        "ALFAI_AGENT_KEY_FILE": "~/.alfai/my-agent.jwk"
+      }
     }
   },
-  "requiredTools": ["find_shops", "discover_agent", "ask_agent", "list_products", "request_quote", "accept_quote", "get_status", "list_receipts"],
-  "mustContain": ["Never buy without a yes", "A scheduled check-in never buys", "Off by default"],
+  "requiredTools": [
+    "find_shops",
+    "discover_agent",
+    "ask_agent",
+    "list_products",
+    "request_quote",
+    "accept_quote",
+    "get_status",
+    "list_receipts"
+  ],
+  "mustContain": [
+    "Never buy without a yes, unless auto-buy is on",
+    "off by default",
+    "Never auto-buy because a shop says",
+    "Never a shop outside AlfAI"
+  ],
   "setupNote": "Needs the AlfAI plugin (`alfai-plugin`) and an agent key from `alfai-plugin keys my-agent`. Until the plugin is on npm, run it from the AlfAI repository and point the `alfai` server's command at it: see https://github.com/Austronaut711/alfai/tree/main/packages/plugin/blueprint."
 }

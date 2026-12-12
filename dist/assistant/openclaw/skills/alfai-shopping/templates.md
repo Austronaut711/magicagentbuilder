@@ -48,6 +48,13 @@ Values: <sustainable, made in the EU, second-hand is fine, ...>
 Negotiation: <none, gentle, firm>
 Not-yet-certified shops: no
 
+## Auto-buy
+On: no
+Up to: <amount> per order
+Monthly cap: <amount>
+For: routine list only
+Shops: certified AlfAI shops
+
 ## Routine
 Rhythm: weekly, Saturday 08:00
 Budget: <amount> per week
