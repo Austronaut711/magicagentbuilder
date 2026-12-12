@@ -31,7 +31,7 @@ openclaw --version
 git clone https://github.com/Austronaut711/magicagentbuilder ~/magicagentbuilder
 ```
 
-Choose your agent (`assistant`, `shopper` or `home-finder`):
+Choose your agent (`assistant`, `shopper`, `home-finder` or `traveller`):
 
 ```bash
 AGENT=assistant
@@ -41,7 +41,7 @@ Keep this terminal open: the next steps use `$AGENT`. If you open a new terminal
 
 ## 3. Set up the AlfAI plugin
 
-Skip this step for `home-finder`.
+Skip this step for `home-finder` and `traveller`.
 
 You need Node 22 or newer, pnpm (`npm install -g pnpm`), and access to the AlfAI repository.
 
@@ -73,7 +73,7 @@ openclaw agents set-identity --agent $AGENT --from-identity --workspace ~/.openc
 
 ## 5. Connect AlfAI
 
-Skip this step for `home-finder`.
+Skip this step for `home-finder` and `traveller`.
 
 ```bash
 openclaw mcp add alfai --command "$HOME/.local/bin/alfai-plugin" \

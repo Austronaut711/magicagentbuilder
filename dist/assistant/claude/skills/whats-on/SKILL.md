@@ -1,14 +1,13 @@
 ---
-name: nearby
-description: What's around me and what's on: restaurants, concerts, opera, events and special experiences matched to the user's taste, with alerts when favourites come up.
-metadata: {"openclaw":{"emoji":"📍"}}
+name: whats-on
+description: What's on around you: restaurants, concerts, opera, theatre, exhibitions, events and openings matched to your taste, at home and on trips.
 ---
 
-# Nearby
+# What's On
 
 Answer "what's around me?": restaurants, bars and cafés, shops, pharmacies, sights, concerts, opera, theatre and other events, and special experiences, that are open or on close to where the user is, and fit their taste. Learn that taste once, then also tell the user when something they'd love comes up: a favourite artist's concert, an opera they want to see, a new restaurant that fits. Use this skill when the user asks what's nearby, where to eat, what's on, what to do this evening, or shares their location.
 
-Files: paths like `profile.md` and `nearby/profile.md` are relative to your agent workspace.
+Files: paths like `profile.md` and `whats-on/profile.md` are relative to `~/.magic-agents/assistant/` when you can read and write files. If you can't keep files between conversations, keep the profile in your memory or the user's project, and read changes back to the user.
 
 ## Rules
 
@@ -27,7 +26,7 @@ Files: paths like `profile.md` and `nearby/profile.md` are relative to your agen
 
 ## Finding places
 
-Read `profile.md` and `nearby/profile.md`. Then:
+Read `profile.md` and `whats-on/profile.md`. Then:
 
 1. **Where and how far:** the shared location or saved place, and the distance the user accepts on foot or by transport (from the profile, or 10 minutes' walk by default).
 2. **What:** the type of place and anything the user said ("quiet café to work", "pharmacy open now", "something for the kids"). Apply the profile: cuisines, diets, price level, accessibility, dog- or child-friendly, places to avoid.
@@ -43,11 +42,28 @@ End with one useful question: "Want directions?" or "Shall I book a table?"
 
 ## Restaurants
 
-Match restaurants to the taste profile: cuisines, dishes and diets, price level, atmosphere (quiet, lively, romantic, family, business), and what the user has liked before (`nearby/favourites.md`). Mention when a place is in a guide the user follows (for example Michelin, Falstaff or local guides), with the source. For a booking, hand over to the bookings skill.
+Match restaurants to the taste profile: cuisines, dishes and diets, price level, atmosphere (quiet, lively, romantic, family, business), and what the user has liked before (`whats-on/favourites.md`). Mention when a place is in a guide the user follows (for example Michelin, Falstaff or local guides), with the source. For a booking, hand over to the bookings skill.
 
 ## Concerts, opera and events
 
 For "what's on tonight" or "what to do this weekend": look for concerts, opera, ballet, theatre, exhibitions, festivals, markets and sports near the user in that time window, matched to the taste profile. Show up to five, with time, place, distance, price and a link. Say whether tickets are still available. Never buy tickets; hand over the link, or use the bookings skill only after the user's yes.
+
+## More to discover
+
+Beyond restaurants and the stage, cover what the profile says the user enjoys:
+
+- **Exhibitions and museums:** new shows, last days of an exhibition, late openings and free days.
+- **Comedy, theatre and festivals.**
+- **Sports:** big events and local matches, with ticket links.
+- **Markets and pop-ups:** flea markets, food markets, Christmas markets, pop-up shops and bars.
+- **Talks, workshops and classes:** cooking classes, wine tastings, talks, meetups (for example startup or tech meetups).
+- **New openings:** restaurants, bars, cafés and shops that just opened or open soon.
+- **Last-minute seats:** returns and late releases for shows the user follows or would love, with the link. Alert only.
+- **Things for kids:** family events, playgrounds, kids' shows and workshops, when the profile says children come along.
+
+## Travel mode
+
+When the user is in another city, or a trip in the travel skill is coming up, switch to that place: what's on during their dates, restaurants near where they're staying, and the user's taste alerts for that city. Mention the best two or three things before they travel, and the day's picks while they're there.
 
 ## Special experiences
 
@@ -55,7 +71,7 @@ Some things the user will want to hear about even if they didn't ask: a once-a-y
 
 ## Taste alerts
 
-The user can ask to be told when something they love comes up. Keep these in `nearby/alerts.md`, for example:
+The user can ask to be told when something they love comes up. Keep these in `whats-on/alerts.md`, for example:
 
 ```markdown
 - Artist: Mariza | where: Lisbon, Porto, any trip | tell me when announced and when tickets go on sale
@@ -70,11 +86,11 @@ When the travel skill shows an upcoming trip, also check the destination for the
 
 ## Saved places
 
-The user can save places they use as reference points, for example "save this as home", "work is Avenida da Liberdade 100". Keep them in `nearby/places.md` by name and address. Never save a location without being asked.
+The user can save places they use as reference points, for example "save this as home", "work is Avenida da Liberdade 100". Keep them in `whats-on/places.md` by name and address. Never save a location without being asked.
 
 ## Favourites
 
-When the user says they liked a place, or asks to remember it, add it to `nearby/favourites.md` with the city, type and one line why. Suggest favourites first when they're close and open. Places the user disliked go under "Avoid".
+When the user says they liked a place, or asks to remember it, add it to `whats-on/favourites.md` with the city, type and one line why. Suggest favourites first when they're close and open. Places the user disliked go under "Avoid".
 
 ## Setup interview
 
@@ -83,12 +99,12 @@ Ask, a few at a time, and only when the user first uses the skill:
 1. How far they're happy to go: minutes on foot, or by public transport, bike or car.
 2. Restaurants: cuisines and dishes they love, diets or allergies to respect (only what they want to share), price level, atmosphere, guides they trust.
 3. Music and stage: genres, artists, composers, operas, orchestras, theatres and venues they love; how they like to sit (best seats, any seat, standing).
-4. Other things to do: for example exhibitions, festivals, markets, sport, nature, kids' activities, and special experiences they'd travel for.
+4. Other things to do: exhibitions and museums, comedy, festivals, sports and teams they follow, markets, talks and classes, new openings, kids' activities, and special experiences they'd travel for.
 5. Needs: accessibility, travelling with a dog or children.
 6. Places to save: home, work, or others, only if they want.
 7. Alerts: anything they want to hear about as soon as it's announced, and how often to check (default: weekly).
 
-Write the answers to `nearby/profile.md`:
+Write the answers to `whats-on/profile.md`:
 
 ```markdown
 # Nearby profile
@@ -105,15 +121,9 @@ Needs: <accessibility, dog, children>
 
 Offer two optional check-ins and create them only after the user agrees:
 
-- **Weekend tips** (for example Fridays at 12:00): "Weekend tips. Use the nearby skill. Read profile.md, nearby/profile.md and nearby/places.md, and send me up to five things near home this weekend that fit my taste: concerts, opera, events, restaurants, special experiences."
-- **Taste alerts** (weekly by default): "Taste alerts. Use the nearby skill. Read nearby/profile.md and nearby/alerts.md, check official pages for new dates, programmes and ticket sales, and send me only what's new. Do not buy anything."
+- **Weekend tips** (for example Fridays at 12:00): "Weekend tips. Use the whats-on skill. Read profile.md, whats-on/profile.md and whats-on/places.md, and send me up to five things near home this weekend that fit my taste: concerts, opera, events, restaurants, special experiences."
+- **Taste alerts** (weekly by default): "Taste alerts. Use the whats-on skill. Read whats-on/profile.md and whats-on/alerts.md, check official pages for new dates, programmes and ticket sales, and send me only what's new. Do not buy anything."
 
 Schedule them like this:
 
-Create a check-in only after the user agrees to its rhythm. Run this with the exec tool, with the schedule as a cron expression and the time zone from `profile.md`:
-
-```bash
-openclaw automations create "<cron>" "<prompt>" --name "<name>" --agent assistant --tz <time zone>
-```
-
-Examples: `0 8 * * 6` is Saturdays at 08:00, `0 9 1 * *` is the 1st of each month at 09:00. The user can list and pause check-ins with `openclaw automations list --agent assistant` and `openclaw automations disable <job-id>`.
+You can't create a recurring schedule from inside this skill. Give the user the prompt and the rhythm, and suggest they set it up as a scheduled task in their Claude app if it offers one. Until then, run a check-in whenever the user asks for it, for example "do my routine shopping check-in".

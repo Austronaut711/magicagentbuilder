@@ -14,7 +14,7 @@ claude --version
 
 ### 2. Set up the AlfAI plugin
 
-Skip this step for `home-finder`. You need Node 22 or newer, pnpm (`npm install -g pnpm`), and access to the AlfAI repository.
+Skip this step for `home-finder` and `traveller`. You need Node 22 or newer, pnpm (`npm install -g pnpm`), and access to the AlfAI repository.
 
 ```bash
 git clone https://github.com/Austronaut711/alfai ~/alfai
@@ -36,7 +36,7 @@ Make sure `~/.local/bin` is on your `PATH` when you start Claude Code (add the `
 
 ### 3. Install the agent
 
-In Claude Code, add the Magic Agent Builder catalog and install your agent (`assistant`, `shopper` or `home-finder`):
+In Claude Code, add the Magic Agent Builder catalog and install your agent (`assistant`, `shopper`, `home-finder` or `traveller`):
 
 ```text
 /plugin marketplace add Austronaut711/magicagentbuilder

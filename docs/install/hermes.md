@@ -23,7 +23,7 @@ Add the `export` line to your `~/.bashrc` or `~/.zshrc` so `hermes` is found in 
 git clone https://github.com/Austronaut711/magicagentbuilder ~/magicagentbuilder
 ```
 
-Choose your agent (`assistant`, `shopper` or `home-finder`):
+Choose your agent (`assistant`, `shopper`, `home-finder` or `traveller`):
 
 ```bash
 AGENT=assistant
@@ -33,7 +33,7 @@ Keep this terminal open: the next steps use `$AGENT`.
 
 ## 3. Set up the AlfAI plugin
 
-Skip this step for `home-finder`.
+Skip this step for `home-finder` and `traveller`.
 
 You need Node 22 or newer, pnpm (`npm install -g pnpm`), and access to the AlfAI repository.
 
@@ -72,7 +72,7 @@ hermes -p $AGENT setup
 
 ## 5. Connect AlfAI
 
-Skip this step for `home-finder`.
+Skip this step for `home-finder` and `traveller`.
 
 ```bash
 hermes -p $AGENT mcp add alfai --command "$HOME/.local/bin/alfai-plugin" \

@@ -1,0 +1,26 @@
+{
+  "name": "traveller",
+  "displayName": "Traveller",
+  "version": "0.1.0",
+  "description": "Plans your trips and what to do there: flights, trains and stays, fare watches, trip folders and reminders, restaurants and events at the destination, and bookings after your yes.",
+  "author": {
+    "name": "Magic Agent Builder"
+  },
+  "repository": "https://github.com/Austronaut711/magicagentbuilder",
+  "keywords": [
+    "travel",
+    "flights",
+    "hotels",
+    "assistant",
+    "local",
+    "events",
+    "restaurants",
+    "culture",
+    "bookings",
+    "appointments",
+    "calendar",
+    "scheduling",
+    "email",
+    "triage"
+  ]
+}

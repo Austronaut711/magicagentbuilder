@@ -8,7 +8,7 @@
     {
       "name": "assistant",
       "source": "./dist/assistant/claude",
-      "description": "A personal assistant with skills for your day, inbox, calendar, travel, bookings, what's nearby, shopping, deals and home search. It drafts and proposes; you approve anything that sends, books, buys or deletes."
+      "description": "A personal assistant with skills for your day, inbox, calendar, travel, bookings, what's on, shopping, deals and home search. It drafts and proposes; you approve anything that sends, books, buys or deletes."
     },
     {
       "name": "home-finder",
@@ -19,6 +19,11 @@
       "name": "shopper",
       "source": "./dist/shopper/claude",
       "description": "A shopping agent: finds what you need at certified web shops, hunts for discounts, and reserves only what you approve."
+    },
+    {
+      "name": "traveller",
+      "source": "./dist/traveller/claude",
+      "description": "Plans your trips and what to do there: flights, trains and stays, fare watches, trip folders and reminders, restaurants and events at the destination, and bookings after your yes."
     }
   ]
 }
