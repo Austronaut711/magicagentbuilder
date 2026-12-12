@@ -71,7 +71,7 @@ OpenClaw and Hermes run a gateway that connects your agent to Telegram, WhatsApp
 | --- | --- | --- |
 | Offers and rebates | Off | Shops may send you promotions, price drops and rebates, filtered by type, category, shop and how often. "Stop offers" turns them off at once. |
 | Auto-buy | Off | The agent may reserve without asking, but only within your limits: amount per order and per month, items on your routine list or watch-list targets, certified AlfAI shops only. It tells you right after; the shop still approves and you still pay. |
-| Shops outside AlfAI | Show | When a non-AlfAI shop is cheapest, the discount hunter shows it with a link, marked as not certified. You buy there yourself. |
+| Shops outside AlfAI | Show | When a non-AlfAI shop is cheapest, the discount hunter shows it with a link, marked as not certified. You buy there yourself: the agent only buys at AlfAI shops, even if a checkout skill like Shop or Rye is installed. |
 | Shared wishes | Off | Items on your wish list can be shared, one by one, with the certified shops they relate to, so those shops can send you details and offers for exactly those items. You can choose to show a price limit per item so shops can make an offer; they never see your private target price, budget, other wishes, name or contact. |
 | Shared trip requests | Off | When travel providers join AlfAI: share a planned trip (destination, dates, travellers, class) with the airlines, hotels and platforms serving it, so they can make offers. No name or contact; a price limit only if you choose to add one for that trip. |
 | Not-yet-certified AlfAI shops | Off | Proposed only if you turn it on. |

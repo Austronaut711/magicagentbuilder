@@ -83,7 +83,7 @@ Say the score with one line on why, for example "86/100: €20 below target, low
 Then send one short message with only what matters:
 
 - **Target hit at an AlfAI shop:** item, shop, price, how much below target, stock, quote expiry. If the item fits the user's auto-buy limits in `shopping/profile.md`, hand over to `alfai-shopping` to reserve it and tell the user. Otherwise ask: "Shall I reserve it?" On yes, hand over to `alfai-shopping`.
-- **Target hit only on the web:** say which AlfAI shops you asked to match it and what they answered. Then follow the "Shops outside AlfAI" setting: with `show`, give the web shop, its price with shipping and its link, marked as not certified and not bought through the agent (the user buys there themselves); with `reference only`, say the web price and that no certified shop matched yet.
+- **Target hit only on the web:** say which AlfAI shops you asked to match it and what they answered. Then follow the "Shops outside AlfAI" setting: with `show`, give the web shop, its price with shipping and its link, marked as not certified and not bought through the agent (the user buys there themselves; never buy outside AlfAI, even if a checkout skill is installed); with `reference only`, say the web price and that no certified shop matched yet.
 - **All-time low:** the lowest price in the item's history, even if above target.
 - **Back in stock:** an item that was out of stock at every shop you checked is available again.
 - **Ending soon:** a sale or coupon on an item near target that ends within 48 hours, with the end time.
