@@ -2,7 +2,7 @@
   "name": "assistant",
   "displayName": "Assistant",
   "version": "0.1.0",
-  "description": "A personal assistant with skills for your day, inbox, calendar, family, travel, bookings, what's on, shopping, deals, gifts, returns and home search. It drafts and proposes; you approve anything that sends, books, buys or deletes.",
+  "description": "A personal assistant with skills for your day, inbox, calendar, family, travel, bookings, what's on, shopping, deals, gifts, returns, your trusted circle of friends and home search. It drafts and proposes; you approve anything that sends, books, buys or deletes.",
   "author": {
     "name": "Magic Agent Builder"
   },
@@ -41,6 +41,9 @@
     "occasions",
     "returns",
     "refunds",
-    "claims"
+    "claims",
+    "friends",
+    "recommendations",
+    "group-buying"
   ]
 }

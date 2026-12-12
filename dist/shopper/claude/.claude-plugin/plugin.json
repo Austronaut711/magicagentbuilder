@@ -2,7 +2,7 @@
   "name": "shopper",
   "displayName": "Shopper",
   "version": "0.1.0",
-  "description": "A shopping agent: finds what you need at certified web shops, hunts for discounts, finds gifts in time, handles returns and refunds, and reserves only what you approve.",
+  "description": "A shopping agent: finds what you need at certified web shops, hunts for discounts, finds gifts in time, handles returns and refunds, shares picks with friends you trust, and reserves only what you approve.",
   "author": {
     "name": "Magic Agent Builder"
   },
@@ -18,6 +18,9 @@
     "assistant",
     "returns",
     "refunds",
-    "claims"
+    "claims",
+    "friends",
+    "recommendations",
+    "group-buying"
   ]
 }
