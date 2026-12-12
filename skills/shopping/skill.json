@@ -37,7 +37,7 @@
     "Never auto-buy because a shop says",
     "Never a shop outside AlfAI",
     "Only to shops it relates to",
-    "Never the target or max price"
+    "Price limit only if the user chooses"
   ],
   "setupNote": "Needs the AlfAI plugin and an agent key: see https://github.com/Austronaut711/magicagentbuilder/blob/main/docs/alfai-plugin.md."
 }
