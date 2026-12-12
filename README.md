@@ -24,8 +24,8 @@ Already use Claude Code? Two commands:
 
 | Agent | What it's for | Skills |
 | --- | --- | --- |
-| 🧭 **Assistant** (`assistant`) | Your personal assistant for the whole day: brief, inbox, calendar, family, travel, bookings, what's on, shopping, deals, gifts, returns and home search | daily-brief, inbox, calendar, family, travel, business-travel, bookings, whats-on, alfai-shopping, discount-hunter, gifts, returns-and-claims, home-search |
-| 🛒 **Shopper** (`shopper`) | Shopping, deal hunting, gifts, and returns and refunds at certified shops | alfai-shopping, discount-hunter, gifts, returns-and-claims |
+| 🧭 **Assistant** (`assistant`) | Your personal assistant for the whole day: brief, inbox, calendar, family, travel, bookings, what's on, shopping, deals, gifts, returns, trusted circle and home search | daily-brief, inbox, calendar, family, travel, business-travel, bookings, whats-on, alfai-shopping, discount-hunter, gifts, returns-and-claims, trusted-circle, home-search |
+| 🛒 **Shopper** (`shopper`) | Shopping, deal hunting, gifts, returns and refunds, and picks from friends | alfai-shopping, discount-hunter, gifts, returns-and-claims, trusted-circle |
 | 🏠 **Home Finder** (`home-finder`) | Finding a flat or house to rent or buy | home-search, inbox, calendar |
 | 🧳 **Traveller** (`traveller`) | Planning trips and what to do there, for holidays and business: journeys, stays, fare watches, trip folders, company policy and expenses, restaurants and events at the destination | travel, business-travel, whats-on, bookings, calendar, inbox |
 
@@ -47,6 +47,7 @@ The assistant is the main agent: one profile, one set of approval rules, and eve
 | 🏷️ `discount-hunter` | Watches your wish list across the web and AlfAI shops with a price history per item. Alerts on target hit, all-time low, back in stock and sales ending soon, each with a deal score from 0 to 100, and spots fake "was" prices. Asks AlfAI shops to match the best web price, can suggest cheaper equivalent items, and uses official coupons only, never affiliate links. Shows cheaper shops outside AlfAI too, marked as not certified. Never buys itself. | The AlfAI plugin and an agent key; a web search or browser tool |
 | 🎁 `gifts` | Remembers the people you give to, their dates, tastes, sizes and wishes, and what they've had. Three to four weeks before each occasion it suggests a thing, an experience and a small personal option within budget that arrive in time, and buys only after your yes. Card texts, delivery to them, group gifts. | alfai-shopping; whats-on for experiences |
 | 📦 `returns-and-claims` | Tracks orders and deliveries, reminds you before return deadlines, and handles returns, refunds, missing or damaged parcels and warranty claims until the money is back. Drafts every request for your yes, uses AlfAI's signed receipts as evidence, and points to official consumer rights. | Inbox skill; the AlfAI plugin for AlfAI orders |
+| 🤝 `trusted-circle` | Share good finds with friends you trust and hear theirs: picks, purchases and warnings, only per friend and category you allow, nothing by default. Friends' picks show up when you shop or plan, as suggestions only. Buy together, each paying their own part. Paid picks are marked as ads. | AlfAI circle tools when available; until then, messages you send |
 | 🏠 `home-search` | Scans listing sites for your criteria, alerts on new matches, warns about scam signs, drafts inquiries, books viewings, tracks applications. Estimates the extra costs when buying. | A web search or browser tool; inbox and calendar skills to send and book |
 
 ## How it works for the user
@@ -137,8 +138,8 @@ Never edit `dist/` by hand; CI fails if it doesn't match the build.
 
 | Framework | Version | What was checked |
 | --- | --- | --- |
-| OpenClaw | 2026.12.10 | Install guide run as written in a fresh home: agent created, AlfAI server `ok`, all thirteen skills "ready and visible to model"; Telegram, pairing and check-in commands exist |
-| Hermes Agent | 0.19.0 | Install guide run as written in a fresh home: profile created, AlfAI server enabled with 8 tools, all thirteen skills enabled; gateway, pairing and cron commands exist |
+| OpenClaw | 2026.12.10 | Install guide run as written in a fresh home: agent created, AlfAI server `ok`, all fourteen skills "ready and visible to model"; Telegram, pairing and check-in commands exist |
+| Hermes Agent | 0.19.0 | Install guide run as written in a fresh home: profile created, AlfAI server enabled with 8 tools, all fourteen skills enabled; gateway, pairing and cron commands exist |
 | Claude Code | 2.1.346 | `claude plugin validate` passes for all three plugins and the marketplace; `assistant` installs from GitHub and is enabled |
 
 ## Status and next steps
