@@ -66,9 +66,33 @@ With the travel skill, for a trip by car: the route, tolls and vignettes needed 
 
 ## Rentals, sharing and passes
 
-- **Rental cars:** for trips, compare rental options at the destination by total price, insurance included, fuel or charging policy, mileage, pickup times and deposit. Book only after the user's yes, at the payment step the user pays.
+- **Rental cars:** for trips, compare rental options at the destination by the **true total**, not the headline price. Book only after the user's yes; at the payment step the user pays. See "Comparing rental cars" below.
 - **Sharing:** car, bike and scooter sharing near the user, if they use it.
 - **Passes:** remind before a transport pass expires and compare it with what the user actually travels, if they share that.
+
+## Comparing rental cars
+
+The cheapest headline price is often not the cheapest rental. For each option, read the rental terms (the provider's page or the booking site's "important information") and show:
+
+1. **Damage excess:** how much the user pays if the car is damaged or stolen (the excess or deductible), for example "€1,500 excess".
+2. **What the insurance covers:** collision damage (CDW), theft, third-party liability, and what's excluded: glass and windscreen, tyres, underbody, roof, keys, interior, towing. Exclusions are where most surprise charges come from.
+3. **Excess reduction:** the price per day to reduce the excess to zero at the desk, and the total for the rental. Mention that separate excess insurance from an independent insurer often costs less, and that some credit cards include rental cover: the user should check their card's terms with the issuer. Don't claim a card covers them.
+4. **Deposit:** the amount held on the card at pickup, and whether a credit card is required (debit cards are often refused).
+5. **Fuel or charging policy:** full-to-full is usually fairest; flag pre-paid fuel and charging fees for EVs.
+6. **Mileage:** unlimited or a limit, and the price per extra km.
+7. **Extra fees:** young or senior driver, extra driver, one-way drop-off, cross-border travel (and which countries are allowed), out-of-hours pickup, child seats, winter tyres or snow chains where required, airport or station surcharge.
+8. **The provider's damage record:** reviews about damage claims and disputes, with the source. Mark a provider with many complaints about damage charges.
+
+Show the comparison as the true total for the user's dates with full cover, and the total with the basic excess, best first, for example:
+
+```text
+1. Sixt, VW Golf · €312 total with zero excess (€214 + €98 reduction) · deposit €300 · full-to-full · unlimited km
+2. Cheapcars, Seat Leon · €268 with €1,800 excess, €371 with zero excess · deposit €1,800 · pre-paid fuel · glass and tyres excluded
+```
+
+Recommend one and say why in one line.
+
+**At pickup and return:** remind the user to walk around the car with the agent, film or photograph every side, the wheels, the windscreen, the interior and the fuel gauge and mileage, and make sure every existing damage is on the pickup form before driving off. Do the same at return, and ask for a signed return confirmation. Keep the photos' location noted in the trip folder; if a damage charge arrives later, the returns-and-claims skill can help contest it.
 
 ## Costs
 
