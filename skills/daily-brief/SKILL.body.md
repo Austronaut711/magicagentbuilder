@@ -16,6 +16,7 @@ Read `profile.md` for the time zone and working hours, and `brief/profile.md` fo
 2. **Inbox:** messages from the last 24 hours that need the user: from VIPs in `inbox/profile.md`, with a question or a deadline, or replies they are waiting for. Not newsletters or notifications, unless the profile says so.
 3. **Tasks:** due today or overdue, if a task tool is connected.
 4. **Shopping:** proposals waiting for a yes in `shopping/log.md`, and occasions coming up in the next four weeks, if the shopping skill is in use.
+5. **Deals:** watch-list items that hit or came close to their target since yesterday, from `deals/log.md`, if the discount hunter is in use.
 
 If a tool is not connected, leave that part out and add one line at the end: "Not included: <what>, because <tool> isn't connected."
 
@@ -43,7 +44,7 @@ Leave out empty sections. End with at most one question.
 Ask, a few at a time:
 
 1. What time the brief should arrive, and on which days (default: working days, 30 minutes before the start of work).
-2. What to include: calendar, inbox, tasks, shopping (default: everything connected).
+2. What to include: calendar, inbox, tasks, shopping, deals (default: everything connected).
 3. Anything to always skip, for example newsletters or a project's notifications.
 4. Whether to stay quiet on days with nothing that needs them (default: no, send a one-line brief).
 
@@ -53,7 +54,7 @@ Write the answers to `brief/profile.md`:
 # Brief profile
 
 Time: <HH:MM> on <days>
-Include: <calendar, inbox, tasks, shopping>
+Include: <calendar, inbox, tasks, shopping, deals>
 Skip: <list>
 Quiet days: <yes or no>
 ```

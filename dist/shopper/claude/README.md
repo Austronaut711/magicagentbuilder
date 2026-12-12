@@ -2,7 +2,7 @@
 
 # 🛒 Shopper for Claude
 
-A shopping-only agent: finds what you need at certified web shops, compares quotes, and reserves only what you approve.
+A shopping agent: finds what you need at certified web shops, hunts for discounts, and reserves only what you approve.
 
 ## Claude Code
 
@@ -20,3 +20,4 @@ Zip each folder in `skills/` and upload it under Settings → Capabilities → S
 ## What each skill needs
 
 - **alfai-shopping:** Needs the AlfAI plugin (`alfai-plugin`) and an agent key from `alfai-plugin keys my-agent`. Until the plugin is on npm, run it from the AlfAI repository and point the `alfai` server's command at it: see https://github.com/Austronaut711/alfai/tree/main/packages/plugin/blueprint.
+- **discount-hunter:** Uses the same AlfAI plugin and agent key as alfai-shopping, plus a web search or browser tool if your framework has one. Reads the shopping profile for region, shops and values.

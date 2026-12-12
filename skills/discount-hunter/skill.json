@@ -1,0 +1,35 @@
+{
+  "name": "discount-hunter",
+  "description": "Watch the user's wish list across the web and AlfAI shops, and get the best price: alert on drops and deals, negotiate with AlfAI shops. Never buys.",
+  "emoji": "🏷️",
+  "tags": [
+    "shopping",
+    "deals",
+    "price-watch"
+  ],
+  "category": "shopping",
+  "dataDir": "deals",
+  "files": [],
+  "mcpServers": {
+    "alfai": {
+      "command": "alfai-plugin",
+      "args": [],
+      "env": {
+        "ALFAI_AGENT_KEY_FILE": "~/.alfai/my-agent.jwk"
+      }
+    }
+  },
+  "requiredTools": [
+    "find_shops",
+    "list_products",
+    "ask_agent",
+    "request_quote"
+  ],
+  "mustContain": [
+    "Never buys",
+    "Watch with list prices",
+    "off by default",
+    "Web prices are evidence"
+  ],
+  "setupNote": "Uses the same AlfAI plugin and agent key as alfai-shopping, plus a web search or browser tool if your framework has one. Reads the shopping profile for region, shops and values."
+}

@@ -2,7 +2,7 @@
 
 # 🧭 Assistant for Hermes Agent
 
-A personal assistant with skills for your day, inbox, calendar and shopping. It drafts and proposes; you approve anything that sends, books, buys or deletes.
+A personal assistant with skills for your day, inbox, calendar, shopping and deals. It drafts and proposes; you approve anything that sends, books, buys or deletes.
 
 Tested with Hermes Agent 0.19.0. Run these from this folder.
 
@@ -39,5 +39,6 @@ Start a chat with `assistant chat` (or `hermes -p assistant chat`) and say "set 
 - **inbox:** Uses the email tool connected in your framework (for example a Gmail or Outlook MCP server or connector).
 - **calendar:** Uses the calendar tool connected in your framework (for example a Google Calendar or Outlook MCP server or connector).
 - **alfai-shopping:** Needs the AlfAI plugin (`alfai-plugin`) and an agent key from `alfai-plugin keys my-agent`. Until the plugin is on npm, run it from the AlfAI repository and point the `alfai` server's command at it: see https://github.com/Austronaut711/alfai/tree/main/packages/plugin/blueprint.
+- **discount-hunter:** Uses the same AlfAI plugin and agent key as alfai-shopping, plus a web search or browser tool if your framework has one. Reads the shopping profile for region, shops and values.
 
 Email, calendar and tasks come from the tools you have connected in Hermes.

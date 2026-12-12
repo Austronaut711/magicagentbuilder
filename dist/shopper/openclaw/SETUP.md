@@ -2,7 +2,7 @@
 
 # 🛒 Shopper for OpenClaw
 
-A shopping-only agent: finds what you need at certified web shops, compares quotes, and reserves only what you approve.
+A shopping agent: finds what you need at certified web shops, hunts for discounts, and reserves only what you approve.
 
 Tested with OpenClaw 2026.12.10. Run these from this folder.
 
@@ -29,6 +29,7 @@ Pass values with `--env`: a variable you `export` in your shell does not reach t
 
 ```bash
 openclaw skills install ./skills/alfai-shopping --agent shopper
+openclaw skills install ./skills/discount-hunter --agent shopper
 openclaw skills check --agent shopper
 ```
 
@@ -37,5 +38,6 @@ Each skill should be listed under "Ready and visible to model". Then run `opencl
 ## What each skill needs
 
 - **alfai-shopping:** Needs the AlfAI plugin (`alfai-plugin`) and an agent key from `alfai-plugin keys my-agent`. Until the plugin is on npm, run it from the AlfAI repository and point the `alfai` server's command at it: see https://github.com/Austronaut711/alfai/tree/main/packages/plugin/blueprint.
+- **discount-hunter:** Uses the same AlfAI plugin and agent key as alfai-shopping, plus a web search or browser tool if your framework has one. Reads the shopping profile for region, shops and values.
 
 Email, calendar and tasks come from the tools you have connected in OpenClaw.

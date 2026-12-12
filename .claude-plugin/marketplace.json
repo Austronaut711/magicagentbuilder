@@ -8,12 +8,12 @@
     {
       "name": "assistant",
       "source": "./dist/assistant/claude",
-      "description": "A personal assistant with skills for your day, inbox, calendar and shopping. It drafts and proposes; you approve anything that sends, books, buys or deletes."
+      "description": "A personal assistant with skills for your day, inbox, calendar, shopping and deals. It drafts and proposes; you approve anything that sends, books, buys or deletes."
     },
     {
       "name": "shopper",
       "source": "./dist/shopper/claude",
-      "description": "A shopping-only agent: finds what you need at certified web shops, compares quotes, and reserves only what you approve."
+      "description": "A shopping agent: finds what you need at certified web shops, hunts for discounts, and reserves only what you approve."
     }
   ]
 }

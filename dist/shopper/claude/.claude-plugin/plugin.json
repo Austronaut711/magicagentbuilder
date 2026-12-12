@@ -2,7 +2,7 @@
   "name": "shopper",
   "displayName": "Shopper",
   "version": "0.1.0",
-  "description": "A shopping-only agent: finds what you need at certified web shops, compares quotes, and reserves only what you approve.",
+  "description": "A shopping agent: finds what you need at certified web shops, hunts for discounts, and reserves only what you approve.",
   "author": {
     "name": "Magic Agent Builder"
   },
@@ -10,6 +10,8 @@
   "keywords": [
     "shopping",
     "commerce",
-    "a2a"
+    "a2a",
+    "deals",
+    "price-watch"
   ]
 }
