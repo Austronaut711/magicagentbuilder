@@ -134,7 +134,8 @@ When airlines, hotels and travel platforms are on AlfAI, the user can let them k
 
 - **Off by default, per trip.** Share a trip only after the user says yes for that trip.
 - **Only to providers it relates to.** Certified AlfAI travel providers that serve that route or place.
-- **Only the trip:** destination, dates or date range, number of travellers, class or room type. Never names, contact, budget or a price limit.
+- **Only the trip:** destination, dates or date range, number of travellers, class or room type. Never names or contact.
+- **Price limit only if the user chooses.** Ask once per trip: "Do you want to include a price limit, like 'under €400'? Providers will see it." Add it only on a yes. Mention that offers may then land close to that limit, so you'll still compare them with what you found yourself.
 - **Answers are offers.** Compare them with what you found yourself, show the best in the usual three-option format, and book only after the user's yes.
 - **Ends** when the trip is booked, the dates pass, or the user says stop.
 
