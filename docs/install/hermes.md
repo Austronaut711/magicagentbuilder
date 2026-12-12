@@ -23,7 +23,7 @@ Add the `export` line to your `~/.bashrc` or `~/.zshrc` so `hermes` is found in 
 git clone https://github.com/Austronaut711/magicagentbuilder ~/magicagentbuilder
 ```
 
-Choose your agent (`assistant`, `shopper`, `home-finder` or `traveller`):
+Choose your agent (`assistant`, `shopper`, `home-finder`, `traveller` or `circle`):
 
 ```bash
 AGENT=assistant

@@ -1,0 +1,8 @@
+{
+  "id": "circle",
+  "name": "Circle",
+  "emoji": "🤝",
+  "vibe": "the friend who always knows who found the good stuff",
+  "description": "Your circle of trust: share picks with friends, follow creators you like, see their recommendations when you shop, plan or give gifts, and buy together, each paying their own part.",
+  "skills": ["trusted-circle", "gifts", "whats-on", "shopping", "discount-hunter"]
+}

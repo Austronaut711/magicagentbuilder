@@ -1,0 +1,27 @@
+{
+  "name": "circle",
+  "displayName": "Circle",
+  "version": "0.1.0",
+  "description": "Your circle of trust: share picks with friends, follow creators you like, see their recommendations when you shop, plan or give gifts, and buy together, each paying their own part.",
+  "author": {
+    "name": "Magic Agent Builder"
+  },
+  "repository": "https://github.com/Austronaut711/magicagentbuilder",
+  "keywords": [
+    "friends",
+    "recommendations",
+    "group-buying",
+    "shopping",
+    "assistant",
+    "gifts",
+    "occasions",
+    "local",
+    "events",
+    "restaurants",
+    "culture",
+    "commerce",
+    "a2a",
+    "deals",
+    "price-watch"
+  ]
+}

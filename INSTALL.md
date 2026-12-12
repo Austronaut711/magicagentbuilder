@@ -10,6 +10,7 @@ Pick an agent, pick your framework, and follow that framework's guide from top t
 | 🛒 Shopper | `shopper` | Shopping, deal hunting, gifts, returns and refunds at certified shops | Yes |
 | 🏠 Home Finder | `home-finder` | Finding a flat or house to rent or buy | No |
 | 🧳 Traveller | `traveller` | Trips and what to do there: journeys, stays, fare watches, restaurants and events at the destination | No |
+| 🤝 Circle | `circle` | Picks from friends and creators you follow, used when you shop, give gifts or go out; group buys | Yes |
 
 You'll use the id in the commands, for example `AGENT=assistant`.
 
@@ -27,7 +28,7 @@ Not sure? OpenClaw and Hermes run in the background and message you on your phon
 
 1. Install the framework and choose a model.
 2. Get this repository.
-3. Set up the AlfAI plugin and your agent key (Assistant and Shopper only).
+3. Set up the AlfAI plugin and your agent key (Assistant, Shopper and Circle).
 4. Create the agent and install its skills.
 5. Connect a chat app (OpenClaw and Hermes).
 6. First chat: the agent asks a few questions and saves your preferences.

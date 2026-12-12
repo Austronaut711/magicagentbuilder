@@ -31,7 +31,7 @@ openclaw --version
 git clone https://github.com/Austronaut711/magicagentbuilder ~/magicagentbuilder
 ```
 
-Choose your agent (`assistant`, `shopper`, `home-finder` or `traveller`):
+Choose your agent (`assistant`, `shopper`, `home-finder`, `traveller` or `circle`):
 
 ```bash
 AGENT=assistant

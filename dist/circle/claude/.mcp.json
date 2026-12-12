@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "alfai": {
+      "command": "alfai-plugin",
+      "args": [],
+      "env": {
+        "ALFAI_AGENT_KEY_FILE": "${HOME}/.alfai/my-agent.jwk"
+      }
+    }
+  }
+}

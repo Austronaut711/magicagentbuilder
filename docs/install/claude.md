@@ -36,7 +36,7 @@ Make sure `~/.local/bin` is on your `PATH` when you start Claude Code (add the `
 
 ### 3. Install the agent
 
-In Claude Code, add the Magic Agent Builder catalog and install your agent (`assistant`, `shopper`, `home-finder` or `traveller`):
+In Claude Code, add the Magic Agent Builder catalog and install your agent (`assistant`, `shopper`, `home-finder`, `traveller` or `circle`):
 
 ```text
 /plugin marketplace add Austronaut711/magicagentbuilder

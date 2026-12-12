@@ -11,6 +11,11 @@
       "description": "A personal assistant with skills for your day, inbox, calendar, family, travel, bookings, what's on, shopping, deals, gifts, returns, your trusted circle of friends and home search. It drafts and proposes; you approve anything that sends, books, buys or deletes."
     },
     {
+      "name": "circle",
+      "source": "./dist/circle/claude",
+      "description": "Your circle of trust: share picks with friends, follow creators you like, see their recommendations when you shop, plan or give gifts, and buy together, each paying their own part."
+    },
+    {
       "name": "home-finder",
       "source": "./dist/home-finder/claude",
       "description": "Finds a home to rent or buy: scans listings, alerts on new matches, drafts inquiries, books viewings after your yes, and tracks applications."

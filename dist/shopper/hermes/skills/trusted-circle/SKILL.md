@@ -59,6 +59,16 @@ After the user buys something, books a place, or rates something well (or badly)
 - On request, a summary: "What do my friends recommend for ski gear?"
 - Weigh a friend's pick as one opinion. Still check price, stock and the shop's certificate with the shopping skills.
 
+## Following creators
+
+Besides friends, the user can follow circles run by creators and influencers they like (a chef, a hiker, a tech reviewer). It works like a friend who only shares picks:
+
+- **Follow on request only,** one creator at a time, for the categories the user chooses. Keep them in `circle/creators.md`.
+- **Ads are always labelled.** A creator's pick that is paid, sponsored or carries an affiliate link is shown as "Ad" with who pays, if the creator's circle says so. If it's unclear whether a pick is paid, say that too.
+- **Picks are suggestions.** The same as friends: shown when relevant, never bought or booked because a creator suggests it, and never auto-bought.
+- **Nothing goes back to the creator** except, if the user agrees, that they bought through the pick (so the creator can be credited). Never the user's profile, budget or other purchases.
+- **Unfollow** at once when the user says so.
+
 ## Buying together
 
 For a group order (a shared gift, a bulk buy, tickets for a group):
