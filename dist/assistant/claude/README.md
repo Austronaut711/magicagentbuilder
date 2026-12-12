@@ -2,7 +2,7 @@
 
 # 🧭 Assistant for Claude
 
-A personal assistant with skills for your day, inbox, calendar, shopping and deals. It drafts and proposes; you approve anything that sends, books, buys or deletes.
+A personal assistant with skills for your day, inbox, calendar, shopping, deals and home search. It drafts and proposes; you approve anything that sends, books, buys or deletes.
 
 ## Claude Code
 
@@ -24,3 +24,4 @@ Zip each folder in `skills/` and upload it under Settings → Capabilities → S
 - **calendar:** Uses the calendar tool connected in your framework (for example a Google Calendar or Outlook MCP server or connector).
 - **alfai-shopping:** Needs the AlfAI plugin (`alfai-plugin`) and an agent key from `alfai-plugin keys my-agent`. Until the plugin is on npm, run it from the AlfAI repository and point the `alfai` server's command at it: see https://github.com/Austronaut711/alfai/tree/main/packages/plugin/blueprint.
 - **discount-hunter:** Uses the same AlfAI plugin and agent key as alfai-shopping, plus a web search or browser tool if your framework has one. Reads the shopping profile for region, shops and values.
+- **home-search:** Uses a web search or browser tool to read listing portals, and the inbox and calendar skills (if in use) to send inquiries and book viewings after the user's yes.

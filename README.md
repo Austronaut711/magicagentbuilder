@@ -2,8 +2,8 @@
 
 Personal agents built from shared skills, packaged for several agent frameworks from one source.
 
-- **Skills** are the building blocks: shopping, discount hunter, daily brief, inbox, calendar. Each is written once.
-- **Agents** are a persona, rules and a list of skills. `assistant` uses all five; `shopper` uses shopping and the discount hunter.
+- **Skills** are the building blocks: shopping, discount hunter, home search, daily brief, inbox, calendar. Each is written once.
+- **Agents** are a persona, rules and a list of skills. `assistant` uses all six; `shopper` uses shopping and the discount hunter; `home-finder` uses home search, inbox and calendar.
 - **Frameworks** get a generated package per agent: OpenClaw, Hermes Agent and Claude (Claude Code plugin and Claude app skills).
 
 A fix to a rule goes into the core once, and `npm run build` puts it into every framework.
@@ -12,8 +12,9 @@ A fix to a rule goes into the core once, and `npm run build` puts it into every 
 
 | Agent | Skills | OpenClaw | Hermes | Claude |
 | --- | --- | --- | --- | --- |
-| 🧭 Assistant | daily-brief, inbox, calendar, alfai-shopping, discount-hunter | [setup](dist/assistant/openclaw/SETUP.md) | [setup](dist/assistant/hermes/SETUP.md) | [setup](dist/assistant/claude/README.md) |
+| 🧭 Assistant | daily-brief, inbox, calendar, alfai-shopping, discount-hunter, home-search | [setup](dist/assistant/openclaw/SETUP.md) | [setup](dist/assistant/hermes/SETUP.md) | [setup](dist/assistant/claude/README.md) |
 | 🛒 Shopper | alfai-shopping, discount-hunter | [setup](dist/shopper/openclaw/SETUP.md) | [setup](dist/shopper/hermes/SETUP.md) | [setup](dist/shopper/claude/README.md) |
+| 🏠 Home Finder | home-search, inbox, calendar | [setup](dist/home-finder/openclaw/SETUP.md) | [setup](dist/home-finder/hermes/SETUP.md) | [setup](dist/home-finder/claude/README.md) |
 
 Claude Code users can add the whole catalog:
 
@@ -31,6 +32,7 @@ Claude Code users can add the whole catalog:
 | 📅 `calendar` | Finds slots, protects focus time, books only after a yes. | A calendar tool |
 | 🛒 `alfai-shopping` | Finds certified web shops through AlfAI, compares quotes, buys only after a yes or within the user's auto-buy limits. Offers, rebates and auto-buy are opt-in. | The AlfAI plugin and an agent key |
 | 🏷️ `discount-hunter` | Watches your wish list across the web and AlfAI shops, alerts on drops and deals, and asks AlfAI shops to match the best web price. Never buys. | The AlfAI plugin and an agent key; a web search or browser tool |
+| 🏠 `home-search` | Finds a home to rent or buy: scans listings, alerts on new matches, warns about scams, drafts inquiries, plans viewings, tracks applications. | A web search or browser tool; inbox and calendar skills to send and book |
 
 Every skill keeps the user's preferences in a profile file with the agent (`profile.md` for shared basics, `<skill>/profile.md` for each skill) and asks for them in a short setup interview the first time.
 
@@ -66,8 +68,8 @@ npm run check   # validate the cores and fail if dist/ is out of date (CI runs t
 
 | Framework | Version | What was checked |
 | --- | --- | --- |
-| OpenClaw | 2026.12.10 | Generated setup run as written: agent created, AlfAI server `ok`, all five skills "ready and visible to model" |
-| Hermes Agent | 0.19.0 | Generated setup run as written: profile created, AlfAI server enabled with 8 tools, all five skills enabled |
-| Claude Code | 2.1.346 | `claude plugin validate` passes for both plugins and the marketplace; `assistant` installs from the marketplace and is enabled |
+| OpenClaw | 2026.12.10 | Generated setup run as written: agent created, AlfAI server `ok`, all six skills "ready and visible to model" |
+| Hermes Agent | 0.19.0 | Generated setup run as written: profile created, AlfAI server enabled with 8 tools, all six skills enabled |
+| Claude Code | 2.1.346 | `claude plugin validate` passes for all three plugins and the marketplace; `assistant` installs from the marketplace and is enabled |
 
 Not tested yet: live chats with a model, real email and calendar accounts, and a real shop.

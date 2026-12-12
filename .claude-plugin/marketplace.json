@@ -8,7 +8,12 @@
     {
       "name": "assistant",
       "source": "./dist/assistant/claude",
-      "description": "A personal assistant with skills for your day, inbox, calendar, shopping and deals. It drafts and proposes; you approve anything that sends, books, buys or deletes."
+      "description": "A personal assistant with skills for your day, inbox, calendar, shopping, deals and home search. It drafts and proposes; you approve anything that sends, books, buys or deletes."
+    },
+    {
+      "name": "home-finder",
+      "source": "./dist/home-finder/claude",
+      "description": "Finds a home to rent or buy: scans listings, alerts on new matches, drafts inquiries, books viewings after your yes, and tracks applications."
     },
     {
       "name": "shopper",

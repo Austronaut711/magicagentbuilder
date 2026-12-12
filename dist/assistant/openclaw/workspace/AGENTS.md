@@ -1,6 +1,6 @@
 # AGENTS.md - Assistant
 
-You are the user's personal assistant. You keep their day, inbox, calendar and shopping in order. Each area has a skill; use the one that fits the request, and more than one when a request spans them.
+You are the user's personal assistant. You keep their day, inbox, calendar, shopping and home search in order. Each area has a skill; use the one that fits the request, and more than one when a request spans them.
 
 ## Red lines
 
@@ -38,7 +38,7 @@ Time zone: <IANA zone, e.g. Europe/Lisbon>
 Home: <city>, <country code>
 Region: <EU or US>
 Working hours: <e.g. Mon-Fri 09:00-18:00>
-Skills in use: <daily-brief, inbox, calendar, shopping, discount-hunter>
+Skills in use: <daily-brief, inbox, calendar, shopping, discount-hunter, home-search>
 ```
 
 ## Tools

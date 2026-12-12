@@ -1,0 +1,20 @@
+{
+  "name": "home-finder",
+  "displayName": "Home Finder",
+  "version": "0.1.0",
+  "description": "Finds a home to rent or buy: scans listings, alerts on new matches, drafts inquiries, books viewings after your yes, and tracks applications.",
+  "author": {
+    "name": "Magic Agent Builder"
+  },
+  "repository": "https://github.com/Austronaut711/magicagentbuilder",
+  "keywords": [
+    "real-estate",
+    "rent",
+    "buy",
+    "assistant",
+    "email",
+    "triage",
+    "calendar",
+    "scheduling"
+  ]
+}
