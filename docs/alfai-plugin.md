@@ -40,7 +40,6 @@ You should see a reply that names the server `alfai`. Then follow your agent's s
 
 ## Notes
 
-- The `keys` command is in AlfAI pull request 21. Until that is merged, clone that branch in step 1: add `-b alf/S-02-shopping-blueprint` to the `git clone` command.
 - Don't start the plugin with `npx`: its start-up can take longer than OpenClaw's 5-second connect limit.
 - In OpenClaw, pass the key file with `--env`. A variable you `export` in your shell does not reach the Gateway.
 - Tested with OpenClaw 2026.12.10 and Hermes Agent 0.19.0: the server connects with all 8 tools.

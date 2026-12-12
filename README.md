@@ -8,6 +8,8 @@ Personal agents built from shared skills, packaged for several agent frameworks 
 
 A fix to a rule goes into the core once, and `npm run build` puts it into every framework.
 
+**Install:** start with [INSTALL.md](INSTALL.md). It has a step-by-step guide for each framework, from nothing installed to chatting with your agent on Telegram.
+
 ## Agents
 
 | Agent | Skills | OpenClaw | Hermes | Claude |
