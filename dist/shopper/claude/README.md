@@ -4,7 +4,7 @@
 
 # 🛒 Shopper for Claude
 
-A shopping agent: finds what you need at certified web shops, hunts for discounts, and reserves only what you approve.
+A shopping agent: finds what you need at certified web shops, hunts for discounts, finds gifts in time, handles returns and refunds, and reserves only what you approve.
 
 ## Claude Code
 
@@ -23,3 +23,5 @@ Zip each folder in `skills/` and upload it under Settings → Capabilities → S
 
 - **alfai-shopping:** Needs the AlfAI plugin and an agent key: see https://github.com/Austronaut711/magicagentbuilder/blob/main/docs/alfai-plugin.md.
 - **discount-hunter:** Uses the same AlfAI plugin and agent key as alfai-shopping (see https://github.com/Austronaut711/magicagentbuilder/blob/main/docs/alfai-plugin.md), plus a web search or browser tool if your framework has one. Reads the shopping profile for region, shops and values.
+- **gifts:** Uses alfai-shopping and discount-hunter to find and buy gifts at certified shops, whats-on for experience gifts and tickets, and calendar for dates, if in use.
+- **returns-and-claims:** Uses the inbox skill to find order confirmations, shipping and refund emails, and the AlfAI plugin's receipts and shop agents for AlfAI orders, if in use.

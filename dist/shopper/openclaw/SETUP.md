@@ -4,7 +4,7 @@
 
 # 🛒 Shopper for OpenClaw
 
-A shopping agent: finds what you need at certified web shops, hunts for discounts, and reserves only what you approve.
+A shopping agent: finds what you need at certified web shops, hunts for discounts, finds gifts in time, handles returns and refunds, and reserves only what you approve.
 
 Tested with OpenClaw 2026.12.10. Run these from this folder.
 
@@ -32,6 +32,8 @@ Pass values with `--env`: a variable you `export` in your shell does not reach t
 ```bash
 openclaw skills install ./skills/alfai-shopping --agent shopper
 openclaw skills install ./skills/discount-hunter --agent shopper
+openclaw skills install ./skills/gifts --agent shopper
+openclaw skills install ./skills/returns-and-claims --agent shopper
 openclaw skills check --agent shopper
 ```
 
@@ -41,5 +43,7 @@ Each skill should be listed under "Ready and visible to model". Then run `opencl
 
 - **alfai-shopping:** Needs the AlfAI plugin and an agent key: see https://github.com/Austronaut711/magicagentbuilder/blob/main/docs/alfai-plugin.md.
 - **discount-hunter:** Uses the same AlfAI plugin and agent key as alfai-shopping (see https://github.com/Austronaut711/magicagentbuilder/blob/main/docs/alfai-plugin.md), plus a web search or browser tool if your framework has one. Reads the shopping profile for region, shops and values.
+- **gifts:** Uses alfai-shopping and discount-hunter to find and buy gifts at certified shops, whats-on for experience gifts and tickets, and calendar for dates, if in use.
+- **returns-and-claims:** Uses the inbox skill to find order confirmations, shipping and refund emails, and the AlfAI plugin's receipts and shop agents for AlfAI orders, if in use.
 
 Email, calendar and tasks come from the tools you have connected in OpenClaw.

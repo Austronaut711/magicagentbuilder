@@ -1,0 +1,13 @@
+{
+  "name": "gifts",
+  "description": "Never miss a gift: remembers the people the user gives to, their dates and tastes, suggests ideas in time and within budget, and buys only after a yes.",
+  "emoji": "🎁",
+  "tags": ["gifts", "shopping", "occasions", "assistant"],
+  "category": "shopping",
+  "dataDir": "gifts",
+  "files": [],
+  "mcpServers": {},
+  "requiredTools": [],
+  "mustContain": ["Never buy a gift without a yes", "Other people's details", "Never repeat a gift"],
+  "setupNote": "Uses alfai-shopping and discount-hunter to find and buy gifts at certified shops, whats-on for experience gifts and tickets, and calendar for dates, if in use."
+}
