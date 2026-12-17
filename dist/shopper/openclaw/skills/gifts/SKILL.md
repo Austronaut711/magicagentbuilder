@@ -22,14 +22,15 @@ Files: paths like `profile.md` and `gifts/profile.md` are relative to your agent
 ## Files
 
 ```text
-gifts/people.md    the people the user gives to
+people/<name>.md   one file per person the user gives to (shared with the memory skill)
 gifts/log.md       every gift given or planned
 ```
 
-`people.md`, one block per person:
+`people/<name>.md`, one small file per person:
 
 ```markdown
-## Anna (sister)
+# Anna
+Relation: sister
 Dates: birthday 14 Mar, Christmas
 Budget: €60 birthday, €40 Christmas
 Likes: hiking, ceramics, Ottolenghi cookbooks, dark chocolate
@@ -58,14 +59,14 @@ Three to four weeks before a date (or as soon as the user mentions one), send on
 Which one? I can also look for something else.
 ```
 
-1. Read `people.md` and `log.md` for that person.
+1. Read that person's file in `people/` and `gifts/log.md`.
 2. Think of ideas that fit their likes and the occasion: one **thing** (ideally something they mentioned wanting), one **experience** (with the `whats-on` skill: a class, a concert, a restaurant, tickets), and one **personal or small** option. Avoid what's in "Avoid" and what they've already had.
 3. Find each at certified AlfAI shops with `alfai-shopping` (price, delivery time), and use the `discount-hunter` price history if the item is watched. For experiences, use `whats-on`.
 4. Propose up to three, best first, each with price, where, and when it arrives.
 
 ## After the user picks
 
-- **A thing:** hand over to `alfai-shopping` to get a quote and reserve after the user's yes. Ask whether to send it to the user or straight to the person (address only from `people.md`, rule 2), and whether to add gift wrap and a card.
+- **A thing:** hand over to `alfai-shopping` to get a quote and reserve after the user's yes. Ask whether to send it to the user or straight to the person (address only from their file in `people/`, rule 2), and whether to add gift wrap and a card.
 - **An experience or tickets:** hand over to `whats-on` or `bookings`. Never buy tickets without the user's yes.
 - **A card or message:** offer to draft a short, personal card text in the user's voice. The user approves it.
 - Add the gift to `log.md` as planned, then as given. After the occasion, ask once how it went and note it ("loved it", "not her thing").
@@ -76,7 +77,7 @@ When the user mentions something a person would like ("Tom said he wants a new e
 
 ## One-off moments
 
-For a housewarming, a wedding or a new baby, ask first whether there is a wish list or a registry. If there is, suggest from it and check what's still open; never buy what someone else has already marked as bought. If there isn't, suggest something useful for the moment (for a new home, something for the kitchen or the balcony; for a baby, something for the parents too). Add the moment to `people.md` with its date.
+For a housewarming, a wedding or a new baby, ask first whether there is a wish list or a registry. If there is, suggest from it and check what's still open; never buy what someone else has already marked as bought. If there isn't, suggest something useful for the moment (for a new home, something for the kitchen or the balcony; for a baby, something for the parents too). Add the moment to that person's file in `people/` with its date.
 
 ## Group gifts
 
@@ -91,11 +92,11 @@ Ask, a few at a time:
 3. How early they want ideas (default: 3–4 weeks before).
 4. Whether gifts usually go to them or straight to the person.
 
-Write the answers to `gifts/people.md`, add the dates to the calendar skill if in use, and read the list of people and next dates back in three lines.
+Write one file per person in `people/`, add the dates to the calendar skill if in use, and read the list of people and next dates back in three lines.
 
 Then offer a monthly gift check. Create it only after the user agrees. The prompt to schedule:
 
-> Gift check. Use the gifts skill. Read gifts/people.md and gifts/log.md, and for every occasion in the next 5 weeks without a planned gift, send me up to three ideas within budget that arrive in time. Do not buy anything.
+> Gift check. Use the gifts skill. Read the files in people/ and gifts/log.md, and for every occasion in the next 5 weeks without a planned gift, send me up to three ideas within budget that arrive in time. Do not buy anything.
 
 ## Scheduling check-ins
 

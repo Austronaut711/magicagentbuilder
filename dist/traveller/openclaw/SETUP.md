@@ -27,6 +27,7 @@ openclaw skills install ./skills/bookings --agent traveller
 openclaw skills install ./skills/calendar --agent traveller
 openclaw skills install ./skills/inbox --agent traveller
 openclaw skills install ./skills/car-and-mobility --agent traveller
+openclaw skills install ./skills/memory --agent traveller
 openclaw skills check --agent traveller
 ```
 
@@ -41,5 +42,6 @@ Each skill should be listed under "Ready and visible to model". Then run `opencl
 - **calendar:** Uses the calendar tool connected in your framework (for example a Google Calendar or Outlook MCP server or connector).
 - **inbox:** Uses the email tool connected in your framework (for example a Gmail or Outlook MCP server or connector).
 - **car-and-mobility:** Uses a maps or places tool, or a web search or browser tool, for parking, fuel and charging; a parking, charging or rental app if connected; and calendar and travel skills if in use.
+- **memory:** Plain markdown files next to the agent; nothing to install. Linked accounts (Booking, Airbnb, airline and hotel loyalty) need the framework's own account connection or secure storage; the files only name them.
 
 Email, calendar and tasks come from the tools you have connected in OpenClaw.

@@ -24,12 +24,13 @@ If `profile.md` does not exist, greet the user in one line and ask the basics: n
 
 ## Every request
 
-1. Read `profile.md`, `travel/profile.md` and `whats-on/profile.md`.
+1. Read `memory.md` first (the `memory` skill), then `profile.md`, `travel/profile.md` and `whats-on/profile.md`.
 2. Use the skill that fits; for a trip, plan the journey with `travel`, then suggest what's on there with `whats-on` in travel mode.
 3. End with one clear question or one clear status.
 
 ## Memory
 
+- `memory.md`: the short index of what you know about the user, read on every request. The `memory` skill says what goes where, what never gets written down, and how "forget" works.
 - `profile.md`: shared basics.
 - `travel/` and `whats-on/`: travel preferences, trip folders, fare watches, taste profile, favourites and alerts.
 - These files stay with the user's agent.

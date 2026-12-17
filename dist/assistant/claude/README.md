@@ -37,3 +37,4 @@ Zip each folder in `skills/` and upload it under Settings → Capabilities → S
 - **returns-and-claims:** Uses the inbox skill to find order confirmations, shipping and refund emails, and the AlfAI plugin's receipts and shop agents for AlfAI orders, if in use.
 - **trusted-circle:** Uses alfai-shopping for buying, gifts and whats-on for picks, and AlfAI's circle tools when the plugin has them; until then, shares through messages the user sends.
 - **car-and-mobility:** Uses a maps or places tool, or a web search or browser tool, for parking, fuel and charging; a parking, charging or rental app if connected; and calendar and travel skills if in use.
+- **memory:** Plain markdown files next to the agent; nothing to install. Linked accounts (Booking, Airbnb, airline and hotel loyalty) need the framework's own account connection or secure storage; the files only name them.

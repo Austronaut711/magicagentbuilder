@@ -22,6 +22,9 @@
     "commerce",
     "a2a",
     "deals",
-    "price-watch"
+    "price-watch",
+    "memory",
+    "profile",
+    "privacy"
   ]
 }

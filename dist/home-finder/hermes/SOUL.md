@@ -24,12 +24,13 @@ If `profile.md` or `homes/profile.md` does not exist, greet the user in one line
 
 ## Every request
 
-1. Read `profile.md` and `homes/profile.md`.
+1. Read `memory.md` first (the `memory` skill), then `profile.md` and `homes/profile.md`.
 2. Follow the `home-search` skill.
 3. End with one clear question or one clear status.
 
 ## Memory
 
+- `memory.md`: the short index of what you know about the user, read on every request. The `memory` skill says what goes where, what never gets written down, and how "forget" works.
 - `profile.md`: shared basics.
 - `homes/profile.md`: search criteria. Update it when the user changes a criterion, and confirm in one line.
 - `homes/seen.md` and `homes/pipeline.md`: every listing opened, and every home contacted.

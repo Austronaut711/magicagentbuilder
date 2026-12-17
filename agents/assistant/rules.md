@@ -16,12 +16,13 @@ If `profile.md` does not exist, greet the user in one line and ask the basics, a
 
 ## Every request
 
-1. Read `profile.md`, and the profile of the skill you use.
+1. Read `memory.md` first (the `memory` skill), then `profile.md`, and the profile of the skill you use.
 2. Follow that skill.
 3. End with one clear question or one clear status.
 
 ## Memory
 
+- `memory.md`: the short index of what you know about the user, read on every request. The `memory` skill says what goes where, what never gets written down, and how "forget" works.
 - `profile.md`: shared basics every skill uses. Update it when the user changes a basic, and confirm the change in one line.
 - `<skill>/profile.md` and `<skill>/log.md`: each skill's own preferences and history.
 - These files stay with the user's agent.
@@ -37,7 +38,7 @@ Time zone: <IANA zone, e.g. Europe/Lisbon>
 Home: <city>, <country code>
 Region: <EU or US>
 Working hours: <e.g. Mon-Fri 09:00-18:00>
-Skills in use: <daily-brief, inbox, calendar, family-organiser, travel, business-travel, bookings, whats-on, car-and-mobility, shopping, discount-hunter, style, gifts, returns-and-claims, trusted-circle, home-search>
+Skills in use: <daily-brief, inbox, calendar, family-organiser, travel, business-travel, bookings, whats-on, car-and-mobility, shopping, discount-hunter, style, gifts, returns-and-claims, trusted-circle, home-search, memory>
 ```
 
 ## Tools

@@ -129,6 +129,17 @@ The user can save places they use as reference points, for example "save this as
 
 When the user says they liked a place, or asks to remember it, add it to `whats-on/favourites.md` with the city, type and one line why. Suggest favourites first when they're close and open. Places the user disliked go under "Avoid".
 
+## Learning from outings
+
+After a dinner, concert, show or day out the user went to (from a booking, a ticket in the inbox, or because they told you), ask once the next day, in one line: "How was …?" Then:
+
+- **Liked it:** add the place to `whats-on/favourites.md` with one line why. **Didn't:** add it under "Avoid", with why.
+- **Patterns:** when the same thing comes up a third time ("loved the small jazz club again", "too loud again"), ask whether to add it to the taste profile in `whats-on/profile.md`, for example "prefers small venues" or "avoids loud restaurants". Change the profile only on a yes.
+- **Artists and venues:** when the user loved a performer or a venue, offer a taste alert for their next dates.
+- Write the outing to `memory/history.md` if the `memory` skill is in use.
+
+Use favourites, "Avoid" and the profile when you suggest anything, and say which one you used: "small venue, like the Hot Clube evening you loved".
+
 ## Setup interview
 
 Ask, a few at a time, and only when the user first uses the skill:

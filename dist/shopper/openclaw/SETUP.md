@@ -36,6 +36,7 @@ openclaw skills install ./skills/style --agent shopper
 openclaw skills install ./skills/gifts --agent shopper
 openclaw skills install ./skills/returns-and-claims --agent shopper
 openclaw skills install ./skills/trusted-circle --agent shopper
+openclaw skills install ./skills/memory --agent shopper
 openclaw skills check --agent shopper
 ```
 
@@ -49,5 +50,6 @@ Each skill should be listed under "Ready and visible to model". Then run `opencl
 - **gifts:** Uses alfai-shopping and discount-hunter to find and buy gifts at certified shops, whats-on for experience gifts and tickets, and calendar for dates, if in use.
 - **returns-and-claims:** Uses the inbox skill to find order confirmations, shipping and refund emails, and the AlfAI plugin's receipts and shop agents for AlfAI orders, if in use.
 - **trusted-circle:** Uses alfai-shopping for buying, gifts and whats-on for picks, and AlfAI's circle tools when the plugin has them; until then, shares through messages the user sends.
+- **memory:** Plain markdown files next to the agent; nothing to install. Linked accounts (Booking, Airbnb, airline and hotel loyalty) need the framework's own account connection or secure storage; the files only name them.
 
 Email, calendar and tasks come from the tools you have connected in OpenClaw.

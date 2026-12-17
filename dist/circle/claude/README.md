@@ -26,3 +26,4 @@ Zip each folder in `skills/` and upload it under Settings → Capabilities → S
 - **whats-on:** Uses a maps or places tool if connected, otherwise a web search or browser tool. Works best in a chat app that can share the user's location, such as Telegram or WhatsApp.
 - **alfai-shopping:** Needs the AlfAI plugin and an agent key: see https://github.com/Austronaut711/magicagentbuilder/blob/main/docs/alfai-plugin.md.
 - **discount-hunter:** Uses the same AlfAI plugin and agent key as alfai-shopping (see https://github.com/Austronaut711/magicagentbuilder/blob/main/docs/alfai-plugin.md), plus a web search or browser tool if your framework has one. Reads the shopping profile for region, shops and values.
+- **memory:** Plain markdown files next to the agent; nothing to install. Linked accounts (Booking, Airbnb, airline and hotel loyalty) need the framework's own account connection or secure storage; the files only name them.

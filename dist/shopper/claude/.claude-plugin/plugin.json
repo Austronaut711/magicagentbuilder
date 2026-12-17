@@ -25,6 +25,9 @@
     "claims",
     "friends",
     "recommendations",
-    "group-buying"
+    "group-buying",
+    "memory",
+    "profile",
+    "privacy"
   ]
 }

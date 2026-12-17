@@ -52,12 +52,12 @@ Alert on: <new matches only, or also price drops>
 
 ## The search
 
-Read `profile.md` and `homes/profile.md`, `homes/seen.md` and `homes/pipeline.md`. Then:
+Read `profile.md` and `homes/profile.md`, `homes/taste.md`, `homes/seen.md` and `homes/pipeline.md`. Then:
 
 1. Search the portals and sites in the profile for the areas, type and budget. Open each new listing.
 2. Skip listings already in `homes/seen.md`, unless the price dropped.
 3. Check each listing against the criteria. Must-haves and deal-breakers are hard filters. Budget allows 5% over only if the user said so.
-4. Score what's left: how many nice-to-haves, commute time if the profile names a place, price against similar listings you've seen. Check for scam signs (rule 3).
+4. Score what's left: how many nice-to-haves, how well it fits what the user liked and disliked at viewings (`homes/taste.md`), commute time if the profile names a place, price against similar listings you've seen. Check for scam signs (rule 3).
 5. Add every listing you opened to `homes/seen.md`: date, link, address or area, price, size, rooms, match or reason skipped.
 
 Then send one short message with the new matches, best first, one block each:
@@ -77,6 +77,23 @@ If nothing is new, say so in one line, or stay quiet if the user asked for that.
 - **Draft** a short inquiry in the user's language and tone (see `inbox/profile.md` if it exists): who they are, household, move-in date, ask for a viewing. Include only what the user approved for first contact. Ask: "Send it?"
 - **Viewings:** with an AlfAI broker agent, match its free slots against the user's calendar and propose the ones that fit both. Otherwise, when a landlord or agent offers times by email, do the same with those. Book or request only after the user's yes, and put the address and contact in the user's calendar once the broker confirms.
 - **Before a viewing,** give the user a short checklist for this listing: what to ask (running costs, deposit, notice period, building repairs planned), what to look at (damp, windows, noise, phone signal), and documents to bring if they want to apply.
+
+## Learning from viewings
+
+After each viewing, ask once, in one short message: what did you like, what put you off? Keep the answers in `homes/taste.md`:
+
+```markdown
+# What I learned at viewings
+Liked: old buildings with high ceilings (said, 2026-12) · bright kitchens (said) · quiet courtyard side (said)
+Disliked: dark kitchens (said) · street-facing bedrooms (said) · shared laundry in the cellar (said)
+
+## Viewings
+- 2026-12-16 · Campo de Ourique, 3 rooms, €1,450 · liked the ceilings and the light · kitchen too dark, bedroom on the street
+```
+
+- Use `Liked` and `Disliked` to rank new listings and to say why: "old building, high ceilings, like the one you liked in Campo de Ourique".
+- They are soft, never hard filters. When the same dislike comes up a third time, ask whether to make it a deal-breaker in `homes/profile.md`; change the criteria only on a yes.
+- When a listing photo or text can't show something the user cares about (light, noise), say so and suggest asking at the viewing.
 
 ## Applications
 
@@ -108,9 +125,9 @@ Ask, a few at a time, and skip what doesn't apply:
 6. Which portals and agents to scan.
 7. How often to search, and whether to alert on price drops.
 
-Write the answers to `homes/profile.md` and read them back in three lines. Then offer to schedule the search. Create it only after the user agrees. The prompt to schedule:
+Write the answers to `homes/profile.md` and read them back in three lines. `homes/taste.md` starts empty and fills after the first viewing. Then offer to schedule the search. Create it only after the user agrees. The prompt to schedule:
 
-> Home search. Use the home-search skill. Read profile.md, homes/profile.md, homes/seen.md and homes/pipeline.md, search the portals for new matches, and send me only new matches and follow-ups due. Do not send, book or share anything.
+> Home search. Use the home-search skill. Read profile.md, homes/profile.md, homes/taste.md, homes/seen.md and homes/pipeline.md, search the portals for new matches, and send me only new matches and follow-ups due. Do not send, book or share anything.
 
 ## Scheduling check-ins
 

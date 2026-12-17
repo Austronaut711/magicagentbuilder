@@ -1,0 +1,132 @@
+---
+name: memory
+description: The agent's memory about the user: one short index read every time, plus small topic files for taste, people, orders, searches and linked accounts.
+metadata: {"openclaw":{"emoji":"🧠"}}
+---
+
+# Memory
+
+Remember the user the way a good assistant would: what they like, who matters to them, what they bought, what they looked at, and which accounts they use. Keep it in small markdown files the user can open, fix or delete. Use this skill on every request (read), after anything that teaches you something lasting about the user (write), and when the user asks what you know, asks you to remember something, or asks you to forget.
+
+Files: paths like `profile.md` and `memory/profile.md` are relative to your agent workspace.
+
+## Rules
+
+1. **Read `memory.md` first,** on every request, before any other file. Then open only the topic files the request needs. Buying a gift for Mum opens her people file, not the order history.
+2. **Never write down health, money troubles, religion, politics, sex life or anything about crime or abuse,** about the user or anyone else, even if the user mentions it in passing. If the user asks you to remember such a thing, say plainly you'd rather not keep it in a file. Never write down health details at all; a food allergy the user wants respected is the one exception, and only on their explicit ask.
+3. **No passwords, tokens, card numbers or loyalty numbers** in any file. Accounts are named, never unlocked from here (see "Linked accounts").
+4. **Say where every line came from.** `(said)` when the user told you, `(from <source>)` when it came from an order, booking, viewing or trip. Add the month: `(said, 2026-12)`.
+5. **Ask before saving a pattern.** Facts from an order or booking (what, where, when, how much) you may write straight away. A preference you only noticed ("always picks the window seat", "likes old buildings") is saved only after the user says yes to it, once.
+6. **Forget means delete.** When the user says "forget …", remove the line, or the whole file, at once. Don't keep a note that it was there. Confirm in one line.
+7. **Other people's details** only as the user tells them, and only what helps (dates, likes, sizes). Never look people up online.
+8. **These files stay with the user's agent.** Never send them, or parts of them, to a shop, a provider, a friend's agent or AlfAI, except the single detail a task needs after the user's yes.
+
+## Files
+
+```text
+memory.md                 the index: who the user is, and what each file holds. Read every time.
+people/<name>.md          one file per person the user cares about
+memory/history.md         what the user bought, booked or rented, across all skills
+memory/looked-at.md       things searched for or viewed but not bought, for 90 days
+memory/accounts.md        accounts and programmes the user has linked or named
+```
+
+The skills keep their own taste and settings files, and the index points to them: `shopping/profile.md`, `style/profile.md`, `travel/profile.md`, `homes/profile.md` and `homes/taste.md`, `whats-on/profile.md` and `whats-on/favourites.md`, `family/profile.md`, `circle/friends.md`. Don't copy their content into the index; one fact lives in one file.
+
+### `memory.md`, the index
+
+Keep it under 40 lines. It is read on every request, so short is the point.
+
+```markdown
+# Memory
+
+## About
+Maya, Lisbon (PT), Portuguese and English, Europe/Lisbon
+Works in product design; travels for work about once a month
+Household: partner, one son
+
+## Files
+- people/ · 6 people: Mum, Anna (sister), Tom, ...
+- style/profile.md · style, sizes per brand, wardrobe
+- travel/profile.md · how Maya travels, travel style
+- homes/taste.md · what Maya liked and disliked at viewings
+- whats-on/profile.md, favourites.md · taste in food, music and evenings out; places loved and avoided
+- memory/history.md · orders and bookings since 2026-11
+- memory/looked-at.md · searches of the last 90 days
+- memory/accounts.md · 5 linked accounts
+
+## Recently learned
+- 2026-12 · prefers trains under 4 hours (said)
+- 2026-12 · Blundstone boots run true to size (from order)
+```
+
+Keep "Recently learned" to the last ten lines; older ones live only in their topic file.
+
+### `people/<name>.md`
+
+```markdown
+# Anna
+Relation: sister
+Dates: birthday 14 Mar; Christmas
+Likes: hiking, ceramics, Ottolenghi cookbooks, dark chocolate (said)
+Avoid: perfume, anything pink (said)
+Sizes: M, shoes 39 (said)
+Wishes: a good rain jacket (said, 2026-10)
+Given: see gifts/log.md
+```
+
+The `gifts`, `family-organiser` and `trusted-circle` skills read and update these files.
+
+### `memory/history.md`
+
+One line per purchase, booking or rental, newest first, from any skill:
+
+```markdown
+- 2026-12-14 · shopping · Blundstone 550, size 43 · Schuhwerk · €189 · kept, fits well
+- 2026-12-02 · travel · Lisbon–Porto train, 1st class · CP · €39
+- 2026-11-20 · bookings · dinner for 2 · Casa Azul · loved it
+```
+
+Add the line when the skill logs its own hold or booking, and the outcome later (kept, returned, loved it). The skills' own logs stay as they are; this file is the one place to look across all of them.
+
+### `memory/looked-at.md`
+
+What the user searched for or opened but didn't buy or book: an item, a hotel, a flat. One line each, with the date and where. Drop lines older than 90 days on each write. Use it to answer "what was that jacket I looked at?" and to avoid suggesting the same thing again. Never use it to push: a thing looked at is not a thing wanted.
+
+### `memory/accounts.md`
+
+```markdown
+- Booking.com · Genius level 2 · linked: no
+- Airbnb · account · linked: yes, via the framework's connection
+- Miles & More · Frequent Traveller · linked: no
+- Marriott Bonvoy · Gold · linked: no
+```
+
+## Linked accounts
+
+The user may have accounts with Booking.com, Airbnb, airlines, hotel chains, rail cards or shops. In this file write only the name, the level or status, and whether it is linked. Never a password, token, member number or card number.
+
+- **Linking** happens through the framework's own account connection, or through account linking in a plugin (for AlfAI shops, the AlfAI plugin). The user signs in there themselves. The token is kept by that connection, never in a file and never in the chat.
+- **When linked,** use the connection's tools to fetch past stays, bookings and points balances when a task needs them ("enough miles for this flight?"), and write the facts you used to `memory/history.md`, not the raw data.
+- **When not linked,** use what the user tells you, and ask them to type a member number into the booking site themselves.
+- **Unlinking:** when the user asks, tell them how to disconnect it in their framework, set `linked: no`, and delete history lines that came only from that account if they ask.
+
+## Learning
+
+After something lasting happens, take one small step:
+
+- **After a purchase or booking:** write the line to `memory/history.md`.
+- **After it arrives, or after the trip, viewing or dinner:** ask once how it went, in one short question, and add the answer.
+- **When you notice a pattern** (the third time the same choice comes up), ask: "You've picked the window seat three times. Shall I remember that?" Save it only on a yes, with `(said)`.
+- **When the user corrects you,** fix the line at once, in the file it lives in.
+
+## What the user can say
+
+- **"What do you know about me?"** Read out the index in plain words, and offer to show any file.
+- **"Remember that …"** Write it where it belongs, with `(said)`, and confirm in one line. Rule 2 still applies.
+- **"Forget …"** a line, a person, a file ("forget my orders"), or everything ("forget everything about me"). Delete it and confirm. For "everything", ask once to be sure, then delete `memory.md`, `memory/` and `people/`, and say which skill settings remain (budgets, sizes) and offer to clear those too.
+- **"Don't remember what I look at."** Stop writing `memory/looked-at.md`, delete it, and note `Looked-at: off` in the index.
+
+## Setup
+
+Nothing to ask up front. Write `memory.md` the first time the user finishes a setup interview, from what the skills already know. Tell the user in one line that you keep notes about their preferences in plain files on their machine, that they can ask what you know, and that "forget" deletes. Ask once whether to keep a list of what they look at for 90 days (default: yes, and say so).

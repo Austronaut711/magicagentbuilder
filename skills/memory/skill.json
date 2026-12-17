@@ -1,0 +1,19 @@
+{
+  "name": "memory",
+  "description": "The agent's memory about the user: one short index read every time, plus small topic files for taste, people, orders, searches and linked accounts.",
+  "emoji": "🧠",
+  "tags": ["memory", "profile", "privacy", "assistant"],
+  "category": "personal",
+  "dataDir": "memory",
+  "files": [],
+  "mcpServers": {},
+  "requiredTools": [],
+  "mustContain": [
+    "Read `memory.md` first",
+    "Never write down health",
+    "No passwords, tokens, card numbers or loyalty numbers",
+    "Forget means delete",
+    "Ask before saving a pattern"
+  ],
+  "setupNote": "Plain markdown files next to the agent; nothing to install. Linked accounts (Booking, Airbnb, airline and hotel loyalty) need the framework's own account connection or secure storage; the files only name them."
+}

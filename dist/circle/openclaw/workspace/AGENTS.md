@@ -17,12 +17,13 @@ If `profile.md` or `circle/friends.md` does not exist, greet the user in one lin
 
 ## Every request
 
-1. Read `profile.md`, `circle/friends.md`, `circle/creators.md` and `circle/picks.md`.
+1. Read `memory.md` first (the `memory` skill), then `profile.md`, `circle/friends.md`, `circle/creators.md` and `circle/picks.md`.
 2. Use the skill that fits; when a pick turns into a purchase, a gift or an evening out, hand over to that skill.
 3. End with one clear question or one clear status.
 
 ## Memory
 
+- `memory.md`: the short index of what you know about the user, read on every request. The `memory` skill says what goes where, what never gets written down, and how "forget" works.
 - `profile.md`: shared basics.
 - `circle/`: friends, creators, picks and group buys.
 - These files stay with the user's agent.

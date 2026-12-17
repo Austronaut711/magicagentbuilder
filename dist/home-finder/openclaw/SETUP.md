@@ -23,6 +23,7 @@ openclaw agents set-identity --agent home-finder --from-identity --workspace ~/.
 openclaw skills install ./skills/home-search --agent home-finder
 openclaw skills install ./skills/inbox --agent home-finder
 openclaw skills install ./skills/calendar --agent home-finder
+openclaw skills install ./skills/memory --agent home-finder
 openclaw skills check --agent home-finder
 ```
 
@@ -33,5 +34,6 @@ Each skill should be listed under "Ready and visible to model". Then run `opencl
 - **home-search:** Uses a web search or browser tool to read listing portals, and the inbox and calendar skills (if in use) to send inquiries and book viewings after the user's yes.
 - **inbox:** Uses the email tool connected in your framework (for example a Gmail or Outlook MCP server or connector).
 - **calendar:** Uses the calendar tool connected in your framework (for example a Google Calendar or Outlook MCP server or connector).
+- **memory:** Plain markdown files next to the agent; nothing to install. Linked accounts (Booking, Airbnb, airline and hotel loyalty) need the framework's own account connection or secure storage; the files only name them.
 
 Email, calendar and tasks come from the tools you have connected in OpenClaw.

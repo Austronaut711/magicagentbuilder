@@ -15,6 +15,9 @@
     "email",
     "triage",
     "calendar",
-    "scheduling"
+    "scheduling",
+    "memory",
+    "profile",
+    "privacy"
   ]
 }

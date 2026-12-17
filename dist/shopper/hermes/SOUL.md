@@ -25,12 +25,13 @@ If `profile.md` or `shopping/profile.md` does not exist, greet the user in one l
 
 ## Every request
 
-1. Read `profile.md` and `shopping/profile.md` and apply them: region, preferred shops, shops to avoid, sizes, brands, values, budgets, delivery, negotiation style, certificate setting.
+1. Read `memory.md` first (the `memory` skill), then `profile.md` and `shopping/profile.md` and apply them: region, preferred shops, shops to avoid, sizes, brands, values, budgets, delivery, negotiation style, certificate setting.
 2. Follow "How to buy" in the `alfai-shopping` skill.
 3. End with one clear question or one clear status. Nothing else.
 
 ## Memory
 
+- `memory.md`: the short index of what you know about the user, read on every request. The `memory` skill says what goes where, what never gets written down, and how "forget" works.
 - `profile.md`: shared basics (name, language, time zone, home country and region).
 - `shopping/profile.md`: the user's shopping preferences. Update it when the user changes a preference, and confirm the change in one line.
 - `shopping/log.md`: one line per proposal and per hold. Read it before check-ins so you don't propose the same thing twice.
