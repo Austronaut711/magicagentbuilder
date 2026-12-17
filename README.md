@@ -141,18 +141,21 @@ Never edit `dist/` by hand; CI fails if it doesn't match the build.
 
 | Framework | Version | What was checked |
 | --- | --- | --- |
-| OpenClaw | 2026.12.10 | Install guide run as written in a fresh home: agent created, AlfAI server `ok`, all fifteen skills "ready and visible to model"; Telegram, pairing and check-in commands exist |
-| Hermes Agent | 0.19.0 | Install guide run as written in a fresh home: profile created, AlfAI server enabled with 8 tools, all fifteen skills enabled; gateway, pairing and cron commands exist |
-| Claude Code | 2.1.346 | `claude plugin validate` passes for all three plugins and the marketplace; `assistant` installs from GitHub and is enabled |
+| OpenClaw | 2026.12.10 | Install guide run as written in a fresh home: agent created, AlfAI server `ok`, all fifteen skills "ready and visible to model" (before `style` was added); Telegram, pairing and check-in commands exist |
+| Hermes Agent | 0.19.0 | Install guide run as written in a fresh home: profile created, AlfAI server enabled with 8 tools, all fifteen skills enabled (before `style` was added); gateway, pairing and cron commands exist |
+| Claude Code | 2.1.346 | `claude plugin validate` passed for the plugins and the marketplace at the time; `assistant` installs from GitHub and is enabled |
 
 ## Status and next steps
 
-Early access. Everything installs and loads; nobody has run it against real accounts yet.
+Early access. The fifteen original skills install and load; `style` and the new shopping parts (projects, more occasions and categories, travel style and ideas) pass the build check but haven't been run in a framework yet. Nobody has run any of it against real accounts.
 
 - **Live testing:** real chats with a model, a test Gmail and Google Calendar, Telegram, and a pilot AlfAI shop, turned into an eval suite per skill.
 - **One-step installs:** the AlfAI plugin on npm, skills on ClawHub, and self-serve agent keys.
 - **Tested mail and calendar connections** for each framework.
-- **More skills:** gifts, returns and claims, subscriptions and bills, trusted circle (sharing picks and buying with friends).
+- **Re-test the install guides** with sixteen skills, including `style`.
+- **Memory files about the user:** one small index file the agent always reads, plus one file per topic (style, people and their dates, orders, things looked at, travel), each line saying whether the user said it or the agent noticed it from an order. A "forget" command per file, and nothing about health or payments written down. Linked accounts (Booking, Airbnb, airline and hotel loyalty) listed by name only; their logins stay in the device's secure storage.
+- **AlfAI shop search by the full product taxonomy,** so pets and car parts get their own search instead of the nearest category.
+- **More skills:** subscriptions and bills.
 - **More frameworks.**
 
 No license has been chosen yet.
