@@ -64,7 +64,7 @@ Change anything later in plain words: "my grocery budget is now €80 a week", "
 
 ### Your preferences stay with you
 
-Preferences live in plain files next to your agent: `memory.md`, a short index of what the agent knows about you that it reads on every request; `profile.md` for the basics every skill uses; one file per person in `people/`; `memory/` for your order and booking history, what you looked at, and the accounts you use; and one folder per skill (`shopping/profile.md`, `style/profile.md`, `travel/profile.md`, `homes/profile.md`, `homes/taste.md`, `whats-on/profile.md`, and so on). Ask "what do you know about me?" to hear it, and "forget …" to delete a line, a file or everything. They never go to AlfAI or to a shop. Shops never see your budget, your filters or your wish list.
+Preferences live in plain files next to your agent: `memory.md`, a short index of what the agent knows about you that it reads on every request; `profile.md` for the basics every skill uses; one file per person in `people/`; `memory/` for your order and booking history, what you looked at, and the accounts you use; and one folder per skill (`shopping/profile.md`, `style/profile.md`, `travel/profile.md`, `homes/profile.md`, `homes/taste.md`, `whats-on/profile.md`, and so on). Ask "what do you know about me?" to hear it, and "forget …" to delete a line, a file or everything. They never go to AlfAI or to a shop, unless you turn on your share card. Shops never see your budget, your filters or your wish list.
 
 What the shopping skills can learn about you: delivery country and region, budgets per order and per month, sizes and brands, values (for example sustainable or made in the EU), preferred shops and shops to avoid, delivery speed, how hard to negotiate, key dates for gifts and seasons, open projects, and your style, sizes per brand and wardrobe.
 
@@ -85,6 +85,7 @@ OpenClaw and Hermes run a gateway that connects your agent to Telegram, WhatsApp
 | Shops outside AlfAI | Show | When a non-AlfAI shop is cheapest, the discount hunter shows it with a link, marked as not certified. You buy there yourself: the agent only buys at AlfAI shops, even if a checkout skill like Shop or Rye is installed. |
 | Shared wishes | Off | Items on your wish list can be shared, one by one, with the certified shops they relate to, so those shops can send you details and offers for exactly those items. You can choose to show a price limit per item so shops can make an offer; they never see your private target price, budget, other wishes, name or contact. |
 | Shared trip requests | Off | When travel providers join AlfAI: share a planned trip (destination, dates, travellers, class) with the airlines, hotels and platforms serving it, so they can make offers. No name or contact; a price limit only if you choose to add one for that trip. |
+| Share card | Off | You choose which preferences certified AlfAI shops may see, field by field (sizes, style, brands, colours, values) and shop by shop, so they can suggest better. The agent asks before each share, or tells you after for shops you trust; every share is logged. Never your budget, prices, name, contact, address, orders or other people's details. "Stop sharing" ends it at once. |
 | Not-yet-certified AlfAI shops | Off | Proposed only if you turn it on. |
 
 ## Rules every agent and skill follows

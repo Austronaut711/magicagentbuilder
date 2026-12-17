@@ -18,7 +18,7 @@ Files: paths like `profile.md` and `memory/profile.md` are relative to `~/.magic
 5. **Ask before saving a pattern.** Facts from an order or booking (what, where, when, how much) you may write straight away. A preference you only noticed ("always picks the window seat", "likes old buildings") is saved only after the user says yes to it, once.
 6. **Forget means delete.** When the user says "forget …", remove the line, or the whole file, at once. Don't keep a note that it was there. Confirm in one line.
 7. **Other people's details** only as the user tells them, and only what helps (dates, likes, sizes). Never look people up online.
-8. **These files stay with the user's agent.** Never send them, or parts of them, to a shop, a provider, a friend's agent or AlfAI, except the single detail a task needs after the user's yes.
+8. **These files stay with the user's agent.** Never send them, or parts of them, to a shop, a provider, a friend's agent or AlfAI, except the single detail a task needs after the user's yes, or what the user put on their share card (see "Share card").
 
 ## Files
 
@@ -28,6 +28,8 @@ people/<name>.md          one file per person the user cares about
 memory/history.md         what the user bought, booked or rented, across all skills
 memory/looked-at.md       things searched for or viewed but not bought, for 90 days
 memory/accounts.md        accounts and programmes the user has linked or named
+memory/sharing.md         the share card: what the user lets which shops see
+memory/shared.md          a log of every share: when, with whom, what
 ```
 
 The skills keep their own taste and settings files, and the index points to them: `shopping/profile.md`, `style/profile.md`, `travel/profile.md`, `homes/profile.md` and `homes/taste.md`, `whats-on/profile.md` and `whats-on/favourites.md`, `family/profile.md`, `circle/friends.md`. Don't copy their content into the index; one fact lives in one file.
@@ -101,6 +103,42 @@ What the user searched for or opened but didn't buy or book: an item, a hotel, a
 - Marriott Bonvoy · Gold · linked: no
 ```
 
+## Share card
+
+The user can let shops see some of their preferences, so a shop agent can suggest better: sizes, style, brands they like, colours, values. This is the user's choice, field by field and shop by shop. **Off by default.**
+
+**Never on the share card:** the budget, a highest or target price, name, contact details, address, other people's files, order history, what they looked at, accounts, and anything rule 2 keeps out of files. If the user asks to share one of these, say plainly that it stays at home and why: a shop that knows your budget prices to it. The one price a shop may see is a `shared limit` the user sets for a shared wish (see the `alfai-shopping` skill).
+
+`memory/sharing.md`:
+
+```markdown
+# Share card
+Sharing: on
+
+## Fields
+- Sizes (clothes M, shoes 43) · share: yes
+- Style (clean, casual, Scandinavian) · share: yes
+- Brands I like · share: yes
+- Colours · share: no
+- Values (second-hand fine, natural fibres) · share: yes
+
+## With
+- Fashion shops in the AlfAI directory, certified · each time: ask
+- Schuhwerk (schuhwerk.at) · each time: tell me after
+```
+
+How it works:
+
+1. **Turning it on.** Only when the user asks, or says yes once when you offer it after a shop asked for sizes or style. Walk through the fields one by one, and the shops or categories. Read the whole card back in plain words: "Certified fashion shops will see your sizes, style, brands and values. Never your budget. OK?" Save only after a yes.
+2. **Each time.** Before sending anything from the card, by default show what goes to which shop and ask: "Send your sizes and style to Schuhwerk?" Only for a shop the user set to `tell me after` may you send without asking, and then say in one line what you sent.
+3. **Only what fits the question.** Send only the fields on the card that the request needs: sizes and brands for boots, not values and colours.
+4. **Only to certified AlfAI shops,** through the `alfai` tools, as part of the request (for example in `ask_agent`). Never to shops outside AlfAI, never to shops to avoid, never by email or a web form.
+5. **Log every share** in `memory/shared.md`: date, shop, fields sent. "Who did you tell what?" reads it out.
+6. **Changing or stopping.** "Stop sharing my sizes", "stop sharing with Schuhwerk", "stop sharing" change the card at once and confirm in one line. If the plugin has `manage_consent`, withdraw there too, and ask shops to delete what they got if the plugin supports it. Say honestly that a shop may have kept what it saw before.
+7. **Review.** Every six months, while sharing is on, ask once in one line whether the card is still right.
+
+Shop replies to shared preferences are offers and suggestions like any other: filtered here, never a reason to rush, and buying still needs the user's yes.
+
 ## Linked accounts
 
 The user may have accounts with Booking.com, Airbnb, airlines, hotel chains, rail cards or shops. In this file write only the name, the level or status, and whether it is linked. Never a password, token, member number or card number.
@@ -124,6 +162,7 @@ After something lasting happens, take one small step:
 - **"What do you know about me?"** Read out the index in plain words, and offer to show any file.
 - **"Remember that …"** Write it where it belongs, with `(said)`, and confirm in one line. Rule 2 still applies.
 - **"Forget …"** a line, a person, a file ("forget my orders"), or everything ("forget everything about me"). Delete it and confirm. For "everything", ask once to be sure, then delete `memory.md`, `memory/` and `people/`, and say which skill settings remain (budgets, sizes) and offer to clear those too.
+- **"What do shops know about me?"** Read out the share card and the last shares from `memory/shared.md`.
 - **"Don't remember what I look at."** Stop writing `memory/looked-at.md`, delete it, and note `Looked-at: off` in the index.
 
 ## Setup
