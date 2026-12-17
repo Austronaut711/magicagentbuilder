@@ -3,7 +3,7 @@
 The talker (Claude Haiku) holds the conversation in a voice style and hands
 real tasks to the OpenClaw assistant through its Gateway, then speaks the
 result. Streaming speech-to-text (Deepgram), smart turn detection and
-streaming voice (Cartesia) keep it feeling like a call.
+streaming voice (Cartesia) keep it quick and natural, like an assistant in your ear.
 
 Run:  python bot.py   then open the printed link in a browser.
 """

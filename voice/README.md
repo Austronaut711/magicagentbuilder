@@ -1,6 +1,6 @@
 # Voice prototype
 
-A voice front for your assistant that should feel like a phone call, not voice notes. Ticket H-04 in the hosted plan.
+A voice front that should feel like an assistant in your pocket or in your ears: quick, natural, always there. Not voice notes. Ticket H-04 in the hosted plan.
 
 **How it works.** A fast model (Claude Haiku) holds the conversation in a voice style: answer first, short, one idea at a time. When you ask for something about your own world (your day, mail, shopping, bookings, memory), it says "On it" and hands the task to your OpenClaw assistant through the OpenClaw Gateway, then speaks the gist of the answer. You can keep talking while the assistant works.
 
