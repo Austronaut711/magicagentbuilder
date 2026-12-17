@@ -1,6 +1,6 @@
 ---
 name: memory
-description: The agent's memory about the user: a short index read every time, plus files for people, interests, food, orders, searches and accounts.
+description: The agent's memory about the user: a short index read every time, plus files for people, pets, taste, home, services, renewals and history.
 metadata: {"openclaw":{"emoji":"🧠"}}
 ---
 
@@ -33,6 +33,10 @@ memory/interests.md       hobbies, sports, reading, watching, music, causes: wha
 memory/food.md            cuisines, dishes, drinks, diet choices: what the user loves and doesn't
 memory/home.md            what the user owns: appliances, devices, furniture sizes, warranties, refills
 memory/routines.md        the user's week: work hours, shopping day, deliveries, quiet times
+memory/services.md        the people and businesses the user relies on: hairdresser, plumber, babysitter
+memory/renewals.md        when documents and contracts expire: dates only, never numbers
+memory/someday.md         things the user wants someday, with a price or moment they'd be happy with
+pets/<name>.md            one file per pet: food, size, vet dates
 memory/sharing.md         the share card: what the user lets which shops see
 memory/shared.md          a log of every share: when, with whom, what
 ```
@@ -58,6 +62,10 @@ Household: partner, one son
 - memory/home.md · 14 things owned, 3 warranties running
 - memory/routines.md · office Mon/Wed/Fri, deliveries on home office days
 - mobility/vehicles.md · VW ID.3 (2023)
+- pets/ · Biscuit (dog)
+- memory/services.md · 9 regulars: hairdresser, plumber, babysitter, ...
+- memory/renewals.md · next: passport 08/2027
+- memory/someday.md · 4 things: Fujifilm X-T5, Japan trip, ...
 - style/profile.md · style, sizes per brand, wardrobe
 - travel/profile.md · how Maya travels, travel style
 - homes/taste.md · what Maya liked and disliked at viewings
@@ -190,6 +198,78 @@ Away: see the calendar
 
 Which skills use it: every skill that times something. Delivery slots and dates (`alfai-shopping`), when check-ins and briefs arrive, when to propose bookings and viewings (`bookings`, `home-search`), and when not to schedule anything (`calendar`). Read the calendar skill for one-off absences; this file holds only the regular week.
 
+### `pets/<name>.md`
+
+```markdown
+# Biscuit
+Dog · Border Terrier · born 2021 · 8 kg · size S
+Food: Lily's Kitchen adult dry, 2 kg bag every 3 weeks · treats: no chicken (said)
+Gear: harness S, collar 30–35 cm, bed 60 cm
+Vet: Clínica Veterinária do Bairro · vaccinations due 04/2027 · flea and tick monthly
+Loves: tennis balls, long beach walks · Not for him: squeaky toys (said)
+Care when away: Ana (dog sitter, see memory/services.md)
+```
+
+Which skills use it: `alfai-shopping` (food and litter on the routine list, timed by the portion; toys and gear in the right size), `discount-hunter` (watching the food brand), `bookings` (vet appointments, groomers), `travel` (pet-friendly stays, dog sitter dates), `calendar` (vaccinations and flea treatments as reminders). A pet's health dates are fine to keep; they are not the user's health.
+
+### `memory/services.md`
+
+The people and businesses the user relies on. Business contact details are fine; for private helpers (a babysitter, a cleaner) keep only what the user gives.
+
+```markdown
+# Services
+- Hairdresser: Salão Lua, ask for Rita · cut and colour €65 · every 6 weeks · last 2026-11-28 · loved it
+- Plumber: Canalizações Silva · +351 … · fixed the boiler 2026-02, fair price · call first
+- Electrician: none yet
+- Cleaner: Joana · Fridays 3 h · €15/h · pays herself via MB Way (user pays, not the agent)
+- Babysitter: Ana · weekday evenings · €10/h · kids love her
+- Dentist practice: Clínica Sorriso · check-up every 6 months · last 2026-10
+- Tailor, shoe repair, bike shop: Oficina da Bina · service each spring
+Avoid: Pinto Reparações (no-show twice, said)
+```
+
+- `bookings` books the regulars first and keeps recurring ones on time; this file is its list of regular places when the `memory` skill is in use.
+- When something breaks, suggest the trusted provider first, with a drafted message; send only after a yes.
+- After each visit, ask once how it was and update the line (price, date, "loved it" or moved to Avoid).
+- For health providers keep only the practice name and the booking rhythm, never why the user goes (rule 2).
+
+### `memory/renewals.md`
+
+Dates when documents and contracts run out. **Only names and dates, never document, policy or account numbers** (rule 3).
+
+```markdown
+# Renewals
+- Passport (Maya): expires 2027-08-14
+- Passport (Leo): expires 2027-03-02
+- ID card (Maya): expires 2031-05
+- Driving licence (Maya): expires 2033-01
+- Home insurance: Fidelidade · renews 2027-01-01 · notice 30 days before
+- Phone contract: MEO · minimum term ends 2027-04 · then monthly
+- Gym: Holmes Place · renews yearly 2027-09 · cancel by 2027-08-01
+```
+
+- **Remind in time:** passports and ID cards 6 months before expiry (renewing can take weeks), contracts at their notice date, everything else a month ahead. One line each, in the daily brief or the next check-in.
+- **Before a trip,** `travel` checks every traveller's passport or ID against the destination's rule (often valid 3 or 6 months after return), from the official source, and warns before anything is booked.
+- **Contracts:** at the notice date, ask whether to keep, compare or cancel. Draft a cancellation for the user's yes; never cancel or switch on your own.
+- The car's insurance, inspection and vignette stay in `mobility/vehicles.md`.
+
+### `memory/someday.md`
+
+Things the user wants one day, but not now: a new camera, a trip to Japan, a sofa, a course. Each with the price or moment they'd be happy with.
+
+```markdown
+# Someday
+- Fujifilm X-T5, body · happy at under €1,300 · watched: deals/watchlist.md
+- Japan, two weeks in spring · happy at flights under €800 return · when: April 2028 or later
+- Proper surfboard, 9'2" longboard · happy at under €600, second-hand fine
+- Pottery course, weekends · when a beginner course starts nearby
+```
+
+- **The right moment:** when a price or moment matches (a deal from `discount-hunter`, cheap flights and free dates from `travel` and `calendar`, a course from `whats-on`), tell the user in one line. Never buy or book because a moment came; it's a suggestion.
+- **Watching:** an item is price-watched only after the user agrees; then it also goes on `deals/watchlist.md` and the line here says so. A trip goes on `travel/wishlist.md` the same way.
+- **Gifts:** when someone asks the user what they'd like, or a partner's agent asks through the trusted circle, offer ideas from here only after the user's yes (the list is private).
+- In the weekly tidy-up, ask about lines older than a year: "still wanted?".
+
 ### `memory/accounts.md`
 
 ```markdown
@@ -256,6 +336,10 @@ Every fact lives in exactly one file, its home. Every skill reads it from there 
 | The regular week, delivery times, quiet hours | `memory/routines.md` |
 | Cars owned, and a car search | `mobility/vehicles.md`, `mobility/search.md` |
 | A child's likes, sizes and needs | `people/<name>.md` |
+| A pet's food, sizes and vet dates | `pets/<name>.md` |
+| Regular providers and how they were | `memory/services.md` |
+| When documents and contracts expire | `memory/renewals.md` |
+| Things wanted someday | `memory/someday.md` (active price watches also on `deals/watchlist.md`) |
 
 **When a fact changes, pass it on.** Update the home file, then check which open things depend on it and tell the user in one message what you changed or propose to change:
 
@@ -307,7 +391,7 @@ After something lasting happens, take one small step:
 
 - **"What do you know about me?"** Read out the index in plain words, and offer to show any file.
 - **"Remember that …"** Write it where it belongs, with `(said)`, and confirm in one line. Rule 2 still applies.
-- **"Forget …"** a line, a person, a file ("forget my orders"), or everything ("forget everything about me"). Delete it and confirm. For "everything", ask once to be sure, then delete `memory.md`, `memory/` and `people/`, and say which skill settings remain (budgets, sizes) and offer to clear those too.
+- **"Forget …"** a line, a person, a file ("forget my orders"), or everything ("forget everything about me"). Delete it and confirm. For "everything", ask once to be sure, then delete `memory.md`, `memory/`, `people/` and `pets/`, and say which skill settings remain (budgets, sizes) and offer to clear those too.
 - **"What do shops know about me?"** Read out the share card and the last shares from `memory/shared.md`.
 - **"Don't remember what I look at."** Stop writing `memory/looked-at.md`, delete it, and note `Looked-at: off` in the index.
 

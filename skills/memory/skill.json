@@ -1,6 +1,6 @@
 {
   "name": "memory",
-  "description": "The agent's memory about the user: a short index read every time, plus files for people, interests, food, orders, searches and accounts.",
+  "description": "The agent's memory about the user: a short index read every time, plus files for people, pets, taste, home, services, renewals and history.",
   "emoji": "🧠",
   "tags": [
     "memory",
@@ -25,7 +25,9 @@
     "\"Not for me\" lines are filters",
     "Every fact lives in exactly one file",
     "Never re-buy or re-book anything because a fact changed",
-    "Only memory files change"
+    "Only memory files change",
+    "Only names and dates, never document, policy or account numbers",
+    "Never buy or book because a moment came"
   ],
   "setupNote": "Plain markdown files next to the agent; nothing to install. Linked accounts (Booking, Airbnb, airline and hotel loyalty) need the framework's own account connection or secure storage; the files only name them."
 }
