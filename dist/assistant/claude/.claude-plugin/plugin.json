@@ -2,7 +2,7 @@
   "name": "assistant",
   "displayName": "Assistant",
   "version": "0.1.0",
-  "description": "A personal assistant with skills for your day, inbox, calendar, family, travel, car and mobility, bookings, what's on, shopping, style, deals, gifts, returns, your trusted circle of friends and home search. It drafts and proposes; you approve anything that sends, books, buys or deletes.",
+  "description": "A personal assistant with skills for your day, inbox, calendar, family, travel, car and mobility, bookings, what's on, shopping, style, deals, gifts, returns, your trusted circle of friends, home search, savings, insurance and a personal digest. It drafts and proposes; you approve anything that sends, books, buys or deletes.",
   "author": {
     "name": "Magic Agent Builder"
   },
@@ -53,6 +53,14 @@
     "mobility",
     "ev",
     "parking",
+    "money",
+    "savings",
+    "fees",
+    "insurance",
+    "renewals",
+    "news",
+    "reading",
+    "interests",
     "memory",
     "profile",
     "privacy"

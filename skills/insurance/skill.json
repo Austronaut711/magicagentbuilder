@@ -1,0 +1,18 @@
+{
+  "name": "insurance",
+  "description": "Keeps a simple list of the user's insurance, spots gaps and double cover, and compares quotes before each renewal. Explains; the user picks.",
+  "emoji": "🛡️",
+  "tags": ["insurance", "renewals", "money", "assistant"],
+  "category": "finance",
+  "dataDir": "insurance",
+  "files": [],
+  "mcpServers": {},
+  "requiredTools": [],
+  "mustContain": [
+    "Compare and explain; the user picks",
+    "No policy numbers",
+    "Never cancel, switch or sign without a yes",
+    "Never claim cover you haven't read in the terms"
+  ],
+  "setupNote": "Uses a web search or browser tool for quotes and terms, the inbox skill for renewal letters, and returns-and-claims for claims, if in use."
+}

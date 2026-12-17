@@ -142,7 +142,26 @@ Not for me: true crime (said) · horror (said) · reality TV (said)
 Cares about: ocean clean-ups (said)
 ```
 
-Which skills use it: `alfai-shopping` and `discount-hunter` (gear to watch, wish-list ideas), `whats-on` (events, films, exhibitions, classes), `travel` (trips around a hobby: a surf week, a photo walk), `gifts` (when someone gives to the user, or for shared interests), `style` (sports and outdoor wear). The "Not for me" lines are filters: never suggest them, and don't mention that you left them out.
+Which skills use it: `alfai-shopping` and `discount-hunter` (gear to watch, wish-list ideas), `whats-on` (events, films, exhibitions, classes), `travel` (trips around a hobby: a surf week, a photo walk), `gifts` (when someone gives to the user, or for shared interests), `style` (sports and outdoor wear), `digest` (stories and reading). The "Not for me" lines are filters: never suggest them, and don't mention that you left them out.
+
+#### Hobby journeys
+
+For a hobby the user really does, keep a small journey under it, so suggestions are the next real step, not random gear:
+
+```markdown
+## Film photography
+Level: improving, 2 years (said)
+Owns: Pentax K1000, 50 mm f/2 · scanner: none, lab scans (said)
+Working towards: portraits in natural light; a small zine (said, 2026-11)
+How often: most weekends (from: film orders and lab visits)
+Next steps to suggest: an 85 mm portrait lens for the K1000 mount · a portrait workshop · a golden-hour photo walk in Sintra
+Not now: digital cameras, studio lights (said)
+```
+
+- **Next step, to buy and to do.** Suggest what moves them towards their goal at their level: one thing to buy that fits what they own (the lens mount, the board length, the bike's groupset) and one thing to do (a class, a meetup, a route, a trip, a challenge). With `alfai-shopping`, `whats-on` and `travel`.
+- **Follow what they actually do.** Use signals the user already gave: orders of supplies, bookings, what they tell you. If they do it often, suggest the next level. If it's been quiet for a few months, stop suggesting gear; offer once something easy to get going again (a beginner meetup, a short route), then leave it.
+- **Levels change.** When the user says they've moved on ("I'm comfortable on green waves now"), update the level and the next steps.
+- **New hobbies** start as "Learning" with a beginner-friendly next step, and rental or second-hand before buying new.
 
 ### `memory/food.md`
 
@@ -249,7 +268,7 @@ Dates when documents and contracts run out. **Only names and dates, never docume
 - Passport (Leo): expires 2027-03-02
 - ID card (Maya): expires 2031-05
 - Driving licence (Maya): expires 2033-01
-- Home insurance: Fidelidade · renews 2027-01-01 · notice 30 days before
+- Insurance: see insurance/cover.md (the `insurance` skill), which keeps each policy's renewal and notice dates
 - Phone contract: MEO · minimum term ends 2027-04 · then monthly
 - Gym: Holmes Place · renews yearly 2027-09 · cancel by 2027-08-01
 ```
@@ -414,7 +433,9 @@ Every fact lives in exactly one file, its home. Every skill reads it from there 
 | A child's likes, sizes and needs | `people/<name>.md` |
 | A pet's food, sizes and vet dates | `pets/<name>.md` |
 | Regular providers and how they were | `memory/services.md` |
-| When documents and contracts expire | `memory/renewals.md` |
+| When documents and contracts expire | `memory/renewals.md` (insurance in `insurance/cover.md`) |
+| Savings goals and risk comfort | `money/profile.md` |
+| Digest topics, sources and what the user reads | `digest/profile.md` |
 | Things wanted someday | `memory/someday.md` (active price watches also on `deals/watchlist.md`) |
 | Platforms, connectors, what devices must work with | `memory/tech.md` (the devices themselves in `memory/home.md`) |
 | Skin, hair, shades, beauty products in use | `memory/beauty.md` |

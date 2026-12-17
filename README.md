@@ -24,7 +24,7 @@ Already use Claude Code? Two commands:
 
 | Agent | What it's for | Skills |
 | --- | --- | --- |
-| 🧭 **Assistant** (`assistant`) | Your personal assistant for the whole day: brief, inbox, calendar, family, travel, car and mobility, bookings, what's on, shopping, style, deals, gifts, returns, trusted circle and home search | daily-brief, inbox, calendar, family-organiser, travel, business-travel, bookings, whats-on, car-and-mobility, alfai-shopping, discount-hunter, style, gifts, returns-and-claims, trusted-circle, home-search, memory |
+| 🧭 **Assistant** (`assistant`) | Your personal assistant for the whole day: brief, inbox, calendar, family, travel, car and mobility, bookings, what's on, shopping, style, deals, gifts, returns, trusted circle, home search, savings, insurance and digest | daily-brief, inbox, calendar, family-organiser, travel, business-travel, bookings, whats-on, car-and-mobility, alfai-shopping, discount-hunter, style, gifts, returns-and-claims, trusted-circle, home-search, savings-coach, insurance, digest, memory |
 | 🛒 **Shopper** (`shopper`) | Shopping and bigger projects like furnishing a flat, deal hunting, style and wardrobe, gifts, returns and refunds, and picks from friends | alfai-shopping, discount-hunter, style, gifts, returns-and-claims, trusted-circle, memory |
 | 🏠 **Home Finder** (`home-finder`) | Finding a flat or house to rent or buy | home-search, inbox, calendar, memory |
 | 🧳 **Traveller** (`traveller`) | Planning trips and what to do there, for holidays and business: journeys, stays, fare watches, trip folders, company policy and expenses, restaurants and events at the destination, car trips and rentals | travel, business-travel, whats-on, bookings, calendar, inbox, car-and-mobility, memory |
@@ -52,7 +52,14 @@ The assistant is the main agent: one profile, one set of approval rules, and eve
 | 📦 `returns-and-claims` | Tracks orders and deliveries, reminds you before return deadlines, and handles returns, refunds, missing or damaged parcels and warranty claims until the money is back. Drafts every request for your yes, uses Aildo's signed receipts as evidence, and points to official consumer rights. | Inbox skill; the Aildo plugin for Aildo orders |
 | 🤝 `trusted-circle` | Share good finds with friends you trust and hear theirs: picks, purchases and warnings, only per friend and category you allow, nothing by default. Friends' picks show up when you shop or plan, as suggestions only. Buy together, each paying their own part. Follow creators' circles too; their paid picks are always marked as ads. | Aildo circle tools when available; until then, messages you send |
 | 🏠 `home-search` | Scans listing sites for your criteria, alerts on new matches ranked by what you liked and disliked at past viewings (asked after each one; a dislike becomes a deal-breaker only on your yes), warns about scam signs, drafts inquiries, books viewings, tracks applications. Estimates the extra costs when buying. | A web search or browser tool; inbox and calendar skills to send and book |
+| 💶 `savings-coach` | Savings goals and a risk comfort you pick, better savings rates and deposit protection, fees you overpay, options explained in plain words. Research and education, not investment advice: never names an investment to buy, never moves money, never writes down balances or income. | A web search or browser tool |
+| 🛡️ `insurance` | One list of your cover (what, who with, cost, excess, renewal and notice dates), gaps and double cover spotted, quotes compared before each renewal, claims prepared with returns-and-claims. Compares and explains; you pick. No policy numbers. | A web search or browser tool; inbox skill for renewal letters |
+| 📰 `digest` | A short personal read on what you love: stories, reviews, releases and local news from sources you like, plus one wildcard outside your bubble. Learns from what you read and skip; "not for me" topics never appear. Links, never copies. | A web search or browser tool; RSS if your framework reads it |
 | 🧠 `memory` | What the agent knows about you, in plain files you can open: one short index it reads every time, one file per person you care about, your interests and food, each with what you love and what's not for you, what you own (appliances, sizes, warranties, refills), your regular week, your pets, the people and businesses you rely on, when documents and contracts expire (dates only, never numbers), things you want someday with the price you'd be happy at, your tech world (platforms, what must work together, when to wait for a new model), beauty and care (shades per brand, products in use timed for refills, ingredients to avoid), and how you want the agent to work with you (options, nudges, tone; it can only make the agent more careful), everything bought or booked across skills, what you looked at in the last 90 days, and the accounts you use (Booking, Airbnb, loyalty programmes) by name only. Every line says whether you said it or it came from an order. Patterns are saved only after asking. Never writes down health, passwords, tokens, card or loyalty numbers. Each fact has one home that every skill reads; when one changes (a child's shoe size), it tells you what else that affects and updates it on your yes. A weekly tidy-up merges duplicates, lets old things fade and asks you about contradictions. "What do you know about me?" and "forget …" work any time. | Nothing to install; linked accounts use your framework's own account connection |
+
+## Example users
+
+The examples and tests use three made-up people who between them cover every category: Maya (34, Lisbon, designer, a son and a dog), Tom (61, Munich, retired engineer, cyclist and gardener, two grandchildren) and Sam (20, Manchester, student on a tight budget). See [docs/personas.md](docs/personas.md).
 
 ## How it works for the user
 
@@ -156,10 +163,11 @@ Early access. The fifteen original skills install and load; `style`, `memory` an
 - **Live testing:** real chats with a model, a test Gmail and Google Calendar, Telegram, and a pilot Aildo shop, turned into an eval suite per skill.
 - **One-step installs:** the Aildo plugin on npm, skills on ClawHub, and self-serve agent keys.
 - **Tested mail and calendar connections** for each framework.
-- **Re-test the install guides** with seventeen skills, including `style` and `memory`.
+- **Re-test the install guides** with twenty skills, including `style`, `memory`, `savings-coach`, `insurance` and `digest`.
 - **Account linking for travel and stays** (Booking, Airbnb, airlines, hotel loyalty) through each framework's own connection, so the memory skill can read past stays and points balances. Today the accounts are named only.
 - **Aildo shop search by the full product taxonomy,** so pets and car parts get their own search instead of the nearest category.
 - **More skills:** subscriptions and bills.
+- **Evals per persona:** run each skill against Maya, Tom and Sam.
 - **More frameworks.**
 
 No license has been chosen yet.

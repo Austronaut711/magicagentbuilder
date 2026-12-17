@@ -4,7 +4,7 @@
 
 # 🧭 Assistant for Hermes Agent
 
-A personal assistant with skills for your day, inbox, calendar, family, travel, car and mobility, bookings, what's on, shopping, style, deals, gifts, returns, your trusted circle of friends and home search. It drafts and proposes; you approve anything that sends, books, buys or deletes.
+A personal assistant with skills for your day, inbox, calendar, family, travel, car and mobility, bookings, what's on, shopping, style, deals, gifts, returns, your trusted circle of friends, home search, savings, insurance and a personal digest. It drafts and proposes; you approve anything that sends, books, buys or deletes.
 
 Tested with Hermes Agent 0.19.0. Run these from this folder.
 
@@ -53,6 +53,9 @@ Start a chat with `assistant chat` (or `hermes -p assistant chat`) and say "set 
 - **returns-and-claims:** Uses the inbox skill to find order confirmations, shipping and refund emails, and the Aildo plugin's receipts and shop agents for Aildo orders, if in use.
 - **trusted-circle:** Uses alfai-shopping for buying, gifts and whats-on for picks, and Aildo's circle tools when the plugin has them; until then, shares through messages the user sends.
 - **car-and-mobility:** Uses a maps or places tool, or a web search or browser tool, for parking, fuel and charging; a parking, charging or rental app if connected; and calendar and travel skills if in use.
+- **savings-coach:** Uses a web search or browser tool for rates, fees and official sources. No bank connection is needed or used.
+- **insurance:** Uses a web search or browser tool for quotes and terms, the inbox skill for renewal letters, and returns-and-claims for claims, if in use.
+- **digest:** Uses a web search or browser tool, and RSS feeds if your framework can read them. Reads memory/interests.md if the memory skill is in use.
 - **memory:** Plain markdown files next to the agent; nothing to install. Linked accounts (Booking, Airbnb, airline and hotel loyalty) need the framework's own account connection or secure storage; the files only name them.
 
 Email, calendar and tasks come from the tools you have connected in Hermes.

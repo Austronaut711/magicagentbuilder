@@ -1,0 +1,23 @@
+{
+  "name": "savings-coach",
+  "description": "A savings coach: goals, a risk comfort the user picks, better savings rates, fees they overpay. Research and education, not investment advice.",
+  "emoji": "💶",
+  "tags": [
+    "money",
+    "savings",
+    "fees",
+    "assistant"
+  ],
+  "category": "finance",
+  "dataDir": "money",
+  "files": [],
+  "mcpServers": {},
+  "requiredTools": [],
+  "mustContain": [
+    "Not investment advice",
+    "Never name a specific investment to buy",
+    "No balances, income, account numbers or logins",
+    "Never move money"
+  ],
+  "setupNote": "Uses a web search or browser tool for rates, fees and official sources. No bank connection is needed or used."
+}

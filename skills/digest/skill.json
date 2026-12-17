@@ -1,0 +1,18 @@
+{
+  "name": "digest",
+  "description": "A personal read: stories, blog posts, reviews and news on the user's interests, with one wildcard, learning from what they open. Read-only.",
+  "emoji": "📰",
+  "tags": ["news", "reading", "interests", "assistant"],
+  "category": "personal",
+  "dataDir": "digest",
+  "files": [],
+  "mcpServers": {},
+  "requiredTools": [],
+  "mustContain": [
+    "Read-only",
+    "Link, don't copy",
+    "Ads and sponsored posts are marked",
+    "One wildcard"
+  ],
+  "setupNote": "Uses a web search or browser tool, and RSS feeds if your framework can read them. Reads memory/interests.md if the memory skill is in use."
+}
