@@ -20,5 +20,5 @@
     "Each person pays their own part",
     "Paid picks are ads"
   ],
-  "setupNote": "Uses alfai-shopping for buying, gifts and whats-on for picks, and AlfAI's circle tools when the plugin has them; until then, shares through messages the user sends."
+  "setupNote": "Uses alfai-shopping for buying, gifts and whats-on for picks, and Aildo's circle tools when the plugin has them; until then, shares through messages the user sends."
 }

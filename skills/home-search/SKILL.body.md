@@ -15,7 +15,7 @@ Help the user find a place to rent or buy. Scan listings against their criteria,
 - **Web search or browser:** read listing portals and agents' sites in the user's search area, for example the ones they name in their profile. Use whatever your framework provides. If there is none, say so and work from listings the user pastes in.
 - **Inbox skill:** send inquiries and replies after the user's yes, if in use.
 - **Calendar skill:** find viewing slots and book them after the user's yes, if in use.
-- **AlfAI broker agents, if the plugin is connected:** when a listing's broker has an AlfAI agent (find it with `find_shops` in the `real-estate` category, or the agent card on the broker's site), ask it questions directly, get its free viewing slots with `list_viewing_slots`, and request a viewing with `request_viewing` after the user's yes. The broker approves; follow it with `get_status`. If the plugin doesn't have these tools yet, use email as below.
+- **Aildo broker agents, if the plugin is connected:** when a listing's broker has an Aildo agent (find it with `find_shops` in the `real-estate` category, or the agent card on the broker's site), ask it questions directly, get its free viewing slots with `list_viewing_slots`, and request a viewing with `request_viewing` after the user's yes. The broker approves; follow it with `get_status`. If the plugin doesn't have these tools yet, use email as below.
 
 ## Criteria
 
@@ -63,7 +63,7 @@ If nothing is new, say so in one line, or stay quiet if the user asked for that.
 ## Inquiries and viewings
 
 - **Draft** a short inquiry in the user's language and tone (see `inbox/profile.md` if it exists): who they are, household, move-in date, ask for a viewing. Include only what the user approved for first contact. Ask: "Send it?"
-- **Viewings:** with an AlfAI broker agent, match its free slots against the user's calendar and propose the ones that fit both. Otherwise, when a landlord or agent offers times by email, do the same with those. Book or request only after the user's yes, and put the address and contact in the user's calendar once the broker confirms.
+- **Viewings:** with an Aildo broker agent, match its free slots against the user's calendar and propose the ones that fit both. Otherwise, when a landlord or agent offers times by email, do the same with those. Book or request only after the user's yes, and put the address and contact in the user's calendar once the broker confirms.
 - **Before a viewing,** give the user a short checklist for this listing: what to ask (running costs, deposit, notice period, building repairs planned), what to look at (damp, windows, noise, phone signal), and documents to bring if they want to apply.
 
 ## Learning from viewings

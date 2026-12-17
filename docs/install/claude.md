@@ -1,6 +1,6 @@
 # Install on Claude
 
-Two ways: Claude Code (in the terminal, with every skill and the AlfAI connection) or the Claude app (skills uploaded in settings). Tested with Claude Code 2.1.346.
+Two ways: Claude Code (in the terminal, with every skill and the Aildo connection) or the Claude app (skills uploaded in settings). Tested with Claude Code 2.1.346.
 
 ## Claude Code
 
@@ -12,9 +12,9 @@ Follow [the Claude Code setup guide](https://code.claude.com/docs/en/overview), 
 claude --version
 ```
 
-### 2. Set up the AlfAI plugin
+### 2. Set up the Aildo plugin
 
-Skip this step for `home-finder` and `traveller`. You need Node 22 or newer, pnpm (`npm install -g pnpm`), and access to the AlfAI repository.
+Skip this step for `home-finder` and `traveller`. You need Node 22 or newer, pnpm (`npm install -g pnpm`), and access to the Aildo repository.
 
 ```bash
 git clone https://github.com/Austronaut711/alfai ~/alfai
@@ -30,9 +30,9 @@ export PATH="$HOME/.local/bin:$PATH"
 alfai-plugin keys my-agent
 ```
 
-Send the public key it prints to AlfAI. Until it's registered, shops will refuse your agent's requests.
+Send the public key it prints to Aildo. Until it's registered, shops will refuse your agent's requests.
 
-Make sure `~/.local/bin` is on your `PATH` when you start Claude Code (add the `export` line to `~/.bashrc` or `~/.zshrc`): the plugin starts the AlfAI server with the command `alfai-plugin`.
+Make sure `~/.local/bin` is on your `PATH` when you start Claude Code (add the `export` line to `~/.bashrc` or `~/.zshrc`): the plugin starts the Aildo server with the command `alfai-plugin`.
 
 ### 3. Install the agent
 
@@ -68,7 +68,7 @@ Claude Code doesn't run schedules from a skill. Ask for a check-in when you want
 
 ## Claude app
 
-The Claude app can use the skills, but not the AlfAI connection unless you add it yourself.
+The Claude app can use the skills, but not the Aildo connection unless you add it yourself.
 
 1. Download this repository as a ZIP from GitHub, or clone it.
 2. For each folder in `dist/<agent>/claude/skills/`, make a ZIP of that folder.
@@ -83,5 +83,5 @@ In the app, the agent keeps your preferences in Claude's memory or your project 
 | Problem | Fix |
 | --- | --- |
 | `alfai` shows as failed in `/mcp` | `alfai-plugin` isn't on the `PATH` Claude Code sees. Add `~/.local/bin` to your shell profile and restart. |
-| Shops answer 401 or "unknown key" | Your public key isn't registered with AlfAI yet. |
+| Shops answer 401 or "unknown key" | Your public key isn't registered with Aildo yet. |
 | The agent isn't listed | Run `/plugin` and check `assistant@magic-agent-builder` is enabled. |

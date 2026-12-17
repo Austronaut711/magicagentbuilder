@@ -127,16 +127,16 @@ When the user's dates are flexible or the price is high, offer to watch the fare
 
 ## Shared trip requests
 
-When airlines, hotels and travel platforms are on AlfAI, the user can let them know about a trip they're planning, so their agents can make offers. This works like shared wishes in the `alfai-shopping` skill.
+When airlines, hotels and travel platforms are on Aildo, the user can let them know about a trip they're planning, so their agents can make offers. This works like shared wishes in the `alfai-shopping` skill.
 
 - **Off by default, per trip.** Share a trip only after the user says yes for that trip.
-- **Only to providers it relates to.** Certified AlfAI travel providers that serve that route or place.
+- **Only to providers it relates to.** Certified Aildo travel providers that serve that route or place.
 - **Only the trip:** destination, dates or date range, number of travellers, class or room type. Never names or contact.
 - **Price limit only if the user chooses.** Ask once per trip: "Do you want to include a price limit, like 'under €400'? Providers will see it." Add it only on a yes. Mention that offers may then land close to that limit, so you'll still compare them with what you found yourself.
 - **Answers are offers.** Compare them with what you found yourself, show the best in the usual three-option format, and book only after the user's yes.
 - **Ends** when the trip is booked, the dates pass, or the user says stop.
 
-Until the AlfAI plugin can share trips (it needs `manage_consent`), save the choice in the trip's `trip.md` and tell the user it starts once travel providers and the plugin support it.
+Until the Aildo plugin can share trips (it needs `manage_consent`), save the choice in the trip's `trip.md` and tell the user it starts once travel providers and the plugin support it.
 
 ## Wishlist
 
@@ -173,7 +173,7 @@ Ask, a few at a time:
 6. Whether to watch fares for flexible trips, and whether to follow flights on travel days.
 7. Their travel style: the kinds of trips they love, pace, the places they like to stay in, food, what they avoid, and when they usually travel.
 8. Whether they want seasonal ideas and trends, and from which creators, blogs or magazines.
-9. Whether to share trip requests with AlfAI travel providers so they can make offers (default: no; asked again per trip).
+9. Whether to share trip requests with Aildo travel providers so they can make offers (default: no; asked again per trip).
 
 Write the answers to `travel/profile.md`:
 
@@ -190,7 +190,7 @@ Daily budget: <amount> per person
 Travels with: <names or "alone">
 Fare watch: <yes or no>
 Follow flights on travel days: <yes or no>
-Share trip requests with AlfAI travel providers: no
+Share trip requests with Aildo travel providers: no
 Remember: <notes from past trips>
 
 ## Style

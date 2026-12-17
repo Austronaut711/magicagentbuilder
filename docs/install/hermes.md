@@ -6,7 +6,7 @@ Run the commands in a terminal, one block at a time. Lines starting with `#` are
 
 ## 1. Install Hermes
 
-Hermes needs Python 3.11 or newer. Install it with its MCP extra, which the AlfAI plugin needs:
+Hermes needs Python 3.11 or newer. Install it with its MCP extra, which the Aildo plugin needs:
 
 ```bash
 python3 -m venv ~/.hermes-venv
@@ -31,11 +31,11 @@ AGENT=assistant
 
 Keep this terminal open: the next steps use `$AGENT`.
 
-## 3. Set up the AlfAI plugin
+## 3. Set up the Aildo plugin
 
 Skip this step for `home-finder` and `traveller`.
 
-You need Node 22 or newer, pnpm (`npm install -g pnpm`), and access to the AlfAI repository.
+You need Node 22 or newer, pnpm (`npm install -g pnpm`), and access to the Aildo repository.
 
 ```bash
 git clone https://github.com/Austronaut711/alfai ~/alfai
@@ -51,7 +51,7 @@ export PATH="$HOME/.local/bin:$PATH"
 alfai-plugin keys my-agent
 ```
 
-The last command saves your private key to `~/.alfai/my-agent.jwk` and prints your public key. Send the public key to AlfAI. Until it's registered, shops will refuse your agent's requests.
+The last command saves your private key to `~/.alfai/my-agent.jwk` and prints your public key. Send the public key to Aildo. Until it's registered, shops will refuse your agent's requests.
 
 ## 4. Create the agent
 
@@ -70,7 +70,7 @@ Choose the model for this profile and sign in to its provider:
 hermes -p $AGENT setup
 ```
 
-## 5. Connect AlfAI
+## 5. Connect Aildo
 
 Skip this step for `home-finder` and `traveller`.
 
@@ -79,7 +79,7 @@ hermes -p $AGENT mcp add alfai --command "$HOME/.local/bin/alfai-plugin" \
   --env ALFAI_AGENT_KEY_FILE="$HOME/.alfai/my-agent.jwk"
 ```
 
-Hermes connects, lists the 8 AlfAI tools and asks whether to enable them. Answer `Y`. Check:
+Hermes connects, lists the 8 Aildo tools and asks whether to enable them. Answer `Y`. Check:
 
 ```bash
 hermes -p $AGENT mcp list
@@ -148,7 +148,7 @@ During setup the agent offers check-ins (daily brief, shopping, deal hunt, home 
 | "requires the 'mcp' Python SDK" | Install the extra: `pip install 'hermes-agent[mcp]'`. |
 | `alfai` won't connect | Use the full path `~/.local/bin/alfai-plugin` as the command. Check the key file exists in `~/.alfai/`. |
 | A skill doesn't show | Check it's in `~/.hermes/profiles/$AGENT/skills/<name>/SKILL.md`, then start a new session. |
-| Shops answer 401 or "unknown key" | Your public key isn't registered with AlfAI yet. |
+| Shops answer 401 or "unknown key" | Your public key isn't registered with Aildo yet. |
 | Nothing arrives in Telegram | `hermes -p $AGENT gateway status`; send `/sethome` in your chat. |
 
 ## Updating

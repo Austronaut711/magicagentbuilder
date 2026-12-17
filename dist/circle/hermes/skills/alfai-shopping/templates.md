@@ -88,7 +88,7 @@ On: no
 Up to: <amount> per order
 Monthly cap: <amount>
 For: routine list only
-Shops: certified AlfAI shops
+Shops: certified Aildo shops
 
 ## Routine
 Rhythm: weekly, Saturday 08:00

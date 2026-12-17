@@ -39,11 +39,11 @@ AGENT=assistant
 
 Keep this terminal open: the next steps use `$AGENT`. If you open a new terminal, set it again.
 
-## 3. Set up the AlfAI plugin
+## 3. Set up the Aildo plugin
 
 Skip this step for `home-finder` and `traveller`.
 
-You need Node 22 or newer, pnpm (`npm install -g pnpm`), and access to the AlfAI repository.
+You need Node 22 or newer, pnpm (`npm install -g pnpm`), and access to the Aildo repository.
 
 ```bash
 git clone https://github.com/Austronaut711/alfai ~/alfai
@@ -59,7 +59,7 @@ export PATH="$HOME/.local/bin:$PATH"
 alfai-plugin keys my-agent
 ```
 
-The last command saves your private key to `~/.alfai/my-agent.jwk` and prints your public key. Send the public key to AlfAI. Until it's registered, shops will refuse your agent's requests.
+The last command saves your private key to `~/.alfai/my-agent.jwk` and prints your public key. Send the public key to Aildo. Until it's registered, shops will refuse your agent's requests.
 
 ## 4. Create the agent
 
@@ -71,7 +71,7 @@ rm -f ~/.openclaw/workspace-$AGENT/BOOTSTRAP.md
 openclaw agents set-identity --agent $AGENT --from-identity --workspace ~/.openclaw/workspace-$AGENT
 ```
 
-## 5. Connect AlfAI
+## 5. Connect Aildo
 
 Skip this step for `home-finder` and `traveller`.
 
@@ -158,7 +158,7 @@ openclaw automations disable <job-id>
 | `alfai` times out in `mcp doctor` | Use the full path `~/.local/bin/alfai-plugin` as the command, not `npx`. Check it starts with the test in [docs/alfai-plugin.md](../alfai-plugin.md#4-check-it). |
 | A skill is missing from "Ready and visible" | `openclaw skills check --agent $AGENT` shows why. Shopping skills only load when the `alfai` server is configured. |
 | Telegram messages go to another agent | `openclaw agents bind --agent $AGENT --bind telegram:*`, then `openclaw gateway restart`. |
-| Shops answer 401 or "unknown key" | Your public key isn't registered with AlfAI yet. |
+| Shops answer 401 or "unknown key" | Your public key isn't registered with Aildo yet. |
 | The agent doesn't know about a change | Start a new chat with `/new`. |
 
 ## Updating

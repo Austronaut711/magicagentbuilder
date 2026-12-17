@@ -65,7 +65,7 @@ Which one? I can also look for something else.
 
 1. Read that person's file in `people/` and `gifts/log.md`.
 2. Think of ideas that fit their likes and the occasion: one **thing** (ideally something they mentioned wanting), one **experience** (with the `whats-on` skill: a class, a concert, a restaurant, tickets), and one **personal or small** option. Avoid what's in "Avoid" and what they've already had.
-3. Find each at certified AlfAI shops with `alfai-shopping` (price, delivery time), and use the `discount-hunter` price history if the item is watched. For experiences, use `whats-on`.
+3. Find each at certified Aildo shops with `alfai-shopping` (price, delivery time), and use the `discount-hunter` price history if the item is watched. For experiences, use `whats-on`.
 4. Propose up to three, best first, each with price, where, and when it arrives.
 
 ## After the user picks

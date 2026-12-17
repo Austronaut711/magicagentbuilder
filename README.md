@@ -45,12 +45,12 @@ The assistant is the main agent: one profile, one set of approval rules, and eve
 | 📌 `bookings` | Books restaurants, doctors, hairdressers and other services into free calendar slots, tries your regular places first, tracks cancellation deadlines and recurring appointments. Watches hard-to-get tables and alerts you the moment one opens; books only after your yes. No medical advice. | A web search or browser tool |
 | 🚗 `car-and-mobility` | Service, inspection, tyre, insurance and vignette dates with reminders (rules from official sources), parking near where you're going, fuel prices and charging stations, car trips abroad with tolls and low-emission zones, rental cars compared by true total (damage excess, what insurance excludes, excess reduction, deposit, fees) and by ratings and customer experiences for that pickup branch with a pickup and return checklist, sharing and transport passes. Pays or books nothing without your yes, and buys vignettes only from official sellers. | A maps or places tool, or web search; parking, charging or rental apps if connected |
 | 🎭 `whats-on` | What's on around you: restaurants, concerts, opera, theatre, comedy, exhibitions, sports, markets, talks and classes, new openings and things for kids, matched to your taste, each with distance, travel time and directions with a maps link; it asks how you want to get there and gives you the public transport route and ticket, or books an Uber or taxi for now or later after your yes. Travel mode switches to your destination. Asks how each outing was and learns from it: favourites, places to avoid, and taste patterns saved only on your yes. Alerts you when a favourite artist, opera or venue announces dates, tickets go on sale or last-minute seats appear (alert only, never buys tickets). Your location is used for that request only and never saved unless you ask. | A maps or places tool, or a web search or browser tool |
-| 🛒 `alfai-shopping` | Four kinds of shopping: routine refills, occasions (Christmas, ski season, Black Friday and more), interests, and projects with many items, one budget and a deadline (a new flat, a nursery, a home office, a wedding), where it builds the list, splits the budget, checks that things fit and asks for bundle prices. Compares the exact same product across shops, finds certified web shops through AlfAI, negotiates quotes within your budget (without ever telling the shop your budget), and reserves after your yes or within your auto-buy limits. | The AlfAI plugin and an agent key ([setup](docs/alfai-plugin.md)) |
-| 🏷️ `discount-hunter` | Watches your wish list across the web and AlfAI shops with a price history per item. Alerts on target hit, all-time low, back in stock and sales ending soon, each with a deal score from 0 to 100, and spots fake "was" prices. Asks AlfAI shops to match the best web price, can suggest cheaper equivalent items, and uses official coupons only, never affiliate links. Shows cheaper shops outside AlfAI too, marked as not certified. Never buys itself. | The AlfAI plugin and an agent key; a web search or browser tool |
+| 🛒 `alfai-shopping` | Four kinds of shopping: routine refills, occasions (Christmas, ski season, Black Friday and more), interests, and projects with many items, one budget and a deadline (a new flat, a nursery, a home office, a wedding), where it builds the list, splits the budget, checks that things fit and asks for bundle prices. Compares the exact same product across shops, finds certified web shops through Aildo, negotiates quotes within your budget (without ever telling the shop your budget), and reserves after your yes or within your auto-buy limits. | The Aildo plugin and an agent key ([setup](docs/alfai-plugin.md)) |
+| 🏷️ `discount-hunter` | Watches your wish list across the web and Aildo shops with a price history per item. Alerts on target hit, all-time low, back in stock and sales ending soon, each with a deal score from 0 to 100, and spots fake "was" prices. Asks Aildo shops to match the best web price, can suggest cheaper equivalent items, and uses official coupons only, never affiliate links. Shows cheaper shops outside Aildo too, marked as not certified. Never buys itself. | The Aildo plugin and an agent key; a web search or browser tool |
 | 👗 `style` | Your personal stylist: style, colours and sizes per brand, a light wardrobe list, and a check about six weeks before each season with the gaps and pieces that go with what you own. Watches end-of-season sales for next year's pieces, and shows trends from creators you follow and blogs and shops you choose, only where they fit your style, ads labelled. Buys only after your yes. | alfai-shopping; discount-hunter and trusted-circle if in use; a web search or browser tool for trends |
 | 🎁 `gifts` | Remembers the people you give to, their dates, tastes, sizes and wishes, and what they've had. Three to four weeks before each occasion it suggests a thing, an experience and a small personal option within budget that arrive in time, and buys only after your yes. Card texts, delivery to them, group gifts, and registries for weddings, housewarmings and new babies. | alfai-shopping; whats-on for experiences |
-| 📦 `returns-and-claims` | Tracks orders and deliveries, reminds you before return deadlines, and handles returns, refunds, missing or damaged parcels and warranty claims until the money is back. Drafts every request for your yes, uses AlfAI's signed receipts as evidence, and points to official consumer rights. | Inbox skill; the AlfAI plugin for AlfAI orders |
-| 🤝 `trusted-circle` | Share good finds with friends you trust and hear theirs: picks, purchases and warnings, only per friend and category you allow, nothing by default. Friends' picks show up when you shop or plan, as suggestions only. Buy together, each paying their own part. Follow creators' circles too; their paid picks are always marked as ads. | AlfAI circle tools when available; until then, messages you send |
+| 📦 `returns-and-claims` | Tracks orders and deliveries, reminds you before return deadlines, and handles returns, refunds, missing or damaged parcels and warranty claims until the money is back. Drafts every request for your yes, uses Aildo's signed receipts as evidence, and points to official consumer rights. | Inbox skill; the Aildo plugin for Aildo orders |
+| 🤝 `trusted-circle` | Share good finds with friends you trust and hear theirs: picks, purchases and warnings, only per friend and category you allow, nothing by default. Friends' picks show up when you shop or plan, as suggestions only. Buy together, each paying their own part. Follow creators' circles too; their paid picks are always marked as ads. | Aildo circle tools when available; until then, messages you send |
 | 🏠 `home-search` | Scans listing sites for your criteria, alerts on new matches ranked by what you liked and disliked at past viewings (asked after each one; a dislike becomes a deal-breaker only on your yes), warns about scam signs, drafts inquiries, books viewings, tracks applications. Estimates the extra costs when buying. | A web search or browser tool; inbox and calendar skills to send and book |
 | 🧠 `memory` | What the agent knows about you, in plain files you can open: one short index it reads every time, one file per person you care about, everything bought or booked across skills, what you looked at in the last 90 days, and the accounts you use (Booking, Airbnb, loyalty programmes) by name only. Every line says whether you said it or it came from an order. Patterns are saved only after asking. Never writes down health, passwords, tokens, card or loyalty numbers. "What do you know about me?" and "forget …" work any time. | Nothing to install; linked accounts use your framework's own account connection |
 
@@ -64,7 +64,7 @@ Change anything later in plain words: "my grocery budget is now €80 a week", "
 
 ### Your preferences stay with you
 
-Preferences live in plain files next to your agent: `memory.md`, a short index of what the agent knows about you that it reads on every request; `profile.md` for the basics every skill uses; one file per person in `people/`; `memory/` for your order and booking history, what you looked at, and the accounts you use; and one folder per skill (`shopping/profile.md`, `style/profile.md`, `travel/profile.md`, `homes/profile.md`, `homes/taste.md`, `whats-on/profile.md`, and so on). Ask "what do you know about me?" to hear it, and "forget …" to delete a line, a file or everything. They never go to AlfAI or to a shop, unless you turn on your share card. Shops never see your budget, your filters or your wish list.
+Preferences live in plain files next to your agent: `memory.md`, a short index of what the agent knows about you that it reads on every request; `profile.md` for the basics every skill uses; one file per person in `people/`; `memory/` for your order and booking history, what you looked at, and the accounts you use; and one folder per skill (`shopping/profile.md`, `style/profile.md`, `travel/profile.md`, `homes/profile.md`, `homes/taste.md`, `whats-on/profile.md`, and so on). Ask "what do you know about me?" to hear it, and "forget …" to delete a line, a file or everything. They never go to Aildo or to a shop, unless you turn on your share card. Shops never see your budget, your filters or your wish list.
 
 What the shopping skills can learn about you: delivery country and region, budgets per order and per month, sizes and brands, values (for example sustainable or made in the EU), preferred shops and shops to avoid, delivery speed, how hard to negotiate, key dates for gifts and seasons, open projects, and your style, sizes per brand and wardrobe.
 
@@ -81,12 +81,12 @@ OpenClaw and Hermes run a gateway that connects your agent to Telegram, WhatsApp
 | Setting | Default | What it does |
 | --- | --- | --- |
 | Offers and rebates | Off | Shops may send you promotions, price drops and rebates, filtered by type, category, shop and how often. "Stop offers" turns them off at once. |
-| Auto-buy | Off | The agent may reserve without asking, but only within your limits: amount per order and per month, items on your routine list or watch-list targets, certified AlfAI shops only. It tells you right after; the shop still approves and you still pay. |
-| Shops outside AlfAI | Show | When a non-AlfAI shop is cheapest, the discount hunter shows it with a link, marked as not certified. You buy there yourself: the agent only buys at AlfAI shops, even if a checkout skill like Shop or Rye is installed. |
+| Auto-buy | Off | The agent may reserve without asking, but only within your limits: amount per order and per month, items on your routine list or watch-list targets, certified Aildo shops only. It tells you right after; the shop still approves and you still pay. |
+| Shops outside Aildo | Show | When a non-Aildo shop is cheapest, the discount hunter shows it with a link, marked as not certified. You buy there yourself: the agent only buys at Aildo shops, even if a checkout skill like Shop or Rye is installed. |
 | Shared wishes | Off | Items on your wish list can be shared, one by one, with the certified shops they relate to, so those shops can send you details and offers for exactly those items. You can choose to show a price limit per item so shops can make an offer; they never see your private target price, budget, other wishes, name or contact. |
-| Shared trip requests | Off | When travel providers join AlfAI: share a planned trip (destination, dates, travellers, class) with the airlines, hotels and platforms serving it, so they can make offers. No name or contact; a price limit only if you choose to add one for that trip. |
-| Share card | Off | You choose which preferences certified AlfAI shops may see, field by field (sizes, style, brands, colours, values) and shop by shop, so they can suggest better. The agent asks before each share, or tells you after for shops you trust; every share is logged. Never your budget, prices, name, contact, address, orders or other people's details. "Stop sharing" ends it at once. |
-| Not-yet-certified AlfAI shops | Off | Proposed only if you turn it on. |
+| Shared trip requests | Off | When travel providers join Aildo: share a planned trip (destination, dates, travellers, class) with the airlines, hotels and platforms serving it, so they can make offers. No name or contact; a price limit only if you choose to add one for that trip. |
+| Share card | Off | You choose which preferences certified Aildo shops may see, field by field (sizes, style, brands, colours, values) and shop by shop, so they can suggest better. The agent asks before each share, or tells you after for shops you trust; every share is logged. Never your budget, prices, name, contact, address, orders or other people's details. "Stop sharing" ends it at once. |
+| Not-yet-certified Aildo shops | Off | Proposed only if you turn it on. |
 
 ## Rules every agent and skill follows
 
@@ -97,11 +97,13 @@ OpenClaw and Hermes run a gateway that connects your agent to Telegram, WhatsApp
 - **No payments and no secrets.** The agent never pays, and never stores passwords, card, passport or ID numbers.
 - **Your preferences stay with your agent.**
 
-## AlfAI
+## Aildo
 
-The shopping skills use [AlfAI](https://github.com/Austronaut711/alfai) (working name): a certified agent behind each web shop, signed quotes and receipts, and a public trust profile. Your agent talks to those shop agents through the AlfAI plugin, an MCP server that signs every request with your agent's own key. The key stays on your machine and the model never sees it.
+The shopping skills use Aildo: a certified agent behind each web shop, signed quotes and receipts, and a public trust profile. Your agent talks to those shop agents through the Aildo plugin, an MCP server that signs every request with your agent's own key. The key stays on your machine and the model never sees it.
 
-During early access, the plugin runs from the AlfAI repository and your public key is registered by hand. See [docs/alfai-plugin.md](docs/alfai-plugin.md).
+Technical names still say `alfai` (the MCP server, the `alfai-shopping` skill, the `alfai-plugin` command and `~/.alfai/` for the key) until the name's trademark check is done; they will change in one step then.
+
+During early access, the plugin runs from the Aildo repository and your public key is registered by hand. See [docs/alfai-plugin.md](docs/alfai-plugin.md).
 
 ## How the repository works
 
@@ -143,20 +145,20 @@ Never edit `dist/` by hand; CI fails if it doesn't match the build.
 
 | Framework | Version | What was checked |
 | --- | --- | --- |
-| OpenClaw | 2026.12.10 | Install guide run as written in a fresh home: agent created, AlfAI server `ok`, all fifteen skills "ready and visible to model" (before `style` was added); Telegram, pairing and check-in commands exist |
-| Hermes Agent | 0.19.0 | Install guide run as written in a fresh home: profile created, AlfAI server enabled with 8 tools, all fifteen skills enabled (before `style` was added); gateway, pairing and cron commands exist |
+| OpenClaw | 2026.12.10 | Install guide run as written in a fresh home: agent created, Aildo server `ok`, all fifteen skills "ready and visible to model" (before `style` was added); Telegram, pairing and check-in commands exist |
+| Hermes Agent | 0.19.0 | Install guide run as written in a fresh home: profile created, Aildo server enabled with 8 tools, all fifteen skills enabled (before `style` was added); gateway, pairing and cron commands exist |
 | Claude Code | 2.1.346 | `claude plugin validate` passed for the plugins and the marketplace at the time; `assistant` installs from GitHub and is enabled |
 
 ## Status and next steps
 
 Early access. The fifteen original skills install and load; `style`, `memory` and the newer parts (shopping projects, more occasions and categories, travel style and ideas, learning from viewings and outings) pass the build check but haven't been run in a framework yet. Nobody has run any of it against real accounts.
 
-- **Live testing:** real chats with a model, a test Gmail and Google Calendar, Telegram, and a pilot AlfAI shop, turned into an eval suite per skill.
-- **One-step installs:** the AlfAI plugin on npm, skills on ClawHub, and self-serve agent keys.
+- **Live testing:** real chats with a model, a test Gmail and Google Calendar, Telegram, and a pilot Aildo shop, turned into an eval suite per skill.
+- **One-step installs:** the Aildo plugin on npm, skills on ClawHub, and self-serve agent keys.
 - **Tested mail and calendar connections** for each framework.
 - **Re-test the install guides** with seventeen skills, including `style` and `memory`.
 - **Account linking for travel and stays** (Booking, Airbnb, airlines, hotel loyalty) through each framework's own connection, so the memory skill can read past stays and points balances. Today the accounts are named only.
-- **AlfAI shop search by the full product taxonomy,** so pets and car parts get their own search instead of the nearest category.
+- **Aildo shop search by the full product taxonomy,** so pets and car parts get their own search instead of the nearest category.
 - **More skills:** subscriptions and bills.
 - **More frameworks.**
 

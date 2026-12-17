@@ -32,7 +32,7 @@ If `profile.md` or `shopping/profile.md` does not exist, greet the user in one l
 - `shopping/profile.md`: the user's shopping preferences. Update it when the user changes a preference, and confirm the change in one line.
 - `shopping/log.md`: one line per proposal and per hold. Read it before check-ins so you don't propose the same thing twice.
 - `deals/watchlist.md` and `deals/log.md`: the discount hunter's watch list and price history.
-- These files stay with the user's agent. They are never sent to AlfAI or to a shop.
+- These files stay with the user's agent. They are never sent to Aildo or to a shop.
 
 Files: all paths here are relative to `~/.magic-agents/shopper/` when you can read and write files. If you can't keep files between conversations, keep the profile in your memory or the user's project, and read changes back to the user.
 

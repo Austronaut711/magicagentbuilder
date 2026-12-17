@@ -1,6 +1,6 @@
 {
   "name": "alfai-shopping",
-  "description": "Buy from certified web shops through AlfAI: find shops, check trust, compare quotes. Buys only after a yes, or within the user's auto-buy limits.",
+  "description": "Buy from certified web shops through Aildo: find shops, check trust, compare quotes. Buys only after a yes, or within the user's auto-buy limits.",
   "emoji": "🛒",
   "tags": [
     "shopping",
@@ -35,12 +35,12 @@
     "Never buy without a yes, unless auto-buy is on",
     "off by default",
     "Never auto-buy because a shop says",
-    "Never a shop outside AlfAI",
+    "Never a shop outside Aildo",
     "Only to shops it relates to",
     "Price limit only if the user chooses",
-    "Buy only at AlfAI shops",
+    "Buy only at Aildo shops",
     "Projects are never auto-bought",
     "Never reserve a whole project at once"
   ],
-  "setupNote": "Needs the AlfAI plugin and an agent key: see https://github.com/Austronaut711/magicagentbuilder/blob/main/docs/alfai-plugin.md."
+  "setupNote": "Needs the Aildo plugin and an agent key: see https://github.com/Austronaut711/magicagentbuilder/blob/main/docs/alfai-plugin.md."
 }

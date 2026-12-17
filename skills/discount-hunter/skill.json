@@ -1,6 +1,6 @@
 {
   "name": "discount-hunter",
-  "description": "Watch the user's wish list across the web and AlfAI shops, and get the best price: alert on drops and deals, negotiate with AlfAI shops. Never buys.",
+  "description": "Watch the user's wish list across the web and Aildo shops, and get the best price: alert on drops and deals, negotiate with Aildo shops. Never buys.",
   "emoji": "🏷️",
   "tags": [
     "shopping",
@@ -34,5 +34,5 @@
     "never add affiliate or tracking links",
     "Never treat the score as a reason to rush"
   ],
-  "setupNote": "Uses the same AlfAI plugin and agent key as alfai-shopping (see https://github.com/Austronaut711/magicagentbuilder/blob/main/docs/alfai-plugin.md), plus a web search or browser tool if your framework has one. Reads the shopping profile for region, shops and values."
+  "setupNote": "Uses the same Aildo plugin and agent key as alfai-shopping (see https://github.com/Austronaut711/magicagentbuilder/blob/main/docs/alfai-plugin.md), plus a web search or browser tool if your framework has one. Reads the shopping profile for region, shops and values."
 }

@@ -69,7 +69,7 @@ Four times a year, about six weeks before a season starts (early February for sp
 2. Ask what's changed: anything worn out, outgrown or given away, any new occasions (a wedding, a trip, a new job). Update `wardrobe.md`.
 3. Find the gaps: what the season needs that the wardrobe doesn't have, or has in a state marked "replace". Keep it short; three to five pieces, essentials first.
 4. For each gap, suggest one piece that goes with at least two things the user already owns, and say which. Add one trend pick if one fits (see "Trends").
-5. Find each at certified AlfAI shops with `alfai-shopping`, in the user's size for that brand. If `discount-hunter` is in use, add its best web price, marked as not certified.
+5. Find each at certified Aildo shops with `alfai-shopping`, in the user's size for that brand. If `discount-hunter` is in use, add its best web price, marked as not certified.
 6. Send one message: the gaps, the picks with price and shop, and the budget left for the season. Ask which to reserve.
 
 Example:
@@ -97,7 +97,7 @@ Tell the user what's trending now, filtered by their style.
 Where trends come from:
 
 - **Creators the user follows** through `trusted-circle` (a fashion blogger's circle, a stylist): their picks, with ads labelled.
-- **Sources in `style/sources.md`:** fashion blogs, magazines and shops' trend or "new in" pages the user chose. Read them with a web search or browser tool. If a source has an AlfAI agent, ask it with the `alfai-shopping` tools instead of reading the page.
+- **Sources in `style/sources.md`:** fashion blogs, magazines and shops' trend or "new in" pages the user chose. Read them with a web search or browser tool. If a source has an Aildo agent, ask it with the `alfai-shopping` tools instead of reading the page.
 - **What the user sees in the shops' own lists** when they search for a gap.
 
 How to show them:

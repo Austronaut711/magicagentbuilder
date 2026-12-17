@@ -4,7 +4,7 @@ Pick an agent, pick your framework, and follow that framework's guide from top t
 
 ## 1. Pick an agent
 
-| Agent | Id | What it does | Needs the AlfAI plugin |
+| Agent | Id | What it does | Needs the Aildo plugin |
 | --- | --- | --- | --- |
 | 🧭 Assistant | `assistant` | Your day, inbox, calendar, family, travel, car and mobility, bookings, what's on, shopping, deals, gifts, returns and home search | Yes |
 | 🛒 Shopper | `shopper` | Shopping, deal hunting, gifts, returns and refunds at certified shops | Yes |
@@ -28,7 +28,7 @@ Not sure? OpenClaw and Hermes run in the background and message you on your phon
 
 1. Install the framework and choose a model.
 2. Get this repository.
-3. Set up the AlfAI plugin and your agent key (Assistant, Shopper and Circle).
+3. Set up the Aildo plugin and your agent key (Assistant, Shopper and Circle).
 4. Create the agent and install its skills.
 5. Connect a chat app (OpenClaw and Hermes).
 6. First chat: the agent asks a few questions and saves your preferences.
@@ -38,4 +38,4 @@ Not sure? OpenClaw and Hermes run in the background and message you on your phon
 
 - A computer that can stay on if you want check-ins while you're away (a small server or an always-on Mac or PC works).
 - An account with a model provider, for example an Anthropic API key, or a subscription the framework supports.
-- For the AlfAI shopping skills: access to the AlfAI repository (private during early access), and your public agent key registered with AlfAI (we add it by hand for now).
+- For the Aildo shopping skills: access to the Aildo repository (private during early access), and your public agent key registered with Aildo (we add it by hand for now).

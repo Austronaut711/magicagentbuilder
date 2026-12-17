@@ -9,5 +9,5 @@
   "mcpServers": {},
   "requiredTools": [],
   "mustContain": ["Nothing is sent without a yes", "Rights from official sources", "Never give out bank or card details", "Signed receipts are evidence"],
-  "setupNote": "Uses the inbox skill to find order confirmations, shipping and refund emails, and the AlfAI plugin's receipts and shop agents for AlfAI orders, if in use."
+  "setupNote": "Uses the inbox skill to find order confirmations, shipping and refund emails, and the Aildo plugin's receipts and shop agents for Aildo orders, if in use."
 }
