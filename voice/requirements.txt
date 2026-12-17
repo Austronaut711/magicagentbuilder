@@ -1,0 +1,2 @@
+pipecat-ai[webrtc,silero,deepgram,cartesia,anthropic,runner]==1.18.0
+python-dotenv
