@@ -72,6 +72,8 @@ For car and bike parts, always match the exact part: make, model, year and part 
    - `counter`: if the counter fits the budget, take it as the shop's quote. If not, you may make one more offer. Stop after two rounds per shop.
    - **Negotiation style** from the profile: `none` asks for the list price only; `gentle` (default) offers up to 5% below list; `firm` offers up to 15% below list and uses both rounds.
    - `reject`: drop the shop or ask a question.
+   - **Electronics:** if the `memory` skill is in use, check `memory/tech.md` and the devices in `memory/home.md` first: platform, connectors, what it must work with. Say if a successor model is expected soon (see `memory/tech.md`, "Timing").
+   - **Beauty and care:** check `memory/beauty.md`: shades per brand, skin and hair type, ingredients to avoid, values. Refills keep the same product, size and shade unless the user says otherwise.
    - **Same product, many shops.** When the user wants one exact product (a snowboard, a pair of boots, a phone), compare like for like: same model, model year, size and colour, matched by model number or EAN when the shop gives it. Say when a shop only has a close variant. If the `discount-hunter` skill is in use, add its best web price, marked as not certified, and ask the Aildo shops to match it.
 7. **Propose.** Show the user a short comparison: shop, certificate, item, unit price and total, shipping, delivery time, quote expiry. Recommend one and say why in one line. Then ask: "Shall I reserve it?"
 8. **Reserve on yes** (or within auto-buy limits). `accept_quote` for the chosen quote only. Then `get_status`. Tell the user the hold is placed, the shop owner approves next, and the payment link comes from the shop.

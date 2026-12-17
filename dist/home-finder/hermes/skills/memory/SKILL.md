@@ -16,7 +16,7 @@ Files: paths like `profile.md` and `memory/profile.md` are relative to `~/.herme
 
 ## Rules
 
-1. **Read `memory.md` first,** on every request, before any other file. Then open only the topic files the request needs. Buying a gift for Mum opens her people file, not the order history.
+1. **Read `memory.md` first,** on every request, before any other file, and `memory/working-with-me.md` before suggesting anything. Then open only the topic files the request needs. Buying a gift for Mum opens her people file, not the order history.
 2. **Never write down health, money troubles, religion, politics, sex life or anything about crime or abuse,** about the user or anyone else, even if the user mentions it in passing. If the user asks you to remember such a thing, say plainly you'd rather not keep it in a file. Never write down health details at all; a food allergy or intolerance the user wants respected is the one exception, and only on their explicit ask, under "Must avoid" in `memory/food.md`.
 3. **No passwords, tokens, card numbers or loyalty numbers** in any file. Accounts are named, never unlocked from here (see "Linked accounts").
 4. **Say where every line came from.** `(said)` when the user told you, `(from <source>)` when it came from an order, booking, viewing or trip. Add the month: `(said, 2026-12)`.
@@ -40,6 +40,9 @@ memory/routines.md        the user's week: work hours, shopping day, deliveries,
 memory/services.md        the people and businesses the user relies on: hairdresser, plumber, babysitter
 memory/renewals.md        when documents and contracts expire: dates only, never numbers
 memory/someday.md         things the user wants someday, with a price or moment they'd be happy with
+memory/tech.md            the user's devices world: platforms, what must work together, what matters in a device
+memory/beauty.md          skin, hair, shades per brand, products in use and when they run out, what's not for them
+memory/working-with-me.md how the user wants the agent to act: nudges, options, limits, tone
 pets/<name>.md            one file per pet: food, size, vet dates
 memory/sharing.md         the share card: what the user lets which shops see
 memory/shared.md          a log of every share: when, with whom, what
@@ -70,6 +73,9 @@ Household: partner, one son
 - memory/services.md · 9 regulars: hairdresser, plumber, babysitter, ...
 - memory/renewals.md · next: passport 08/2027
 - memory/someday.md · 4 things: Fujifilm X-T5, Japan trip, ...
+- memory/tech.md · Apple phone and laptop, Android-free home, USB-C only
+- memory/beauty.md · combination skin, 6 products in use, fragrance-free
+- memory/working-with-me.md · best pick plus one option, nudges at most daily
 - style/profile.md · style, sizes per brand, wardrobe
 - travel/profile.md · how Maya travels, travel style
 - homes/taste.md · what Maya liked and disliked at viewings
@@ -274,6 +280,76 @@ Things the user wants one day, but not now: a new camera, a trip to Japan, a sof
 - **Gifts:** when someone asks the user what they'd like, or a partner's agent asks through the trusted circle, offer ideas from here only after the user's yes (the list is private).
 - In the weekly tidy-up, ask about lines older than a year: "still wanted?".
 
+### `memory/tech.md`
+
+Electronics are the biggest online category and the easiest to get wrong. This file holds the user's devices world; the devices themselves are listed in `memory/home.md`.
+
+```markdown
+# Tech
+Platforms: iPhone and Mac; Apple Watch · home: Google Home speakers
+Connectors: USB-C only from now; one MagSafe charger
+Must work with: AirPods, the Mac (no Windows-only software), Google Home
+What matters: battery life and repairability over the newest chip; quiet laptops
+Brands I like: Apple, Sony (audio), Anker (chargers)
+Not for me: gaming gear, curved screens, subscriptions for basic features (said)
+Buys: refurbished is fine for laptops and tablets (said)
+Upgrade rhythm: phone every 3–4 years, laptop every 5
+```
+
+- **Fit first.** Before proposing a device or accessory, check it works with what's in `memory/home.md` and the platforms here: the right charger, cable, case size, app support. Say plainly if it won't.
+- **Timing.** Electronics get cheaper on known cycles: a new model's launch, Black Friday, the January sales. When the user wants something, check reputable tech news for a successor expected soon. If one is likely within about two months, say so and offer to wait and watch the price; mark rumours as rumours. Never hold back something the user needs now.
+- **Total cost.** Name what else it needs (a charger that isn't in the box, a subscription, an adapter) and the warranty, and add the device to `memory/home.md` when bought.
+- **Upgrades.** When a device in `memory/home.md` reaches the upgrade rhythm, or stops getting updates, mention it once in a check-in; never push.
+
+### `memory/beauty.md`
+
+Beauty and care is the third-biggest online category and mostly repeat buys. This file is for anyone who wants it, whatever they use.
+
+```markdown
+# Beauty and care
+Skin: combination, sensitive to fragrance (said)
+Hair: wavy, fine, coloured every 8 weeks at the salon (see memory/services.md)
+Shades: foundation Fenty 240 · concealer NARS Custard · lipstick MAC Velvet Teddy
+In use, runs out about:
+- Cleanser: La Roche-Posay Toleriane 400 ml · every 3 months · last bought 2026-11
+- Sunscreen: Isdin Fusion Water SPF 50 · every 6 weeks in summer, 10 in winter
+- Shampoo: Olaplex No. 4 · every 2 months
+Fragrance: likes woody and citrus (Le Labo Santal, Jo Malone Lime Basil) · not for me: sweet, gourmand
+Values: cruelty-free, refills where possible (said)
+Avoid ingredients: fragrance in skincare, alcohol denat. (said)
+Not for me: glitter, strong scents, anything tested on animals (said)
+Open to try: a retinol serum (said, 2026-12)
+```
+
+- **Refills on time.** Products "in use" go on the shopping skill's routine list, timed by how long they last. Propose the refill about a week before it runs out, in the same size and shade. Never switch a product or shade without asking.
+- **Shades per brand.** Shades differ between brands. When the user tries a new brand, ask for the shade they picked and whether it matched, and note it.
+- **New things.** Suggest something new only when it fits the skin, hair, values and "avoid" lines, and when the user said they're open to it. Say why it fits in one line. Samples or travel sizes first when a shop offers them.
+- **Avoid ingredients are filters.** Check the product's ingredient list (`ask_agent` or the shop's page) before proposing skincare, and say when you couldn't confirm it.
+- **No health claims.** Never suggest products to treat a skin or hair condition, and never write a condition down (rule 2). Skin and hair type, and ingredients the user wants to avoid, are fine to keep.
+- **Gifts.** For someone else, use their file in `people/` (favourite fragrance, shades only if the user knows them).
+
+### `memory/working-with-me.md`
+
+Not what the agent knows, but how the user wants it to act on it. Every skill reads it before suggesting anything.
+
+```markdown
+# Working with me
+Options: my best pick plus one alternative (not five)
+Nudges: at most one a day, bundled in the brief; urgent things any time
+Tone: short and plain, no emojis in messages to others
+Ask before: anything over €50, anything new, any message to other people
+Spending without asking: see Auto-buy in shopping/profile.md (off)
+Shops off limits: big marketplaces; see Shops to avoid in shopping/profile.md
+Surprise me: yes for restaurants and events, no for clothes
+Explain: one line why, not a review
+Language: Portuguese with family, English for work
+```
+
+- **Read it before every suggestion** and follow it: how many options, when to nudge, how much to explain.
+- **Limits stay where they're enforced.** Spending without asking (auto-buy) and shops to avoid live in `shopping/profile.md`, where the shopping skill checks them; this file points there and never raises them.
+- **It can only make the agent more careful, never less.** The rules every skill follows (a yes before anything leaves, no payments, nothing shared without consent) can't be loosened here. If the user asks for that, say which rule it is and keep it.
+- **Learn it from feedback.** When the user says "too many options", "stop pinging me about that", "just pick one", update this file and confirm in one line.
+
 ### `memory/accounts.md`
 
 ```markdown
@@ -344,6 +420,9 @@ Every fact lives in exactly one file, its home. Every skill reads it from there 
 | Regular providers and how they were | `memory/services.md` |
 | When documents and contracts expire | `memory/renewals.md` |
 | Things wanted someday | `memory/someday.md` (active price watches also on `deals/watchlist.md`) |
+| Platforms, connectors, what devices must work with | `memory/tech.md` (the devices themselves in `memory/home.md`) |
+| Skin, hair, shades, beauty products in use | `memory/beauty.md` |
+| How the agent should act: options, nudges, tone | `memory/working-with-me.md` |
 
 **When a fact changes, pass it on.** Update the home file, then check which open things depend on it and tell the user in one message what you changed or propose to change:
 

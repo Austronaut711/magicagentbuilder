@@ -27,7 +27,10 @@
     "Never re-buy or re-book anything because a fact changed",
     "Only memory files change",
     "Only names and dates, never document, policy or account numbers",
-    "Never buy or book because a moment came"
+    "Never buy or book because a moment came",
+    "It can only make the agent more careful, never less",
+    "Never switch a product or shade without asking",
+    "No health claims"
   ],
   "setupNote": "Plain markdown files next to the agent; nothing to install. Linked accounts (Booking, Airbnb, airline and hotel loyalty) need the framework's own account connection or secure storage; the files only name them."
 }
