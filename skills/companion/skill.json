@@ -2,7 +2,12 @@
   "name": "companion",
   "description": "The one voice for the whole agent: talk naturally and it pulls in the right skills, keeps a light daily rhythm, and coaches by asking, not telling.",
   "emoji": "🤝",
-  "tags": ["assistant", "coaching", "routine", "wellbeing"],
+  "tags": [
+    "assistant",
+    "coaching",
+    "routine",
+    "wellbeing"
+  ],
   "category": "personal",
   "dataDir": "companion",
   "files": [],
@@ -14,7 +19,8 @@
     "Never pretend to be human",
     "If someone is struggling, stop coaching",
     "Respect quiet hours",
-    "Success is the user needing you less"
+    "Success is the user needing you less",
+    "Answer first"
   ],
   "setupNote": "Sits on top of the other skills and uses whichever are installed. The morning check-in rides on daily-brief; quiet hours come from memory/routines.md if the memory skill is in use."
 }
