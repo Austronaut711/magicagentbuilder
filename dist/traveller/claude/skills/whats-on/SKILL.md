@@ -143,9 +143,10 @@ Ask, a few at a time, and only when the user first uses the skill:
 2. Restaurants: cuisines and dishes they love, diets or allergies to respect (only what they want to share), price level, atmosphere, guides they trust.
 3. Music and stage: genres, artists, composers, operas, orchestras, theatres and venues they love; how they like to sit (best seats, any seat, standing).
 4. Other things to do: exhibitions and museums, comedy, festivals, sports and teams they follow, markets, talks and classes, new openings, kids' activities, and special experiences they'd travel for.
-5. Needs: accessibility, travelling with a dog or children.
-6. Places to save: home, work, or others, only if they want.
-7. Alerts: anything they want to hear about as soon as it's announced, and how often to check (default: weekly).
+5. Who they usually go with (alone, partner, friends, kids, colleagues), and the kind of evening they like: small or big venues, quiet or lively, early or late, weekdays or weekends.
+6. Needs: accessibility, travelling with a dog or children.
+7. Places to save: home, work, or others, only if they want.
+8. Alerts: anything they want to hear about as soon as it's announced, and how often to check (default: weekly).
 
 Write the answers to `whats-on/profile.md`:
 
@@ -159,6 +160,8 @@ Restaurants: <cuisines and dishes>, diet <only what the user shared>, price <€
 Music and stage: genres <list>, artists <list>, operas and composers <list>, venues <list>, seats <preference>
 Other interests: <list>
 Special experiences: <list>
+Usually with: <alone, partner, friends, kids, colleagues>
+Evenings: <small or big venues, quiet or lively, early or late, weekdays or weekends>
 Needs: <accessibility, dog, children>
 ```
 
