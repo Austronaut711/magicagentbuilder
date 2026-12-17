@@ -22,7 +22,10 @@
     "Off by default",
     "Never on the share card",
     "Log every share",
-    "\"Not for me\" lines are filters"
+    "\"Not for me\" lines are filters",
+    "Every fact lives in exactly one file",
+    "Never re-buy or re-book anything because a fact changed",
+    "Only memory files change"
   ],
   "setupNote": "Plain markdown files next to the agent; nothing to install. Linked accounts (Booking, Airbnb, airline and hotel loyalty) need the framework's own account connection or secure storage; the files only name them."
 }

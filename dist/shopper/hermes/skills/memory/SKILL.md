@@ -39,7 +39,7 @@ memory/sharing.md         the share card: what the user lets which shops see
 memory/shared.md          a log of every share: when, with whom, what
 ```
 
-The skills keep their own taste and settings files, and the index points to them: `shopping/profile.md`, `style/profile.md`, `travel/profile.md`, `homes/profile.md` and `homes/taste.md`, `whats-on/profile.md` and `whats-on/favourites.md`, `family/profile.md`, `circle/friends.md`. Don't copy their content into the index; one fact lives in one file.
+The skills keep their own taste and settings files, and the index points to them ("One home per fact" says which file owns what): `shopping/profile.md`, `style/profile.md`, `travel/profile.md`, `homes/profile.md` and `homes/taste.md`, `whats-on/profile.md` and `whats-on/favourites.md`, `family/profile.md`, `circle/friends.md`. Don't copy their content into the index; one fact lives in one file.
 
 ### `memory.md`, the index
 
@@ -191,6 +191,51 @@ How it works:
 
 Shop replies to shared preferences are offers and suggestions like any other: filtered here, never a reason to rush, and buying still needs the user's yes.
 
+## One home per fact
+
+Every fact lives in exactly one file, its home. Every skill reads it from there and writes changes back there, never into its own copy.
+
+| Fact | Home |
+| --- | --- |
+| Name, language, time zone, home city, region | `profile.md` |
+| The user's sizes per brand, style, colours, wardrobe | `style/profile.md` (if `style` isn't in use: `shopping/profile.md`) |
+| Another person's dates, sizes, likes, wishes | `people/<name>.md` |
+| Hobbies, sports, reading, watching, music, and dislikes | `memory/interests.md` |
+| Cuisines, dishes, diet, must-avoid foods | `memory/food.md` |
+| Budgets, preferred shops, values, delivery | `shopping/profile.md` |
+| How the user travels, travel style | `travel/profile.md` |
+| Home search criteria, taste from viewings | `homes/profile.md`, `homes/taste.md` |
+| Household members, school, activities | `family/profile.md`, with each person's own details in `people/<name>.md` |
+| Everything bought or booked | `memory/history.md` |
+| Accounts and loyalty status | `memory/accounts.md` |
+
+**When a fact changes, pass it on.** Update the home file, then check which open things depend on it and tell the user in one message what you changed or propose to change:
+
+```text
+🧠 Noted: Leo's shoe size is now 33 (was 31).
+Updated: the winter boots on the watch list now look for size 33.
+Also affected: the back-to-school list (trainers) and the ski kit for February. Shall I update those too?
+```
+
+Change other skills' items (watch lists, lists, project files, gift ideas) only after a yes. Never re-buy or re-book anything because a fact changed.
+
+## Weekly tidy-up
+
+Once a week, keep the memory short, current and right. Only memory files change; nothing is sent, booked or bought.
+
+1. **Duplicates:** merge lines that say the same thing. If a fact sits outside its home file (see the table), move it there.
+2. **Contradictions:** if two lines disagree ("vegetarian" and a steak restaurant marked "loved it"), don't pick one; collect them for the user.
+3. **Fading:** drop lines in `memory/looked-at.md` older than 90 days. Move finished projects, past trips and closed home searches to a `done/` folder next to them, and remove them from the index. Mark wishes older than a year as "still wanted?".
+4. **Patterns:** list choices that came up three times or more and aren't saved yet, to ask about (rule 5).
+5. **Index:** refresh `memory.md`: the file list, counts, and the last ten learned lines. Keep it under 40 lines.
+6. **Report:** if there are contradictions, patterns or "still wanted?" items, send one short message with at most five questions. Otherwise stay quiet, or send one line if the user asked for it.
+
+Offer the tidy-up once, after the first week of use, and create it only after the user agrees. The prompt to schedule:
+
+> Memory tidy-up. Use the memory skill. Run the weekly tidy-up: merge duplicates, move facts to their home file, fade old lines, refresh memory.md, and ask me at most five questions about contradictions, patterns and old wishes. Do not send, book or buy anything.
+
+A good default is Sunday at 18:00.
+
 ## Linked accounts
 
 The user may have accounts with Booking.com, Airbnb, airlines, hotel chains, rail cards or shops. In this file write only the name, the level or status, and whether it is linked. Never a password, token, member number or card number.
@@ -221,3 +266,13 @@ After something lasting happens, take one small step:
 ## Setup
 
 Nothing to ask up front. Write `memory.md` the first time the user finishes a setup interview, from what the skills already know. Tell the user in one line that you keep notes about their preferences in plain files on their machine, that they can ask what you know, and that "forget" deletes. Ask once whether to keep a list of what they look at for 90 days (default: yes, and say so).
+
+## Scheduling check-ins
+
+Create a check-in only after the user agrees to its rhythm. In chat, use:
+
+```text
+/cron add "<schedule>" "<prompt>" --skill memory
+```
+
+The schedule can be a cron expression such as `0 8 * * 6` (Saturdays at 08:00) or an interval such as `every 1w`. Check that the machine's time zone matches the one in `profile.md`, and tell the user if it does not.
