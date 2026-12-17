@@ -1,6 +1,6 @@
 ---
 name: memory
-description: The agent's memory about the user: one short index read every time, plus small topic files for taste, people, orders, searches and linked accounts.
+description: The agent's memory about the user: a short index read every time, plus files for people, interests, food, orders, searches and accounts.
 ---
 
 # Memory
@@ -12,7 +12,7 @@ Files: paths like `profile.md` and `memory/profile.md` are relative to `~/.magic
 ## Rules
 
 1. **Read `memory.md` first,** on every request, before any other file. Then open only the topic files the request needs. Buying a gift for Mum opens her people file, not the order history.
-2. **Never write down health, money troubles, religion, politics, sex life or anything about crime or abuse,** about the user or anyone else, even if the user mentions it in passing. If the user asks you to remember such a thing, say plainly you'd rather not keep it in a file. Never write down health details at all; a food allergy the user wants respected is the one exception, and only on their explicit ask.
+2. **Never write down health, money troubles, religion, politics, sex life or anything about crime or abuse,** about the user or anyone else, even if the user mentions it in passing. If the user asks you to remember such a thing, say plainly you'd rather not keep it in a file. Never write down health details at all; a food allergy or intolerance the user wants respected is the one exception, and only on their explicit ask, under "Must avoid" in `memory/food.md`.
 3. **No passwords, tokens, card numbers or loyalty numbers** in any file. Accounts are named, never unlocked from here (see "Linked accounts").
 4. **Say where every line came from.** `(said)` when the user told you, `(from <source>)` when it came from an order, booking, viewing or trip. Add the month: `(said, 2026-12)`.
 5. **Ask before saving a pattern.** Facts from an order or booking (what, where, when, how much) you may write straight away. A preference you only noticed ("always picks the window seat", "likes old buildings") is saved only after the user says yes to it, once.
@@ -28,6 +28,8 @@ people/<name>.md          one file per person the user cares about
 memory/history.md         what the user bought, booked or rented, across all skills
 memory/looked-at.md       things searched for or viewed but not bought, for 90 days
 memory/accounts.md        accounts and programmes the user has linked or named
+memory/interests.md       hobbies, sports, reading, watching, music, causes: what the user loves and doesn't
+memory/food.md            cuisines, dishes, drinks, diet choices: what the user loves and doesn't
 memory/sharing.md         the share card: what the user lets which shops see
 memory/shared.md          a log of every share: when, with whom, what
 ```
@@ -48,6 +50,8 @@ Household: partner, one son
 
 ## Files
 - people/ · 6 people: Mum, Anna (sister), Tom, ...
+- memory/interests.md · surfing, photography, sci-fi; not into football
+- memory/food.md · Japanese, seafood, natural wine; no coriander, mostly vegetarian
 - style/profile.md · style, sizes per brand, wardrobe
 - travel/profile.md · how Maya travels, travel style
 - homes/taste.md · what Maya liked and disliked at viewings
@@ -93,6 +97,49 @@ Add the line when the skill logs its own hold or booking, and the outcome later 
 ### `memory/looked-at.md`
 
 What the user searched for or opened but didn't buy or book: an item, a hotel, a flat. One line each, with the date and where. Drop lines older than 90 days on each write. Use it to answer "what was that jacket I looked at?" and to avoid suggesting the same thing again. Never use it to push: a thing looked at is not a thing wanted.
+
+### `memory/interests.md`
+
+What the user loves, likes and doesn't like, by area. Dislikes count as much as likes: they keep suggestions from missing.
+
+```markdown
+# Interests
+
+## Sports and outdoors
+Loves: surfing (intermediate, longboard) (said) · coastal hikes (said)
+Likes: yoga (said)
+Not for me: football, watching or playing (said) · golf (said)
+
+## Creative
+Loves: film photography, Fujifilm X100 (said)
+Learning: ceramics (said, 2026-11)
+
+## Reading, watching, listening
+Loves: sci-fi novels (Le Guin, Chiang) (said) · documentaries (said) · jazz, fado (said)
+Not for me: true crime (said) · horror (said) · reality TV (said)
+
+## Causes
+Cares about: ocean clean-ups (said)
+```
+
+Which skills use it: `alfai-shopping` and `discount-hunter` (gear to watch, wish-list ideas), `whats-on` (events, films, exhibitions, classes), `travel` (trips around a hobby: a surf week, a photo walk), `gifts` (when someone gives to the user, or for shared interests), `style` (sports and outdoor wear). The "Not for me" lines are filters: never suggest them, and don't mention that you left them out.
+
+### `memory/food.md`
+
+```markdown
+# Food
+
+Loves: Japanese, seafood, Portuguese petiscos, natural wine, good coffee (said)
+Likes: Indian, Lebanese (said)
+Not for me: coriander, very spicy food, fast-food chains (said)
+Diet: mostly vegetarian, fish is fine (said)
+Must avoid: peanuts (said, asked to remember)
+Cooks at home: often, simple and quick on weekdays (said)
+```
+
+Which skills use it: `whats-on` (restaurants; its profile keeps only price level, atmosphere and guides), `bookings` (tables), `alfai-shopping` (groceries and the routine list), `travel` (food on trips, breakfast, food tours), `gifts` (food gifts for the user, and for people whose file has food likes), `family-organiser` (meals and the shopping list).
+
+Write diet as the user states it, as a food rule ("no pork", "vegetarian on weekdays"), never the reason behind it. "Must avoid" is the one place for an allergy or intolerance, and only when the user asks you to remember it (rule 2); treat it as a hard filter everywhere.
 
 ### `memory/accounts.md`
 
@@ -155,6 +202,7 @@ After something lasting happens, take one small step:
 - **After a purchase or booking:** write the line to `memory/history.md`.
 - **After it arrives, or after the trip, viewing or dinner:** ask once how it went, in one short question, and add the answer.
 - **When you notice a pattern** (the third time the same choice comes up), ask: "You've picked the window seat three times. Shall I remember that?" Save it only on a yes, with `(said)`.
+- **When the user mentions a hobby, a dish, a show or a dislike** in passing ("I've started ceramics", "I can't stand coriander"), add it to `memory/interests.md` or `memory/food.md` with `(said)`. That's something they told you, not a pattern, so no need to ask first.
 - **When the user corrects you,** fix the line at once, in the file it lives in.
 
 ## What the user can say

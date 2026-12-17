@@ -1,6 +1,6 @@
 {
   "name": "memory",
-  "description": "The agent's memory about the user: one short index read every time, plus small topic files for taste, people, orders, searches and linked accounts.",
+  "description": "The agent's memory about the user: a short index read every time, plus files for people, interests, food, orders, searches and accounts.",
   "emoji": "🧠",
   "tags": [
     "memory",
@@ -21,7 +21,8 @@
     "Ask before saving a pattern",
     "Off by default",
     "Never on the share card",
-    "Log every share"
+    "Log every share",
+    "\"Not for me\" lines are filters"
   ],
   "setupNote": "Plain markdown files next to the agent; nothing to install. Linked accounts (Booking, Airbnb, airline and hotel loyalty) need the framework's own account connection or secure storage; the files only name them."
 }

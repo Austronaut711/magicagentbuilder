@@ -140,7 +140,7 @@ Use favourites, "Avoid" and the profile when you suggest anything, and say which
 Ask, a few at a time, and only when the user first uses the skill:
 
 1. How they get around and how far they're happy to go: minutes on foot, or by public transport, bike, car or taxi; and their maps app (Google Maps or Apple Maps).
-2. Restaurants: cuisines and dishes they love, diets or allergies to respect (only what they want to share), price level, atmosphere, guides they trust.
+2. Restaurants: cuisines and dishes they love and don't, diets or allergies to respect (only what they want to share), price level, atmosphere, guides they trust. If the `memory` skill is in use, food likes, dislikes and diet go to `memory/food.md` and hobbies and interests to `memory/interests.md`, so every skill uses them; this profile keeps only price, atmosphere and guides.
 3. Music and stage: genres, artists, composers, operas, orchestras, theatres and venues they love; how they like to sit (best seats, any seat, standing).
 4. Other things to do: exhibitions and museums, comedy, festivals, sports and teams they follow, markets, talks and classes, new openings, kids' activities, and special experiences they'd travel for.
 5. Who they usually go with (alone, partner, friends, kids, colleagues), and the kind of evening they like: small or big venues, quiet or lively, early or late, weekdays or weekends.
