@@ -21,7 +21,8 @@
     "No licence or ID numbers in files",
     "Damage excess",
     "Don't claim a card covers them",
-    "at that pickup location"
+    "at that pickup location",
+    "Never buy, reserve or pay a deposit"
   ],
   "setupNote": "Uses a maps or places tool, or a web search or browser tool, for parking, fuel and charging; a parking, charging or rental app if connected; and calendar and travel skills if in use."
 }

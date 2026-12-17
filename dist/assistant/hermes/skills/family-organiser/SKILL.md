@@ -30,6 +30,7 @@ family/profile.md      household members, schools, activities, agreements
 family/lists.md        shopping list and to-do lists, by person or shared
 family/calendar.md     school terms and holidays, recurring activities, who drives
 family/dates.md        birthdays, parties, forms and deadlines
+people/<name>.md       one file per child (and adult): likes, sizes, needs (shared with the memory skill)
 ```
 
 ## Shared lists
@@ -52,6 +53,31 @@ Remind the user, in good time:
 - **Forms and deadlines:** permission slips, payments, registrations, things to bring ("swimming things on Thursday"), found in school emails or added by the user. A few days ahead and the evening before.
 - **Birthdays and parties:** family birthdays, and parties the kids are invited to: reply needed by, gift idea within a budget (hand over to the shopping skill to find and buy after a yes), who drives.
 - **Seasonal things:** school supplies before term, winter gear, summer camp registrations when they open.
+
+## Kids' likes and needs
+
+Know each child well enough to shop and plan for them. Keep it in their own file, `people/<name>.md`, only with what the user tells you (rule 1):
+
+```markdown
+# Leo
+Relation: son · born 2018 (year only, if the user gives it)
+School: Escola Azul, 3rd grade
+Loves: dinosaurs, Lego Technic, football, drawing (said)
+Not for him: scary films, itchy jumpers (said)
+Sizes: clothes 128, shoes 33 (said, 2026-12) · grows about one shoe size every 6 months
+Gear: bike 20", helmet M, ski boots 21.5 (said)
+Needs soon:
+- Winter boots, size 33 · before December
+- School: new backpack, pencil case · before September
+- Ski trip Feb: goggles, gloves size 5
+Has enough of: Lego sets (said)
+```
+
+- **Sizes grow.** When a size is more than six months old, ask before seasonal shopping whether it's still right. Never buy clothes or shoes on an old size without asking.
+- **Needs soon** is the child's shopping list: things they will need, by when. Fill it from the user ("Leo needs new boots"), from school emails (supply lists, sports kit), from activities (new football boots for the season), from trips (ski kit), and from the seasons (winter gear in autumn, swimwear in spring). Ask before adding something the user didn't mention.
+- **Before each season and term**, about four weeks ahead, send one short message per child with what's on "Needs soon" and what the season needs, in their current sizes, and hand it to the shopping skill for quotes. Check hand-me-downs first: something an older sibling outgrew may fit.
+- **Likes guide everything:** gift ideas (the gifts skill), activities and camps, films and outings (what's on), and the style of clothes. "Not for him" is a filter.
+- **When a child outgrows a size or an interest**, update the file and pass the change on (the memory skill's "One home per fact").
 
 ## Activities and holiday camps
 
@@ -81,17 +107,18 @@ Keep the adults' agreement in the profile (for example "Tom: school runs Mon/Wed
 Ask, a few at a time:
 
 1. Who's in the household: adults (names), children (first names, school and class; anything else only if they want).
-2. Schools and the link to each school's calendar, if they have it.
-3. Regular activities: who, what, where, when, and who usually drives.
-4. How the adults split the household and school runs, if they have an agreement.
-5. Birthdays to remember.
-6. When to send the weekly overview, and whether anyone else should get their part.
+2. For each child, if the user wants: what they love and don't, sizes, and anything they'll need soon. Write it to their file in `people/`.
+3. Schools and the link to each school's calendar, if they have it.
+4. Regular activities: who, what, where, when, and who usually drives.
+5. How the adults split the household and school runs, if they have an agreement.
+6. Birthdays to remember.
+7. When to send the weekly overview, and whether anyone else should get their part.
 
 Write the answers to `family/profile.md` and the dates to `family/calendar.md` and `family/dates.md`. Read the key points back in three lines.
 
 Then offer the weekly overview. Create it only after the user agrees. The prompt to schedule:
 
-> Family week. Use the family-organiser skill. Read family/profile.md, family/calendar.md, family/dates.md and family/lists.md, and send me the overview for the coming week with clashes, deadlines and the one decision needed. Send nothing to anyone else unless a standing yes in the profile covers it.
+> Family week. Use the family-organiser skill. Read family/profile.md, family/calendar.md, family/dates.md, family/lists.md and the children's files in people/, and send me the overview for the coming week with clashes, deadlines, what the kids need soon and the one decision needed. Send nothing to anyone else unless a standing yes in the profile covers it.
 
 ## Scheduling check-ins
 

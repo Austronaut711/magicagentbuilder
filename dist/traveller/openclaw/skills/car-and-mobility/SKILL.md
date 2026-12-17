@@ -34,6 +34,7 @@ Files: paths like `profile.md` and `mobility/profile.md` are relative to your ag
 mobility/vehicles.md    each vehicle and its dates
 mobility/profile.md     how the user gets around, apps, passes, preferences
 mobility/log.md         services, repairs, tyres, costs
+mobility/search.md      when looking for a car: criteria, cars seen, test drives
 ```
 
 `vehicles.md`:
@@ -41,6 +42,9 @@ mobility/log.md         services, repairs, tyres, costs
 ```markdown
 ## VW ID.3 (2023), electric
 Plate: only if the user wants it here
+Version: Pro S, 77 kWh · bought 05/2023, used, 18,000 km · now about 41,000 km
+Tyres: 215/45 R20 summer, 215/50 R19 winter · wiper blades, cabin filter: <part numbers if the user has them>
+Warranty: battery 8 years or 160,000 km (until 05/2031)
 Service: every 2 years or 30,000 km · last 03/2025 · next due 03/2027
 Inspection: next due <date from the official rule> (source link)
 Tyres: winter on from mid-Oct to Easter (local rule: <link>) · summer tyres stored at <garage>
@@ -48,6 +52,39 @@ Insurance: renews 01.06. · <insurer>
 Vignette/tolls: Austria digital vignette, valid until 31.01.2027
 Charging: home wallbox; apps <list>
 ```
+
+Use these details when shopping for the car: the `alfai-shopping` skill matches tyres, wipers, filters and parts by exact size or part number, and asks a shop to confirm the fit before quoting.
+
+## Looking for a car
+
+When the user wants to buy or lease a car, run it like a home search. Keep it in `mobility/search.md`:
+
+```markdown
+# Car search
+Buy or lease: buy, used
+Budget: up to €25,000, or about €350 a month
+Type: compact SUV or estate · electric or hybrid
+Must-haves: 5 seats, tow bar, range over 350 km in winter
+Nice-to-haves: heat pump, roof rails
+Deal-breakers: accident damage, more than 2 owners
+Max: 4 years old, 60,000 km
+Where: within 150 km of home
+Sites: <the listing sites to scan>
+Trade-in: the current car, if any
+
+## Seen
+- 2026-12-10 · Skoda Enyaq 80 (2023), 38,000 km · €27,900 · dealer, Porto · over budget, price dropping
+
+## Shortlist and test drives
+- Kia EV3 (2025), 12,000 km · €26,500 · test drive Sat 10:00 · questions: battery health report, service history
+```
+
+1. **Scan** the sites in the search for new listings that pass the must-haves and deal-breakers. Skip cars already under "Seen" unless the price dropped.
+2. **Check each match:** price against similar cars (same model, year, mileage), the full cost per month (insurance group, tax, energy, typical service), known issues of that model and year from reputable sources, and recalls from the official recall database.
+3. **Warn about scam signs:** price far below market, seller abroad or unreachable by phone, pressure to pay a deposit before a viewing, no service history or registration papers. Never send money or documents.
+4. **Before a test drive,** give a checklist for that car: service book, battery health report for an electric car, accident history, tyres, rust, all keys, and the questions to ask.
+5. **Never buy, reserve or pay a deposit.** Draft inquiries and book test drives only after the user's yes. Never give a view on what to offer as advice; show the comparable prices and let the user decide.
+6. When the car is bought, move the search to `mobility/search-done.md`, add the car to `vehicles.md`, and offer to set up its reminders.
 
 ## Reminders
 
@@ -123,7 +160,7 @@ Ask, a few at a time:
 3. Their garage, and apps they use for parking, charging, transport tickets and rentals.
 4. How early to remind them.
 
-Write the answers to `mobility/vehicles.md` and `mobility/profile.md`. Look up the official inspection and tyre rules for their country, with links, and read the next three dates back.
+Write the answers to `mobility/vehicles.md` and `mobility/profile.md`. If they're looking for a car, run "Looking for a car" and write `mobility/search.md`. Look up the official inspection and tyre rules for their country, with links, and read the next three dates back.
 
 Then offer a monthly car check. Create it only after the user agrees. The prompt to schedule:
 

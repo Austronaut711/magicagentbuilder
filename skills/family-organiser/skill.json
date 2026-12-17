@@ -16,7 +16,8 @@
   "mustContain": [
     "Children's details stay at home",
     "Nothing goes to family members without a yes",
-    "Never track anyone's location"
+    "Never track anyone's location",
+    "Never buy clothes or shoes on an old size without asking"
   ],
   "setupNote": "Uses the calendar and inbox skills for the family calendar and school emails, whats-on for activities and camps, and alfai-shopping for the shopping list, if in use."
 }

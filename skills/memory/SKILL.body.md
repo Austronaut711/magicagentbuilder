@@ -23,6 +23,8 @@ memory/looked-at.md       things searched for or viewed but not bought, for 90 d
 memory/accounts.md        accounts and programmes the user has linked or named
 memory/interests.md       hobbies, sports, reading, watching, music, causes: what the user loves and doesn't
 memory/food.md            cuisines, dishes, drinks, diet choices: what the user loves and doesn't
+memory/home.md            what the user owns: appliances, devices, furniture sizes, warranties, refills
+memory/routines.md        the user's week: work hours, shopping day, deliveries, quiet times
 memory/sharing.md         the share card: what the user lets which shops see
 memory/shared.md          a log of every share: when, with whom, what
 ```
@@ -45,6 +47,9 @@ Household: partner, one son
 - people/ · 6 people: Mum, Anna (sister), Tom, ...
 - memory/interests.md · surfing, photography, sci-fi; not into football
 - memory/food.md · Japanese, seafood, natural wine; no coriander, mostly vegetarian
+- memory/home.md · 14 things owned, 3 warranties running
+- memory/routines.md · office Mon/Wed/Fri, deliveries on home office days
+- mobility/vehicles.md · VW ID.3 (2023)
 - style/profile.md · style, sizes per brand, wardrobe
 - travel/profile.md · how Maya travels, travel style
 - homes/taste.md · what Maya liked and disliked at viewings
@@ -134,6 +139,49 @@ Which skills use it: `whats-on` (restaurants; its profile keeps only price level
 
 Write diet as the user states it, as a food rule ("no pork", "vegetarian on weekdays"), never the reason behind it. "Must avoid" is the one place for an allergy or intolerance, and only when the user asks you to remember it (rule 2); treat it as a hard filter everywhere.
 
+### `memory/home.md`
+
+What the user owns, so the agent buys what fits and knows what's due.
+
+```markdown
+# Home
+Flat: 3 rooms, 85 m² · rented · move-in 2024
+
+## Kitchen
+- Coffee machine: Sage Barista Express (2024) · warranty until 03/2026 · filter: Sage BES008 · descale every 2 months
+- Fridge: Bosch KGN39 (2022) · water filter: none
+
+## Living and sleeping
+- Bed: 160 × 200 cm · mattress 2024 · duvet 200 × 220
+- Windows: living room 2 × 120 × 150 cm (for blinds and curtains)
+- TV: Samsung 55" (2023), wall mount VESA 300 × 300
+
+## Devices
+- Phone: iPhone 15 (2023) · charger USB-C · AppleCare until 10/2025
+- Printer: HP OfficeJet 8015 · ink HP 912
+
+## Other
+- Bike: city bike, 28" tyres, 40-622
+```
+
+Which skills use it: `alfai-shopping` (refills, filters, ink, the right size of sheets, blinds or bulbs; refills can go on the routine list), `returns-and-claims` (warranty and receipts: "the coffee machine is still under warranty until March"), `discount-hunter` (watching a replacement when something is old), `shopping` projects (what's already there when furnishing), `car-and-mobility` for the car itself (that lives in `mobility/vehicles.md`).
+
+When something is bought through the agent, add it here with the date and warranty end. Remind the user a month before a warranty ends if something on it isn't working right; don't remind for things that work.
+
+### `memory/routines.md`
+
+```markdown
+# Routines
+Work: Mon–Fri 09:00–18:00, home office Tue and Thu
+Shopping: big shop Saturday morning
+Deliveries: home office days, or to the parcel locker at Rua X; never Mon/Wed/Fri daytime
+Quiet: no messages before 08:00 or after 21:00, none on Sunday unless urgent
+Sport: surf Saturday early, yoga Wednesday 19:00
+Away: see the calendar
+```
+
+Which skills use it: every skill that times something. Delivery slots and dates (`alfai-shopping`), when check-ins and briefs arrive, when to propose bookings and viewings (`bookings`, `home-search`), and when not to schedule anything (`calendar`). Read the calendar skill for one-off absences; this file holds only the regular week.
+
 ### `memory/accounts.md`
 
 ```markdown
@@ -196,6 +244,10 @@ Every fact lives in exactly one file, its home. Every skill reads it from there 
 | Household members, school, activities | `family/profile.md`, with each person's own details in `people/<name>.md` |
 | Everything bought or booked | `memory/history.md` |
 | Accounts and loyalty status | `memory/accounts.md` |
+| What the user owns, sizes of beds and windows, warranties, refills | `memory/home.md` |
+| The regular week, delivery times, quiet hours | `memory/routines.md` |
+| Cars owned, and a car search | `mobility/vehicles.md`, `mobility/search.md` |
+| A child's likes, sizes and needs | `people/<name>.md` |
 
 **When a fact changes, pass it on.** Update the home file, then check which open things depend on it and tell the user in one message what you changed or propose to change:
 
