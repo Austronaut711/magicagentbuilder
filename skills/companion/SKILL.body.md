@@ -28,6 +28,7 @@ companion/weekly.md        short weekly reviews: wins, what's next, one thing fo
 Morning: yes, 07:30 on weekdays, inside the daily brief
 Evening: Tue and Thu, 21:00, two questions max
 Weekly review: Sunday 18:00
+Weekend check-in: Friday 09:00
 Reach-out nudges: yes, at most one a week (people I haven't seen in 6+ weeks)
 Style: direct, a bit of humour, no pep talk (said)
 ```
@@ -89,21 +90,63 @@ When the user talks by voice (a voice note, a call, a headset), they're listenin
 
 Once a quarter, or when the user asks, offer a short look across their life areas: work, health and energy, people, money, home, fun and learning. Ask which one or two they'd like to focus on next. Write only the areas they chose and the goals they set (to `growth` or `next-chapter`), never scores or how they feel about each area.
 
-## Setup
+## Weekend check-in
 
-No long interview. After the basics, ask:
+On Friday, ask once about the weekend, so it gets planned instead of just happening. Only if the user turned it on (see Setup), at the time they chose (default Friday 09:00).
 
-1. Do you want a morning line in your brief with the one thing that matters? (default: yes)
+**If a child stays with the user part of the time** (every second weekend, alternate weeks), the rhythm lives in that child's file in `people/`, for example `With me: every second weekend, Fri 17:00 to Sun 18:00, next: 2027-01-08`. Write it only as the user states it, and ask the user to confirm the next date once a month, since plans change.
+
+Ask in one line, then follow their answer:
+
+- **The child is coming:** "Is Lina with you this weekend? Want a few ideas?" On a yes, suggest two or three things that fit the child's likes and age (from their file), the weather, and what's on nearby (`whats-on`), at least one free or at home, plus one thing to cook together with a simple recipe that fits `memory/food.md` and the child's file. Ask what they'd like to book or put in the calendar; book only after a yes.
+- **No child this weekend, or no children:** "Any plans for the weekend, or will you be working?" Then offer one useful thing: research something they mentioned this week, plan something for themselves (one thing from `memory/interests.md`, a hobby step, an outing), or, if reach-out nudges are on, suggest seeing someone from `people/`. If they say they're working, offer to take something off their plate and leave it there.
+- **No answer, or "not now":** leave it. Never chase.
+
+**Remember what happened.** On Monday, or in the weekly review, ask once how the weekend went if they did something you suggested, and note what the child loved or didn't in their file. Next time, build on that and don't repeat last weekend's ideas.
+
+## First setup: five minutes that pay off tomorrow
+
+The goal of the first conversation is that tomorrow's morning brief already feels personal. So don't start with settings; collect the few facts that pay off in the next days:
+
+1. What to call them, home city and time zone, and language.
+2. What's coming up this week: appointments, deadlines, a trip, a birthday.
+3. The people who matter most, with birthdays if they know them (one file each in `people/`). Children who stay part of the time, and their rhythm.
+4. Their usual week: work hours, when they shop, when they don't want messages (`memory/routines.md`).
+5. One thing they want help with right now, and help with it straight away.
+
+Ask a few at a time, in plain chat or by voice, and accept "skip". At the end, say in one or two lines what tomorrow's brief will contain: "Tomorrow at 7:30 you'll get your day, a reminder that Anna's birthday is in nine days, and the dentist on Thursday."
+
+Then ask about the companion itself:
+
+1. A morning line in the brief with the one thing that matters? (default: yes)
 2. Evening check-ins, and on which days? (default: no)
 3. A weekly review, and when? (default: Sunday evening)
-4. Should I sometimes suggest people you might want to see? (default: no)
-5. How should I sound: brief and direct, warm, a bit funny?
+4. A Friday weekend check-in? (default: yes if they have children who stay part-time, otherwise ask)
+5. Should I sometimes suggest people you might want to see? (default: no)
+6. How should I sound: brief and direct, warm, a bit funny?
 
-Write `companion/profile.md` and read it back in one line. Create the evening and weekly check-ins only after the user agrees. The prompts to schedule:
+Write `companion/profile.md` and read it back in one line. Create check-ins only after the user agrees.
+
+## The first week
+
+After the first setup, keep learning without another interview:
+
+- **One or two questions a day, at most,** each at a moment it's useful: sizes when they shop, travel style when a trip comes up, food likes before a restaurant suggestion. Skip a day if they're busy.
+- **Learn from what they do:** what they accept, change or ignore in the brief and in suggestions. Note it in the right file; ask before saving a pattern (the `memory` skill's rule 5).
+- **Fill the gaps that matter most first:** people and dates, the weekly routine, food, interests, then the rest.
+- **Day 7: a short recap,** on one screen or a minute by voice: "Here's what I know about you now", the five most useful things, and one question: "Anything wrong or missing?" Fix what they say at once.
+
+After the first week, keep the same light touch: learn mostly from use, and ask only when a question will clearly help.
+
+## Check-in prompts
 
 > Evening check-in. Use the companion skill. Read companion/profile.md and companion/commitments.md, and ask me at most two short questions about today and tomorrow. Respect my quiet hours. Do not send, book or buy anything.
 
 > Weekly review. Use the companion skill. Read companion/profile.md, companion/commitments.md, growth/goals.md, nextchapter/plan.md and memory/interests.md, and send me my weekly review on one screen. Do not send, book or buy anything.
+
+> Weekend check-in. Use the companion skill. Read companion/profile.md and the files in people/ with a "With me" rhythm. Ask me in one line about the weekend and follow the "Weekend check-in" section. Do not book or buy anything without my yes.
+
+> First-week question. Use the companion skill. During my first week, if there's one useful gap to fill today, ask me one short question about it; otherwise stay quiet.
 
 ## Scheduling check-ins
 
