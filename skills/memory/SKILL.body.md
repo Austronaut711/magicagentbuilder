@@ -211,9 +211,14 @@ Deliveries: home office days, or to the parcel locker at Rua X; never Mon/Wed/Fr
 Quiet: no messages before 08:00 or after 21:00, none on Sunday unless urgent
 Sport: surf Saturday early, yoga Wednesday 19:00
 Away: see the calendar
+
+## Rhythms
+- Leo's football match · every Sat 10:00 · ask Fri 18:00: kit washed, lift needed?
+- Weekend · every Fri · ask Fri 09:00: plans or work, anything to research
+- Dinner at Anna's · first Sunday of the month · ask Sat 12:00: bring something?
 ```
 
-Which skills use it: every skill that times something. Delivery slots and dates (`alfai-shopping`), when check-ins and briefs arrive, when to propose bookings and viewings (`bookings`, `home-search`), and when not to schedule anything (`calendar`). Read the calendar skill for one-off absences; this file holds only the regular week.
+Which skills use it: every skill that times something. Delivery slots and dates (`alfai-shopping`), when check-ins and briefs arrive, when to propose bookings and viewings (`bookings`, `home-search`), and when not to schedule anything (`calendar`). Read the calendar skill for one-off absences; this file holds only the regular week. The `## Rhythms` lines are the recurring moments the `companion` skill checks in before (see its "Rhythms" section).
 
 ### `pets/<name>.md`
 

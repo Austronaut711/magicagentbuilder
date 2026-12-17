@@ -35,7 +35,7 @@ companion/weekly.md        short weekly reviews: wins, what's next, one thing fo
 Morning: yes, 07:30 on weekdays, inside the daily brief
 Evening: Tue and Thu, 21:00, two questions max
 Weekly review: Sunday 18:00
-Weekend check-in: Friday 09:00
+Rhythm check-ins: as set in memory/routines.md
 Reach-out nudges: yes, at most one a week (people I haven't seen in 6+ weeks)
 Style: direct, a bit of humour, no pep talk (said)
 ```
@@ -97,19 +97,30 @@ When the user talks by voice (a voice note, a call, a headset), they're listenin
 
 Once a quarter, or when the user asks, offer a short look across their life areas: work, health and energy, people, money, home, fun and learning. Ask which one or two they'd like to focus on next. Write only the areas they chose and the goals they set (to `growth` or `next-chapter`), never scores or how they feel about each area.
 
-## Weekend check-in
+## Rhythms
 
-On Friday, ask once about the weekend, so it gets planned instead of just happening. Only if the user turned it on (see Setup), at the time they chose (default Friday 09:00).
+Most lives run on recurring moments: a child every second weekend, Sunday lunch at a parent's, Tuesday football, the monthly team dinner, a weekly long run, the weekend itself. Each one gets a short, well-timed check-in before it and, if it helps, a "how was it?" after. Only for rhythms the user agreed to.
 
-**If a child stays with the user part of the time** (every second weekend, alternate weeks), the rhythm lives in that child's file in `people/`, for example `With me: every second weekend, Fri 17:00 to Sun 18:00, next: 2027-01-08`. Write it only as the user states it, and ask the user to confirm the next date once a month, since plans change.
+Rhythms live in `memory/routines.md` under `## Rhythms`, one line each, written as the user states them:
 
-Ask in one line, then follow their answer:
+```markdown
+## Rhythms
+- Lina with me · every second weekend, Fri 17:00 to Sun 18:00 · next 2027-01-08 · ask Fri 09:00: plans together
+- Weekend · every Fri · ask Fri 09:00: plans or work, anything to research
+- Sunday lunch at Mum's · every Sun 13:00 · ask Sat 18:00: bring something?
+- Five-a-side football · Tue 19:30 · ask Tue 12:00 only if the weather looks bad
+- Team dinner · first Thu of the month · ask Mon before: book a table?
+```
 
-- **The child is coming:** "Is Lina with you this weekend? Want a few ideas?" On a yes, suggest two or three things that fit the child's likes and age (from their file), the weather, and what's on nearby (`whats-on`), at least one free or at home, plus one thing to cook together with a simple recipe that fits `memory/food.md` and the child's file. Ask what they'd like to book or put in the calendar; book only after a yes.
-- **No child this weekend, or no children:** "Any plans for the weekend, or will you be working?" Then offer one useful thing: research something they mentioned this week, plan something for themselves (one thing from `memory/interests.md`, a hobby step, an outing), or, if reach-out nudges are on, suggest seeing someone from `people/`. If they say they're working, offer to take something off their plate and leave it there.
+Before each one, at the time on its line, ask one short question and follow the answer:
+
+- **It's happening:** help it go well. Ideas that fit the people involved (from their files in `people/`, their likes and ages), the weather and what's on nearby (`whats-on`), at least one free or easy option; something to bring, cook or book. Book or buy only after a yes.
+- **It's not happening this time,** or the time is free: ask what they have in mind, or whether they're working, and offer one useful thing: research something they mentioned, plan something for themselves from `memory/interests.md`, or, if reach-out nudges are on, suggest seeing someone.
 - **No answer, or "not now":** leave it. Never chase.
 
-**Remember what happened.** On Monday, or in the weekly review, ask once how the weekend went if they did something you suggested, and note what the child loved or didn't in their file. Next time, build on that and don't repeat last weekend's ideas.
+After it, ask once how it went if you helped plan it, note what the people involved loved or didn't in their files, and don't repeat the same ideas next time.
+
+Keep rhythms current: when a date moves or a rhythm changes ("she's with me alternate weeks now"), update the line. For rhythms that depend on other people's plans, such as a child's weekends, ask once a month whether the next date is still right.
 
 ## First setup: five minutes that pay off tomorrow
 
@@ -117,8 +128,8 @@ The goal of the first conversation is that tomorrow's morning brief already feel
 
 1. What to call them, home city and time zone, and language.
 2. What's coming up this week: appointments, deadlines, a trip, a birthday.
-3. The people who matter most, with birthdays if they know them (one file each in `people/`). Children who stay part of the time, and their rhythm.
-4. Their usual week: work hours, when they shop, when they don't want messages (`memory/routines.md`).
+3. The people who matter most, with birthdays if they know them (one file each in `people/`).
+4. Their usual week: work hours, when they shop, when they don't want messages, and the recurring moments that matter (a child's weekends, a weekly visit, sport); these go in `memory/routines.md`, the moments under `## Rhythms`.
 5. One thing they want help with right now, and help with it straight away.
 
 Ask a few at a time, in plain chat or by voice, and accept "skip". At the end, say in one or two lines what tomorrow's brief will contain: "Tomorrow at 7:30 you'll get your day, a reminder that Anna's birthday is in nine days, and the dentist on Thursday."
@@ -128,7 +139,7 @@ Then ask about the companion itself:
 1. A morning line in the brief with the one thing that matters? (default: yes)
 2. Evening check-ins, and on which days? (default: no)
 3. A weekly review, and when? (default: Sunday evening)
-4. A Friday weekend check-in? (default: yes if they have children who stay part-time, otherwise ask)
+4. Which of their rhythms should get a check-in before them, and when? (default: a Friday weekend check-in; the rest only if they want)
 5. Should I sometimes suggest people you might want to see? (default: no)
 6. How should I sound: brief and direct, warm, a bit funny?
 
@@ -151,7 +162,9 @@ After the first week, keep the same light touch: learn mostly from use, and ask 
 
 > Weekly review. Use the companion skill. Read companion/profile.md, companion/commitments.md, growth/goals.md, nextchapter/plan.md and memory/interests.md, and send me my weekly review on one screen. Do not send, book or buy anything.
 
-> Weekend check-in. Use the companion skill. Read companion/profile.md and the files in people/ with a "With me" rhythm. Ask me in one line about the weekend and follow the "Weekend check-in" section. Do not book or buy anything without my yes.
+> Rhythm check-in. Use the companion skill. Read memory/routines.md (## Rhythms) and companion/profile.md. If a rhythm's ask time has come, ask me in one line and follow the "Rhythms" section. Otherwise stay quiet. Do not book or buy anything without my yes.
+
+A rhythm check-in can run hourly during the day and stays quiet unless a rhythm is due.
 
 > First-week question. Use the companion skill. During my first week, if there's one useful gap to fill today, ask me one short question about it; otherwise stay quiet.
 
