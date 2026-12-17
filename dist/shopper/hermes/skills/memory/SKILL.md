@@ -442,6 +442,7 @@ Every fact lives in exactly one file, its home. Every skill reads it from there 
 | Digest topics, sources and what the user reads | `digest/profile.md` |
 | Learning goals, reading and listening list | `growth/goals.md`, `growth/library.md` |
 | Values, strengths and a life-direction plan | `nextchapter/compass.md`, `nextchapter/plan.md` |
+| Things the user said they'd do | `companion/commitments.md` |
 | Things wanted someday | `memory/someday.md` (active price watches also on `deals/watchlist.md`) |
 | Platforms, connectors, what devices must work with | `memory/tech.md` (the devices themselves in `memory/home.md`) |
 | Skin, hair, shades, beauty products in use | `memory/beauty.md` |

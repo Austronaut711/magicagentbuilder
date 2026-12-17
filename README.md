@@ -24,7 +24,7 @@ Already use Claude Code? Two commands:
 
 | Agent | What it's for | Skills |
 | --- | --- | --- |
-| 🧭 **Assistant** (`assistant`) | Your personal assistant for the whole day: brief, inbox, calendar, family, travel, car and mobility, bookings, what's on, shopping, style, deals, gifts, returns, trusted circle, home search, savings, insurance, digest, learning goals and next chapter | daily-brief, inbox, calendar, family-organiser, travel, business-travel, bookings, whats-on, car-and-mobility, alfai-shopping, discount-hunter, style, gifts, returns-and-claims, trusted-circle, home-search, savings-coach, insurance, digest, growth, next-chapter, memory |
+| 🧭 **Assistant** (`assistant`) | Your personal assistant and companion for the whole day, one voice you just talk to: brief, inbox, calendar, family, travel, car and mobility, bookings, what's on, shopping, style, deals, gifts, returns, trusted circle, home search, savings, insurance, digest, learning goals and next chapter | daily-brief, inbox, calendar, family-organiser, travel, business-travel, bookings, whats-on, car-and-mobility, alfai-shopping, discount-hunter, style, gifts, returns-and-claims, trusted-circle, home-search, savings-coach, insurance, digest, growth, next-chapter, memory |
 | 🛒 **Shopper** (`shopper`) | Shopping and bigger projects like furnishing a flat, deal hunting, style and wardrobe, gifts, returns and refunds, and picks from friends | alfai-shopping, discount-hunter, style, gifts, returns-and-claims, trusted-circle, memory |
 | 🏠 **Home Finder** (`home-finder`) | Finding a flat or house to rent or buy | home-search, inbox, calendar, memory |
 | 🧳 **Traveller** (`traveller`) | Planning trips and what to do there, for holidays and business: journeys, stays, fare watches, trip folders, company policy and expenses, restaurants and events at the destination, car trips and rentals | travel, business-travel, whats-on, bookings, calendar, inbox, car-and-mobility, memory |
@@ -36,6 +36,7 @@ The assistant is the main agent: one profile, one set of approval rules, and eve
 
 | Skill | What it does | Needs |
 | --- | --- | --- |
+| 🤝 `companion` | The one voice for everything: talk naturally ("sort my week out", "I'm stressed about the move") and it pulls in the right skills. An optional daily rhythm: one thing that matters in the morning brief, two questions in the evening, a one-screen weekly review. Remembers what you said you'd do and follows up once, without nagging. Coaches by asking, points you to real people when they'd help more, never pretends to be human, and stops coaching and points to help if you're struggling. Success is you needing it less. | The other skills; daily-brief for the morning line |
 | ☀️ `daily-brief` | A morning brief that fits on one phone screen: today's events, mail that needs you, tasks, bookings and trips, shopping proposals and deals. Read-only. | Calendar and email tools in your framework |
 | 📥 `inbox` | Sorts mail into "needs you", "can wait" and "FYI", drafts replies in your voice, flags phishing. Sends nothing without a yes. | An email tool |
 | 📅 `calendar` | Finds slots, proposes meetings, protects focus time, answers invites. Books only after a yes. | A calendar tool |
@@ -165,7 +166,7 @@ Early access. The fifteen original skills install and load; `style`, `memory` an
 - **Live testing:** real chats with a model, a test Gmail and Google Calendar, Telegram, and a pilot Aildo shop, turned into an eval suite per skill.
 - **One-step installs:** the Aildo plugin on npm, skills on ClawHub, and self-serve agent keys.
 - **Tested mail and calendar connections** for each framework.
-- **Re-test the install guides** with twenty-two skills, including `style`, `memory`, `savings-coach`, `insurance`, `digest`, `growth` and `next-chapter`.
+- **Re-test the install guides** with twenty-three skills, including `companion`, `style`, `memory`, `savings-coach`, `insurance`, `digest`, `growth` and `next-chapter`.
 - **Account linking for travel and stays** (Booking, Airbnb, airlines, hotel loyalty) through each framework's own connection, so the memory skill can read past stays and points balances. Today the accounts are named only.
 - **Aildo shop search by the full product taxonomy,** so pets and car parts get their own search instead of the nearest category.
 - **More skills:** subscriptions and bills.

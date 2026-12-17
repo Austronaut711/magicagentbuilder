@@ -19,12 +19,15 @@ Read `profile.md` for the time zone and working hours, and `brief/profile.md` fo
 5. **Trips and bookings:** today's bookings, trips in the next 7 days, and cancellation or check-in deadlines due, from the trip folders in `travel/trips/` and `bookings/upcoming.md`, if those skills are in use.
 6. **Deals:** watch-list items that hit or came close to their target since yesterday, from `deals/log.md`, if the discount hunter is in use.
 
+7. **One thing that matters:** if the `companion` skill is in use and the user wants it, one line on top with the one thing that matters today (see the companion skill's "Daily rhythm").
+
 If a tool is not connected, leave that part out and add one line at the end: "Not included: <what>, because <tool> isn't connected."
 
 ## Layout
 
 ```text
 Good morning, <name>. <Weekday, date>.
+One thing today: ask Rita about the studio space.
 
 Today
 - 09:30 Team standup (30 min)

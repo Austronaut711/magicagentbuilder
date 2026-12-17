@@ -30,6 +30,7 @@ Pass values with `--env`: a variable you `export` in your shell does not reach t
 ## 3. Install the skills
 
 ```bash
+openclaw skills install ./skills/companion --agent assistant
 openclaw skills install ./skills/daily-brief --agent assistant
 openclaw skills install ./skills/inbox --agent assistant
 openclaw skills install ./skills/calendar --agent assistant
@@ -59,6 +60,7 @@ Each skill should be listed under "Ready and visible to model". Then run `opencl
 
 ## What each skill needs
 
+- **companion:** Sits on top of the other skills and uses whichever are installed. The morning check-in rides on daily-brief; quiet hours come from memory/routines.md if the memory skill is in use.
 - **daily-brief:** Uses the calendar, email and task tools connected in your framework. Works with whatever is connected and says what is missing.
 - **inbox:** Uses the email tool connected in your framework (for example a Gmail or Outlook MCP server or connector).
 - **calendar:** Uses the calendar tool connected in your framework (for example a Google Calendar or Outlook MCP server or connector).

@@ -21,6 +21,7 @@ Zip each folder in `skills/` and upload it under Settings → Capabilities → S
 
 ## What each skill needs
 
+- **companion:** Sits on top of the other skills and uses whichever are installed. The morning check-in rides on daily-brief; quiet hours come from memory/routines.md if the memory skill is in use.
 - **daily-brief:** Uses the calendar, email and task tools connected in your framework. Works with whatever is connected and says what is missing.
 - **inbox:** Uses the email tool connected in your framework (for example a Gmail or Outlook MCP server or connector).
 - **calendar:** Uses the calendar tool connected in your framework (for example a Google Calendar or Outlook MCP server or connector).

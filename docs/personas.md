@@ -50,6 +50,7 @@ Second-year student, shares a flat with three others, part-time job in a café. 
 | Digest | ✓ | ✓ | ✓ |
 | Growth | ✓ | ✓ | |
 | Next chapter | | | ✓ |
+| Companion (one voice, rhythm, follow-through) | ✓ | ✓ | ✓ |
 | Memory and share card | ✓ | ✓ | ✓ |
 | Inbox, calendar, daily brief | ✓ | ✓ | ✓ |
 
