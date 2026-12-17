@@ -38,7 +38,9 @@
     "Never a shop outside AlfAI",
     "Only to shops it relates to",
     "Price limit only if the user chooses",
-    "Buy only at AlfAI shops"
+    "Buy only at AlfAI shops",
+    "Projects are never auto-bought",
+    "Never reserve a whole project at once"
   ],
   "setupNote": "Needs the AlfAI plugin and an agent key: see https://github.com/Austronaut711/magicagentbuilder/blob/main/docs/alfai-plugin.md."
 }

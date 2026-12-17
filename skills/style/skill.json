@@ -1,0 +1,18 @@
+{
+  "name": "style",
+  "description": "A personal stylist: keeps the user's style, sizes and wardrobe, runs a check before each season, spots trends that fit, and buys only after a yes.",
+  "emoji": "👗",
+  "tags": ["fashion", "style", "wardrobe", "trends", "shopping", "assistant"],
+  "category": "shopping",
+  "dataDir": "style",
+  "files": [],
+  "mcpServers": {},
+  "requiredTools": [],
+  "mustContain": [
+    "Never buy without a yes",
+    "Trends are suggestions, not a reason to buy",
+    "Paid picks are ads",
+    "Never send photos of the user anywhere"
+  ],
+  "setupNote": "Buys through alfai-shopping, watches prices and end-of-season sales with discount-hunter, and takes trend picks from creators the user follows through trusted-circle, if in use. Uses a web search or browser tool for fashion blogs and shops' trend pages."
+}

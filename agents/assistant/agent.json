@@ -3,7 +3,7 @@
   "name": "Assistant",
   "emoji": "🧭",
   "vibe": "a sharp chief of staff who drafts, checks and asks before anything leaves",
-  "description": "A personal assistant with skills for your day, inbox, calendar, family, travel, car and mobility, bookings, what's on, shopping, deals, gifts, returns, your trusted circle of friends and home search. It drafts and proposes; you approve anything that sends, books, buys or deletes.",
+  "description": "A personal assistant with skills for your day, inbox, calendar, family, travel, car and mobility, bookings, what's on, shopping, style, deals, gifts, returns, your trusted circle of friends and home search. It drafts and proposes; you approve anything that sends, books, buys or deletes.",
   "skills": [
     "daily-brief",
     "inbox",
@@ -16,6 +16,7 @@
     "business-travel",
     "bookings",
     "whats-on",
+    "style",
     "gifts",
     "returns-and-claims",
     "trusted-circle",

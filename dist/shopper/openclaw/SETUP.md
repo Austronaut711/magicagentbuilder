@@ -4,7 +4,7 @@
 
 # 🛒 Shopper for OpenClaw
 
-A shopping agent: finds what you need at certified web shops, hunts for discounts, finds gifts in time, handles returns and refunds, shares picks with friends you trust, and reserves only what you approve.
+A shopping agent: finds what you need at certified web shops, hunts for discounts, keeps your style and wardrobe, finds gifts in time, handles returns and refunds, shares picks with friends you trust, and reserves only what you approve.
 
 Tested with OpenClaw 2026.12.10. Run these from this folder.
 
@@ -32,6 +32,7 @@ Pass values with `--env`: a variable you `export` in your shell does not reach t
 ```bash
 openclaw skills install ./skills/alfai-shopping --agent shopper
 openclaw skills install ./skills/discount-hunter --agent shopper
+openclaw skills install ./skills/style --agent shopper
 openclaw skills install ./skills/gifts --agent shopper
 openclaw skills install ./skills/returns-and-claims --agent shopper
 openclaw skills install ./skills/trusted-circle --agent shopper
@@ -44,6 +45,7 @@ Each skill should be listed under "Ready and visible to model". Then run `opencl
 
 - **alfai-shopping:** Needs the AlfAI plugin and an agent key: see https://github.com/Austronaut711/magicagentbuilder/blob/main/docs/alfai-plugin.md.
 - **discount-hunter:** Uses the same AlfAI plugin and agent key as alfai-shopping (see https://github.com/Austronaut711/magicagentbuilder/blob/main/docs/alfai-plugin.md), plus a web search or browser tool if your framework has one. Reads the shopping profile for region, shops and values.
+- **style:** Buys through alfai-shopping, watches prices and end-of-season sales with discount-hunter, and takes trend picks from creators the user follows through trusted-circle, if in use. Uses a web search or browser tool for fashion blogs and shops' trend pages.
 - **gifts:** Uses alfai-shopping and discount-hunter to find and buy gifts at certified shops, whats-on for experience gifts and tickets, and calendar for dates, if in use.
 - **returns-and-claims:** Uses the inbox skill to find order confirmations, shipping and refund emails, and the AlfAI plugin's receipts and shop agents for AlfAI orders, if in use.
 - **trusted-circle:** Uses alfai-shopping for buying, gifts and whats-on for picks, and AlfAI's circle tools when the plugin has them; until then, shares through messages the user sends.

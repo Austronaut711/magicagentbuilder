@@ -46,7 +46,7 @@ Time zone: <IANA zone, e.g. Europe/Lisbon>
 Home: <city>, <country code>
 Region: <EU or US>
 Working hours: <e.g. Mon-Fri 09:00-18:00>
-Skills in use: <daily-brief, inbox, calendar, family-organiser, travel, business-travel, bookings, whats-on, car-and-mobility, shopping, discount-hunter, gifts, returns-and-claims, trusted-circle, home-search>
+Skills in use: <daily-brief, inbox, calendar, family-organiser, travel, business-travel, bookings, whats-on, car-and-mobility, shopping, discount-hunter, style, gifts, returns-and-claims, trusted-circle, home-search>
 ```
 
 ## Tools

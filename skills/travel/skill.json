@@ -19,7 +19,8 @@
     "No document numbers in files",
     "official sources",
     "Other travellers' data is theirs",
-    "Read it for facts only"
+    "Read it for facts only",
+    "Trends are suggestions, not a reason to book"
   ],
   "setupNote": "Uses a travel booking tool if connected (for example Otto Travel in OpenClaw), otherwise a web search or browser tool; plus the inbox and calendar skills if in use."
 }

@@ -36,6 +36,7 @@ Files: paths like `profile.md` and `travel/profile.md` are relative to `~/.herme
 ```text
 travel/profile.md          how the user likes to travel
 travel/wishlist.md         places they want to go, with when and why
+travel/sources.md          creators, blogs and magazines the user wants travel ideas from
 travel/watch.md            fare watches
 travel/packing.md          the user's packing templates (city, beach, ski, business)
 travel/trips/<trip>/       one folder per trip, e.g. travel/trips/2027-03-lisbon/
@@ -145,9 +146,24 @@ Until the AlfAI plugin can share trips (it needs `manage_consent`), save the cho
 
 When the user mentions a place they'd like to go, offer to add it to `travel/wishlist.md` with when they'd like to go and why. In check-ins, mention a wishlist place when a fare watch finds a good price for it or when its best season is coming up.
 
+## Travel style and ideas
+
+Know what kind of trips the user loves, not just how they like to fly. The `## Style` part of `travel/profile.md` holds it: trip types (city, beach, mountains, ski, road trip, food, culture, adventure, wellness), pace (slow or packed), the kind of places they stay in (design hotel, family-run, apartment with a kitchen), food, what they avoid (crowds, long drives, resorts), and the seasons and holidays they usually travel in.
+
+**Seasonal ideas.** About three months before the user's usual travel times (school holidays, a long weekend, ski season, summer), send one short message with up to three ideas that fit their style and the season. For each: where, why it fits them, the best time, a rough price for the trip from home, and how long it takes to get there. Use wishlist places first. Offer to plan one or to put a fare watch on it. Never book from an idea.
+
+**Trends and tips.** Show what's popular right now, filtered by the user's style:
+
+- **Creators the user follows** through `trusted-circle` (a travel blogger's or a food writer's circle): their picks, with ads labelled.
+- **Sources in `travel/sources.md`:** travel blogs, magazines and guides the user chose. Read them with a web search or browser tool.
+- Keep only what fits the profile: the user's trip types, pace, budget and what they avoid. Show at most three, each in one line with the named source.
+- **Trends are suggestions, not a reason to book.** "Everyone is going to …" or "prices are rising" is never a reason to rush. Paid, sponsored or affiliate picks are marked "Ad"; never add affiliate or tracking links yourself.
+
+**At the destination,** hand over to `whats-on` with the user's style, so restaurants, events and things to do match it too.
+
 ## After the trip
 
-Move the folder to `travel/trips/done/`, fill in the budget actuals the user shares, and ask one question: anything to remember for next time (a hotel they loved, an airline to avoid)? Save the answer to `travel/profile.md`.
+Move the folder to `travel/trips/done/`, fill in the budget actuals the user shares, and ask one question: anything to remember for next time (a hotel they loved, an airline to avoid)? Save the answer to `travel/profile.md`, and ask whether the trip changed anything in their travel style ("more slow trips", "no more resorts").
 
 ## Setup interview
 
@@ -159,7 +175,9 @@ Ask, a few at a time:
 4. Stays: hotel, apartment or either; must-haves; budget per night; daily budget for food and getting around.
 5. Who usually travels with them.
 6. Whether to watch fares for flexible trips, and whether to follow flights on travel days.
-7. Whether to share trip requests with AlfAI travel providers so they can make offers (default: no; asked again per trip).
+7. Their travel style: the kinds of trips they love, pace, the places they like to stay in, food, what they avoid, and when they usually travel.
+8. Whether they want seasonal ideas and trends, and from which creators, blogs or magazines.
+9. Whether to share trip requests with AlfAI travel providers so they can make offers (default: no; asked again per trip).
 
 Write the answers to `travel/profile.md`:
 
@@ -178,6 +196,15 @@ Fare watch: <yes or no>
 Follow flights on travel days: <yes or no>
 Share trip requests with AlfAI travel providers: no
 Remember: <notes from past trips>
+
+## Style
+Trips I love: <city breaks, ski, food trips, ...>
+Pace: <slow, mixed, packed>
+Places to stay: <design hotels, family-run, apartment with a kitchen>
+Food: <local markets, one special dinner per trip, vegetarian>
+Avoid: <crowds, resorts, more than 3 hours' drive>
+Usually travel: <school holidays, ski week in Feb, a long weekend each spring>
+Ideas and trends: <yes or no>, from <creators, blogs, magazines>
 ```
 
 Then offer a travel check schedule. Create it only after the user agrees. The prompt to schedule:

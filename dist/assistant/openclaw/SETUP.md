@@ -4,7 +4,7 @@
 
 # 🧭 Assistant for OpenClaw
 
-A personal assistant with skills for your day, inbox, calendar, family, travel, car and mobility, bookings, what's on, shopping, deals, gifts, returns, your trusted circle of friends and home search. It drafts and proposes; you approve anything that sends, books, buys or deletes.
+A personal assistant with skills for your day, inbox, calendar, family, travel, car and mobility, bookings, what's on, shopping, style, deals, gifts, returns, your trusted circle of friends and home search. It drafts and proposes; you approve anything that sends, books, buys or deletes.
 
 Tested with OpenClaw 2026.12.10. Run these from this folder.
 
@@ -41,6 +41,7 @@ openclaw skills install ./skills/travel --agent assistant
 openclaw skills install ./skills/business-travel --agent assistant
 openclaw skills install ./skills/bookings --agent assistant
 openclaw skills install ./skills/whats-on --agent assistant
+openclaw skills install ./skills/style --agent assistant
 openclaw skills install ./skills/gifts --agent assistant
 openclaw skills install ./skills/returns-and-claims --agent assistant
 openclaw skills install ./skills/trusted-circle --agent assistant
@@ -63,6 +64,7 @@ Each skill should be listed under "Ready and visible to model". Then run `opencl
 - **business-travel:** Works on top of the travel skill. Uses the calendar and inbox skills for meetings, approvals and receipts, and an expense or travel tool if connected.
 - **bookings:** Uses a web search or browser tool for booking sites, and the calendar and inbox skills if in use.
 - **whats-on:** Uses a maps or places tool if connected, otherwise a web search or browser tool. Works best in a chat app that can share the user's location, such as Telegram or WhatsApp.
+- **style:** Buys through alfai-shopping, watches prices and end-of-season sales with discount-hunter, and takes trend picks from creators the user follows through trusted-circle, if in use. Uses a web search or browser tool for fashion blogs and shops' trend pages.
 - **gifts:** Uses alfai-shopping and discount-hunter to find and buy gifts at certified shops, whats-on for experience gifts and tickets, and calendar for dates, if in use.
 - **returns-and-claims:** Uses the inbox skill to find order confirmations, shipping and refund emails, and the AlfAI plugin's receipts and shop agents for AlfAI orders, if in use.
 - **trusted-circle:** Uses alfai-shopping for buying, gifts and whats-on for picks, and AlfAI's circle tools when the plugin has them; until then, shares through messages the user sends.

@@ -74,6 +74,10 @@ Which one? I can also look for something else.
 
 When the user mentions something a person would like ("Tom said he wants a new espresso grinder"), add it to that person's "Wishes" with the date. If the discount hunter is in use, offer to watch the price until the next occasion.
 
+## One-off moments
+
+For a housewarming, a wedding or a new baby, ask first whether there is a wish list or a registry. If there is, suggest from it and check what's still open; never buy what someone else has already marked as bought. If there isn't, suggest something useful for the moment (for a new home, something for the kitchen or the balcony; for a baby, something for the parents too). Add the moment to `people.md` with its date.
+
 ## Group gifts
 
 If several people give together (for example a family present), track who's in, the total and each share. Draft the message to the others for the user to send. Each person pays their own share; never collect or move money.
@@ -82,7 +86,7 @@ If several people give together (for example a family present), track who's in, 
 
 Ask, a few at a time:
 
-1. Who they give gifts to, and for which occasions (birthdays, anniversaries, Christmas or other holidays, Mother's and Father's Day, thank-you gifts).
+1. Who they give gifts to, and for which occasions (birthdays, anniversaries, Valentine's Day, Christmas or other holidays, Mother's and Father's Day, thank-you gifts), and any one-off moments coming up: a housewarming, a wedding, a new baby, a graduation.
 2. For each person: dates, budget, what they like and dislike, sizes if clothes are an option.
 3. How early they want ideas (default: 3–4 weeks before).
 4. Whether gifts usually go to them or straight to the person.

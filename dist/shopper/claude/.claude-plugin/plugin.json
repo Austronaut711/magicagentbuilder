@@ -2,7 +2,7 @@
   "name": "shopper",
   "displayName": "Shopper",
   "version": "0.1.0",
-  "description": "A shopping agent: finds what you need at certified web shops, hunts for discounts, finds gifts in time, handles returns and refunds, shares picks with friends you trust, and reserves only what you approve.",
+  "description": "A shopping agent: finds what you need at certified web shops, hunts for discounts, keeps your style and wardrobe, finds gifts in time, handles returns and refunds, shares picks with friends you trust, and reserves only what you approve.",
   "author": {
     "name": "Magic Agent Builder"
   },
@@ -13,9 +13,13 @@
     "a2a",
     "deals",
     "price-watch",
+    "fashion",
+    "style",
+    "wardrobe",
+    "trends",
+    "assistant",
     "gifts",
     "occasions",
-    "assistant",
     "returns",
     "refunds",
     "claims",
