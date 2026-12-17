@@ -1,0 +1,18 @@
+{
+  "name": "next-chapter",
+  "description": "For when someone feels stuck: find what matters, explore new directions (a new job, study, their own business), test them small, and plan 90 days.",
+  "emoji": "🧭",
+  "tags": ["purpose", "career", "business", "planning", "assistant"],
+  "category": "personal",
+  "dataDir": "nextchapter",
+  "files": [],
+  "mcpServers": {},
+  "requiredTools": [],
+  "mustContain": [
+    "Not therapy",
+    "If someone is struggling, stop planning",
+    "Never write down mental health",
+    "The user decides the direction"
+  ],
+  "setupNote": "No tools needed to start. Uses growth for learning, calendar for steps, savings-coach for money questions, and a web search tool for official business sources, if in use."
+}

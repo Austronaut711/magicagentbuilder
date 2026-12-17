@@ -4,7 +4,7 @@
 
 # 🧭 Assistant for OpenClaw
 
-A personal assistant with skills for your day, inbox, calendar, family, travel, car and mobility, bookings, what's on, shopping, style, deals, gifts, returns, your trusted circle of friends, home search, savings, insurance and a personal digest. It drafts and proposes; you approve anything that sends, books, buys or deletes.
+A personal assistant with skills for your day, inbox, calendar, family, travel, car and mobility, bookings, what's on, shopping, style, deals, gifts, returns, your trusted circle of friends, home search, savings, insurance, a personal digest, learning goals and finding your next chapter. It drafts and proposes; you approve anything that sends, books, buys or deletes.
 
 Tested with OpenClaw 2026.12.10. Run these from this folder.
 
@@ -49,6 +49,8 @@ openclaw skills install ./skills/car-and-mobility --agent assistant
 openclaw skills install ./skills/savings-coach --agent assistant
 openclaw skills install ./skills/insurance --agent assistant
 openclaw skills install ./skills/digest --agent assistant
+openclaw skills install ./skills/growth --agent assistant
+openclaw skills install ./skills/next-chapter --agent assistant
 openclaw skills install ./skills/memory --agent assistant
 openclaw skills check --agent assistant
 ```
@@ -76,6 +78,8 @@ Each skill should be listed under "Ready and visible to model". Then run `opencl
 - **savings-coach:** Uses a web search or browser tool for rates, fees and official sources. No bank connection is needed or used.
 - **insurance:** Uses a web search or browser tool for quotes and terms, the inbox skill for renewal letters, and returns-and-claims for claims, if in use.
 - **digest:** Uses a web search or browser tool, and RSS feeds if your framework can read them. Reads memory/interests.md if the memory skill is in use.
+- **growth:** Uses a web search or browser tool. Hands books to alfai-shopping, classes to whats-on and bookings, and reading to digest, if in use.
+- **next-chapter:** No tools needed to start. Uses growth for learning, calendar for steps, savings-coach for money questions, and a web search tool for official business sources, if in use.
 - **memory:** Plain markdown files next to the agent; nothing to install. Linked accounts (Booking, Airbnb, airline and hotel loyalty) need the framework's own account connection or secure storage; the files only name them.
 
 Email, calendar and tasks come from the tools you have connected in OpenClaw.

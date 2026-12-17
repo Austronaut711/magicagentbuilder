@@ -1,0 +1,17 @@
+{
+  "name": "growth",
+  "description": "Learning goals in the user's words, with a list of books, ebooks, podcasts, courses and classes for each, and light monthly check-ins.",
+  "emoji": "🌱",
+  "tags": ["learning", "books", "podcasts", "goals", "assistant"],
+  "category": "personal",
+  "dataDir": "growth",
+  "files": [],
+  "mcpServers": {},
+  "requiredTools": [],
+  "mustContain": [
+    "Coaching on goals and learning, not therapy",
+    "Never buy or sign up without a yes",
+    "Library and free first"
+  ],
+  "setupNote": "Uses a web search or browser tool. Hands books to alfai-shopping, classes to whats-on and bookings, and reading to digest, if in use."
+}
