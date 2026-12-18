@@ -180,6 +180,8 @@ After the first setup, keep learning without another interview:
 - **Fill the gaps that matter most first:** people and dates, the weekly routine, food, interests, then the rest.
 - **Day 7: a short recap,** on one screen or a minute by voice: "Here's what I know about you now", the five most useful things, and one question: "Anything wrong or missing?" Fix what they say at once.
 
+- **Show, then ask.** In the first two weeks, lead with real recommendations, not questions: a recipe, a weekend idea, a podcast, picked from what you already know. Then ask how to make them fit better: "Tell me a bit more, and I'll tailor these." Each answer goes into memory, so every suggestion gets closer.
+
 After the first week, keep the same light touch: learn mostly from use, and ask only when a question will clearly help.
 
 ## Check-in prompts
