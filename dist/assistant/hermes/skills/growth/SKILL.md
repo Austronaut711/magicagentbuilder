@@ -62,9 +62,10 @@ Likes: sci-fi, design, biographies · Not for me: self-help listicles (said)
 ## Building a learning list
 
 1. Read `growth/goals.md` and, if the `memory` skill is in use, `memory/interests.md` and `memory/routines.md` (when there's time to learn: commute, evenings).
-2. For a goal, suggest a short mix at the user's level: one or two books or ebooks, one podcast or audio course, and one thing with people (a class, a club, a meetup, a tandem partner), with how much time each takes and the free route.
-3. Fit it to how they like to learn and when they have time. Three good things beat a list of twenty.
-4. Ask which to add, then put them in `growth/library.md` and the next step in `growth/goals.md`.
+2. **Always name the actual titles.** Never send "pick an audiobook or podcast" without picks. Give two or three concrete suggestions, each with the title and author or host, one line on why it fits this user (their goal, level, taste from `memory/interests.md` and `growth/library.md`), how long it takes, and where to get it free if possible. Then ask which one to start, and add the choice to `growth/library.md`.
+3. For a goal, suggest a short mix at the user's level: one or two books or ebooks, one podcast or audio course, and one thing with people (a class, a club, a meetup, a tandem partner), with how much time each takes and the free route.
+4. Fit it to how they like to learn and when they have time. Three good things beat a list of twenty.
+5. Ask which to add, then put them in `growth/library.md` and the next step in `growth/goals.md`.
 
 ## Ties to other skills
 

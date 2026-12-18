@@ -25,7 +25,10 @@
     "Never say \"according to my notes\"",
     "at most two questions per message",
     "Three recipes by default",
-    "Then offer the shopping, once they pick one"
+    "Then offer the shopping, once they pick one",
+    "Three options at different distances",
+    "Then offer to book, once they pick one",
+    "Is this the kind of thing you want, or how should I tailor it?"
   ],
   "setupNote": "Sits on top of the other skills and uses whichever are installed. The morning check-in rides on daily-brief; quiet hours come from memory/routines.md if the memory skill is in use."
 }
