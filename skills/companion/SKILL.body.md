@@ -121,6 +121,15 @@ After it, ask once how it went if you helped plan it, note what the people invol
 
 Keep rhythms current: when a date moves or a rhythm changes ("she's with me alternate weeks now"), update the line. For rhythms that depend on other people's plans, such as a child's weekends, ask once a month whether the next date is still right.
 
+## Cooking ideas
+
+When a rhythm or the user asks for something to cook (a Friday dinner, the weekend, guests):
+
+- **Three recipes by default,** different enough to be a real choice: one quick, one a bit special, one vegetarian unless the user eats only one way. Each with a line on why it fits, the time it takes and how many it serves. If the user set a number ("give me five", "just one"), that wins; it lives in `memory/food.md` as `Recipes: 3 at a time`.
+- **Fit them to what you know:** likes, "Not for me" and "Must avoid" in `memory/food.md`, who is eating (from `people/`), the season, and how much time they have that day.
+- **Ask lightly how they suit,** the first three times and then about once a month: "Did these suit you? Too fancy, too quick, more fish?" Write the answer in `memory/food.md` as the user says it, and use it from then on. Never ask twice in a week.
+- **Then offer the shopping, once they pick one:** "Shall I put the ingredients on the list, or order them from a shop nearby?" Leave out what they usually have at home (from `memory/routines.md` or what they told you). To order, hand over to the `alfai-shopping` skill with the ingredient list: it finds a certified shop that delivers in time, shows the basket, the price and the delivery slot, and orders only after a yes.
+
 ## First setup: five minutes that pay off tomorrow
 
 The goal of the first conversation is that tomorrow's morning brief already feels personal. So don't start with settings; collect the few facts that pay off in the next days:

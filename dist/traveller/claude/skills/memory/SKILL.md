@@ -173,6 +173,7 @@ Not for me: coriander, very spicy food, fast-food chains (said)
 Diet: mostly vegetarian, fish is fine (said)
 Must avoid: peanuts (said, asked to remember)
 Cooks at home: often, simple and quick on weekdays (said)
+Recipes: 3 at a time, mostly vegetarian, under 40 minutes on weekdays (said)
 ```
 
 Which skills use it: `whats-on` (restaurants; its profile keeps only price level, atmosphere and guides), `bookings` (tables), `alfai-shopping` (groceries and the routine list), `travel` (food on trips, breakfast, food tours), `gifts` (food gifts for the user, and for people whose file has food likes), `family-organiser` (meals and the shopping list).

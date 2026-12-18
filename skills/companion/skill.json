@@ -23,7 +23,9 @@
     "Answer first",
     "Never chase",
     "Never say \"according to my notes\"",
-    "at most two questions per message"
+    "at most two questions per message",
+    "Three recipes by default",
+    "Then offer the shopping, once they pick one"
   ],
   "setupNote": "Sits on top of the other skills and uses whichever are installed. The morning check-in rides on daily-brief; quiet hours come from memory/routines.md if the memory skill is in use."
 }
