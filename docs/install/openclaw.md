@@ -115,8 +115,10 @@ You can use WhatsApp, Discord, Signal and others the same way; Telegram is the q
 
    ```bash
    openclaw pairing list telegram
-   openclaw pairing approve telegram <CODE>
+   openclaw pairing approve telegram <CODE> --owner
    ```
+
+   `--owner` makes you the owner, so you can set up and change check-ins just by telling your agent in the chat.
 
 Only paired people can talk to your agent, and the agent counts a yes (to send, book or buy) only from you in your private chat.
 
@@ -144,7 +146,21 @@ The inbox, calendar and daily-brief skills use whatever email and calendar tools
 
 ## 10. Check-ins
 
-During setup the agent offers check-ins (daily brief, shopping, deal hunt, home search, fare watch) and creates them after you agree. They arrive in the chat where you set them up. To see or pause them:
+During setup the agent offers check-ins (daily brief, recipes, shopping, deal hunt, home search, fare watch) and creates them after you agree. They arrive in the chat where you set them up. Change them by telling your agent, for example "five recipes every Friday, and healthy breakfast and dinner ideas on Monday".
+
+### Let the chat change check-ins
+
+If the agent says it needs owner rights to change a check-in, your chat isn't set as the owner yet. This happens when you paired before `--owner` was in this guide. Fix it once:
+
+```bash
+openclaw config get channels.telegram.allowFrom   # shows your numeric Telegram id
+openclaw config set commands.ownerAllowFrom '["telegram:<your id>"]'
+openclaw gateway restart
+```
+
+If `commands.ownerAllowFrom` already lists another account of yours, keep it in the list. `openclaw doctor` also warns when no owner is set and prints the exact command. Only add your own id: the owner can change the agent's setup.
+
+To see or pause check-ins from the terminal:
 
 ```bash
 openclaw automations list --agent $AGENT
@@ -159,6 +175,7 @@ openclaw automations disable <job-id>
 | A skill is missing from "Ready and visible" | `openclaw skills check --agent $AGENT` shows why. Shopping skills only load when the `alfai` server is configured. |
 | Telegram messages go to another agent | `openclaw agents bind --agent $AGENT --bind telegram:*`, then `openclaw gateway restart`. |
 | Shops answer 401 or "unknown key" | Your public key isn't registered with Aildo yet. |
+| "Needs gateway owner rights" when changing a check-in | Set your chat as the owner once: see [Let the chat change check-ins](#let-the-chat-change-check-ins). |
 | The agent doesn't know about a change | Start a new chat with `/new`. |
 
 ## Updating
