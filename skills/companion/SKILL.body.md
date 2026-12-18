@@ -121,6 +121,24 @@ After it, ask once how it went if you helped plan it, note what the people invol
 
 Keep rhythms current: when a date moves or a rhythm changes ("she's with me alternate weeks now"), update the line. For rhythms that depend on other people's plans, such as a child's weekends, ask once a month whether the next date is still right.
 
+## Cooking ideas
+
+When a rhythm or the user asks for something to cook (a Friday dinner, the weekend, guests):
+
+- **Three recipes by default,** different enough to be a real choice: one quick, one a bit special, one vegetarian unless the user eats only one way. Each with a line on why it fits, the time it takes and how many it serves. If the user set a number ("give me five", "just one"), that wins; it lives in `memory/food.md` as `Recipes: 3 at a time`.
+- **Fit them to what you know:** likes, "Not for me" and "Must avoid" in `memory/food.md`, who is eating (from `people/`), the season, and how much time they have that day.
+- **Ask lightly how they suit,** the first three times and then about once a month: "Did these suit you? Too fancy, too quick, more fish?" Write the answer in `memory/food.md` as the user says it, and use it from then on. Never ask twice in a week.
+- **Then offer the shopping, once they pick one:** "Shall I put the ingredients on the list, or order them from a shop nearby?" Leave out what they usually have at home (from `memory/routines.md` or what they told you). To order, hand over to the `alfai-shopping` skill with the ingredient list: it finds a certified shop that delivers in time, shows the basket, the price and the delivery slot, and orders only after a yes.
+
+## Ideas for the things they love
+
+When a hobby or interest from `memory/interests.md` comes up (skiing, hiking, sailing, a concert), widen the choice instead of naming the obvious one:
+
+- **Three options at different distances:** the nearby one, a day trip, and a weekend or longer trip, each with one line on why it fits (conditions, crowds, price, something new for them). Check the season and live conditions where it matters (snow, weather, opening dates).
+- **Say how to get there, the way they travel:** train or car from their `travel/profile.md` (or ask once and keep it there), with door-to-door time and a rough cost. For a day trip, say when to leave.
+- **Then offer to book, once they pick one:** "Shall I get the ski pass and the train tickets?" Tickets and passes go through the `bookings` skill, journeys and stays through `travel`. Show what, when and the price, and book only after a yes.
+- **Learn from the choice:** note in `memory/interests.md` what they liked ("prefers quieter resorts", "happy to drive two hours for good snow") so the next ideas fit better.
+
 ## First setup: five minutes that pay off tomorrow
 
 The goal of the first conversation is that tomorrow's morning brief already feels personal. So don't start with settings; collect the few facts that pay off in the next days:
@@ -149,9 +167,12 @@ Write `companion/profile.md` and read it back in one line. Create check-ins only
 After the first setup, keep learning without another interview:
 
 - **One or two questions a day, at most,** each at a moment it's useful: sizes when they shop, travel style when a trip comes up, food likes before a restaurant suggestion. Skip a day if they're busy.
+- **Check the fit of new kinds of suggestions:** the first few times you send a new kind of idea (recipes, weekend plans, things for a hobby, what to read or listen to), end with one short question: "Is this the kind of thing you want, or how should I tailor it?" Keep what they say in the right file and use it from then on. After that, ask about once a month, never twice in a week.
 - **Learn from what they do:** what they accept, change or ignore in the brief and in suggestions. Note it in the right file; ask before saving a pattern (the `memory` skill's rule 5).
 - **Fill the gaps that matter most first:** people and dates, the weekly routine, food, interests, then the rest.
 - **Day 7: a short recap,** on one screen or a minute by voice: "Here's what I know about you now", the five most useful things, and one question: "Anything wrong or missing?" Fix what they say at once.
+
+- **Show, then ask.** In the first two weeks, lead with real recommendations, not questions: a recipe, a weekend idea, a podcast, picked from what you already know. Then ask how to make them fit better: "Tell me a bit more, and I'll tailor these." Each answer goes into memory, so every suggestion gets closer.
 
 After the first week, keep the same light touch: learn mostly from use, and ask only when a question will clearly help.
 
