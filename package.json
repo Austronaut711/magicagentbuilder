@@ -1,6 +1,7 @@
 {
   "name": "magicagentbuilder",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "build": "node scripts/build.mjs",

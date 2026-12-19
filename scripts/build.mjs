@@ -207,6 +207,7 @@ function buildClaude(agent, out) {
     version: "0.1.0",
     description: agent.meta.description,
     author: { name: "Magic Agent Builder" },
+    license: "MIT",
     repository: "https://github.com/Austronaut711/magicagentbuilder",
     keywords: [...new Set(agent.meta.skills.flatMap((s) => skills[s].meta.tags))],
   };
@@ -253,6 +254,8 @@ for (const agent of Object.values(agents)) {
   buildOpenClaw(agent, join(base, "openclaw"));
   buildHermes(agent, join(base, "hermes"));
   buildClaude(agent, join(base, "claude"));
+  // Each package is installed on its own, so each carries the licence.
+  for (const fw of ["openclaw", "hermes", "claude"]) cpSync(join(root, "LICENSE"), join(base, fw, "LICENSE"));
 }
 write(outRoot, ".claude-plugin/marketplace.json", JSON.stringify({
   name: "magic-agent-builder",
