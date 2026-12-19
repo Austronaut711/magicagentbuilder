@@ -173,4 +173,6 @@ Early access. The fifteen original skills install and load; `style`, `memory` an
 - **Evals per persona:** run each skill against Maya, Tom and Sam.
 - **More frameworks.**
 
-No license has been chosen yet.
+## License
+
+[MIT](LICENSE). Use, change and share the agents and skills anywhere, also in commercial products; keep the licence notice. The licence covers the code and texts here, not the names Magic Agent Builder and Aildo.

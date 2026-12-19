@@ -6,6 +6,7 @@
   "author": {
     "name": "Magic Agent Builder"
   },
+  "license": "MIT",
   "repository": "https://github.com/Austronaut711/magicagentbuilder",
   "keywords": [
     "assistant",
