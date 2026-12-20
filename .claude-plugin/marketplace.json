@@ -8,7 +8,7 @@
     {
       "name": "assistant",
       "source": "./dist/assistant/claude",
-      "description": "A personal assistant with skills for your day, inbox, calendar, family, travel, car and mobility, bookings, what's on, shopping, style, deals, gifts, returns, your trusted circle of friends, home search, savings, insurance, a personal digest, learning goals and finding your next chapter. It drafts and proposes; you approve anything that sends, books, buys or deletes."
+      "description": "A personal assistant with skills for your day, inbox, calendar, family, travel, car and mobility, bookings, what's on, shopping, style, deals, gifts, returns, your trusted circle of friends, home search, savings, insurance, a personal digest, studying, learning goals and finding your next chapter. It drafts and proposes; you approve anything that sends, books, buys or deletes."
     },
     {
       "name": "circle",
