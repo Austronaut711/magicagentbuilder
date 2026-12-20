@@ -1,0 +1,24 @@
+{
+  "name": "restaurant",
+  "description": "For restaurant owners: the day's plan, tasks and reminders, rotas, supplier orders, stock, menus with food costs, events, receipts for the accountant.",
+  "emoji": "🍽️",
+  "tags": [
+    "restaurant",
+    "business",
+    "hospitality",
+    "staff"
+  ],
+  "category": "productivity",
+  "dataDir": "restaurant",
+  "files": [],
+  "mcpServers": {},
+  "requiredTools": [],
+  "mustContain": [
+    "Nothing is ordered, booked or paid without a yes",
+    "Allergens are never guessed",
+    "Staff details stay minimal",
+    "Business data stays apart",
+    "Bookkeeping stays with the accountant"
+  ],
+  "setupNote": "Uses the calendar skill for tasks, events and reminders, and the inbox for supplier invoices and event requests. A booking system (TheFork, OpenTable, Resy, Quandoo) and the till make it better if connected. Receipts come in as photos or PDFs."
+}
