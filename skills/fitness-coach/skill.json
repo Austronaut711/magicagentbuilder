@@ -1,0 +1,27 @@
+{
+  "name": "fitness-coach",
+  "description": "A coach for people who train: training plans to a goal date, sports nutrition, a supplement check, recovery, session logs and weekly progress.",
+  "emoji": "🏋️",
+  "tags": [
+    "fitness",
+    "sport",
+    "training",
+    "nutrition"
+  ],
+  "category": "personal",
+  "dataDir": "fitness",
+  "files": [],
+  "mcpServers": {},
+  "requiredTools": [],
+  "mustContain": [
+    "A coach, not a doctor or physio",
+    "call emergency services now",
+    "Training details only with a clear yes",
+    "The fitness folder stays apart",
+    "Never dehydration, sauna suits or fasting to make weight",
+    "Watch for under-fuelling",
+    "Supplements: evidence and safety first",
+    "WADA prohibited list"
+  ],
+  "setupNote": "Uses the calendar skill for sessions, the companion's cooking ideas and alfai-shopping for meals, groceries and kit, and bookings or whats-on for gyms, classes and races. Strava, Garmin, Apple Health or Google Health Connect can add sessions, read-only and only if the user connects them."
+}
