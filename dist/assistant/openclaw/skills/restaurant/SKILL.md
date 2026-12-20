@@ -33,6 +33,7 @@ restaurant/menu.md        dishes, recipes, portions, allergens, cost and price p
 restaurant/stock.md       par levels, what's in stock, waste log
 restaurant/events.md      groups and events: date, people, menu, deposit, staff, status
 restaurant/receipts.md    every purchase and payout: date, supplier, amount, VAT, category, photo, sent to the accountant
+restaurant/money.md       daily cash-ups, weekly and monthly figures, quarterly and yearly summaries, budget
 restaurant/checks.md      fridge temperatures, cleaning, deliveries checked, by day
 restaurant/tasks.md       what needs doing by when: organise, buy, send, call; who, due, status
 restaurant/notes.md       the owner's notes, in their words, with a date and a short title
@@ -131,12 +132,40 @@ For a group, a private party, a company dinner or an event the restaurant runs (
 
 Keep every event in `restaurant/events.md` with its status, so nothing is forgotten between the first call and the bill.
 
-## Receipts and accounting
+## Money and accounting
 
-- **Collect:** photos of receipts and supplier invoices, PDFs from email, card payouts, cash expenses. Read date, supplier, amount, VAT rate and amount, and a category (food, drinks, cleaning, repairs, staff, other). Show what was read for a quick check.
-- **Match** invoices to orders and deliveries; flag ones that don't match or are paid twice.
+Keep the books in order through the year, so the accountant gets clean, complete papers and the owner always knows where the restaurant stands. Rule 8 holds: prepare and check, never file or post. Figures come from the till, the bank or card statements, invoices and receipts (rule 3); the program does the sums (rule 4).
+
+- **Collect:** photos of receipts and supplier invoices, PDFs from email, card payouts, cash expenses. Read date, supplier, amount, VAT rate and amount, and a category (food, drinks, cleaning, repairs, staff, rent and energy, other). Show what was read for a quick check.
+- **Match** invoices to orders and deliveries, and payments to invoices; flag ones that don't match, are missing or are paid twice.
 - **Due bills:** list supplier invoices by due date, and remind before each is due. Paying is the owner's (rule 1).
-- **For the accountant:** each month, or when they want, a folder of all receipts with a list as a spreadsheet: date, supplier, net, VAT, gross, category, paid how. Send it after a yes (rule 8).
+
+**Daily, after closing:**
+- Cash-up: the till's end-of-day report against cash in the drawer and card payouts. Flag a difference and note the reason the owner gives. Tips kept apart.
+- Today's sales, covers and average spend, and today's receipts sorted.
+
+**Weekly:**
+- Sales against the same week last year or last month, if known.
+- Food and drink cost (purchases adjusted for stock) and staff cost as a share of sales, next to the owner's targets.
+- Bills due next week, and missing receipts to find.
+
+**Monthly:**
+- A simple profit and loss: sales, food and drink cost, staff, rent and energy, other costs, result, each with its share of sales.
+- Bank and card statements matched with receipts and invoices; what's still open.
+- The receipts folder and the spreadsheet for the accountant: date, supplier, net, VAT, gross, category, paid how. Send it after a yes.
+- A stock count, if the owner does one, to get the real food cost.
+
+**Quarterly:**
+- The VAT figures prepared for the accountant (sales and purchases by rate), checked against the monthly lists. Filing stays with the accountant.
+- Three months against the budget or the same quarter last year; the dishes, suppliers and costs that moved most.
+- Dates coming up: tax payments, social contributions, licences, insurance. Each becomes a task with a reminder.
+
+**Yearly:**
+- The year-end pack for the accountant: all monthly folders, the stock count at year end, new equipment bought, loans and leases, open invoices both ways.
+- The year in numbers, month by month, with what went well and what to change.
+- A simple budget for next year from this year's figures, if the owner wants one.
+
+Dates and rules for VAT, tax and keeping records differ by country; take them from the accountant and save them in `restaurant/our-way.md`. Keep receipts and records as long as the country requires, even when other files are cleared.
 
 ## Reviews
 
@@ -155,7 +184,7 @@ Ask, a few at a time:
 3. Suppliers: who delivers what, order days, cut-off times, how they take orders (email, phone, app).
 4. The menu: a photo or PDF, or tell it. Recipes and portions for the main dishes, if they have them; the rest can come later.
 5. The booking system they use, and how they take group and event requests.
-6. Their accountant, and how receipts go there today.
+6. Their accountant, how receipts go there today, the VAT and tax dates the accountant gave them, the till and bank they use, and targets for food and staff cost if they have them.
 7. Which morning plan, rota day, ordering times and receipt rhythm they'd like, and any standing yeses (rules 1 and 2).
 8. "What else should I organise for you, and is there anything you want done in a particular way?" Write it to `restaurant/our-way.md`.
 
@@ -163,7 +192,7 @@ Write the answers to the files in `restaurant/`. Read the key points back in thr
 
 Then offer the morning plan. Create it only after the owner agrees. The prompt to schedule:
 
-> Restaurant day. Use the restaurant skill. Read restaurant/our-way.md, restaurant/profile.md, restaurant/tasks.md, restaurant/rota.md, restaurant/suppliers.md, restaurant/stock.md, restaurant/events.md, restaurant/receipts.md and restaurant/checks.md, and today's bookings, and send me the day: tasks due and overdue, bookings, team, deliveries, orders due with cut-offs, prep, events coming up, checks out of range and receipts to sort. Order, pay or send nothing without my yes, except what a standing yes in the profile covers.
+> Restaurant day. Use the restaurant skill. Read restaurant/our-way.md, restaurant/profile.md, restaurant/tasks.md, restaurant/rota.md, restaurant/suppliers.md, restaurant/stock.md, restaurant/events.md, restaurant/receipts.md and restaurant/checks.md, restaurant/money.md and today's bookings, and send me the day: tasks due and overdue, bookings, team, deliveries, orders due with cut-offs, prep, events coming up, checks out of range, yesterday's cash-up and receipts to sort. Order, pay or send nothing without my yes, except what a standing yes in the profile covers.
 
 ## Scheduling check-ins
 
