@@ -4,7 +4,7 @@
 
 # 🧭 Assistant for OpenClaw
 
-A personal assistant with skills for your day, inbox, calendar, family, travel, car and mobility, bookings, what's on, shopping, style, deals, gifts, returns, your trusted circle of friends, home search, savings, insurance, a personal digest, studying, learning goals and finding your next chapter. It drafts and proposes; you approve anything that sends, books, buys or deletes.
+A personal assistant with skills for your day, inbox, calendar, family, travel, car and mobility, bookings, what's on, shopping, style, deals, gifts, returns, your trusted circle of friends, home search, savings, insurance, a personal digest, studying, health coaching, learning goals and finding your next chapter. It drafts and proposes; you approve anything that sends, books, buys or deletes.
 
 Tested with OpenClaw 2026.12.10. Run these from this folder.
 
@@ -51,6 +51,7 @@ openclaw skills install ./skills/savings-coach --agent assistant
 openclaw skills install ./skills/insurance --agent assistant
 openclaw skills install ./skills/digest --agent assistant
 openclaw skills install ./skills/study --agent assistant
+openclaw skills install ./skills/health-coach --agent assistant
 openclaw skills install ./skills/growth --agent assistant
 openclaw skills install ./skills/next-chapter --agent assistant
 openclaw skills install ./skills/memory --agent assistant
@@ -82,6 +83,7 @@ Each skill should be listed under "Ready and visible to model". Then run `opencl
 - **insurance:** Uses a web search or browser tool for quotes and terms, the inbox skill for renewal letters, and returns-and-claims for claims, if in use.
 - **digest:** Uses a web search or browser tool, and RSS feeds if your framework can read them. Reads memory/interests.md if the memory skill is in use.
 - **study:** Uses the calendar skill for lectures and study blocks, and the daily brief for today's block and cards. A portal calendar export link (Moodle, Canvas and others) brings deadlines in by itself. Lecture transcripts need a speech-to-text tool.
+- **health-coach:** Uses the calendar skill for activity sessions, the companion's cooking ideas and alfai-shopping for meals and groceries, and bookings for check-ups and classes. Apple Health, Google Health Connect or a watch can add daily totals, read-only and only if the user connects them.
 - **growth:** Uses a web search or browser tool. Hands books to alfai-shopping, classes to whats-on and bookings, and reading to digest, if in use.
 - **next-chapter:** No tools needed to start. Uses growth for learning, calendar for steps, savings-coach for money questions, and a web search tool for official business sources, if in use.
 - **memory:** Plain markdown files next to the agent; nothing to install. Linked accounts (Booking, Airbnb, airline and hotel loyalty) need the framework's own account connection or secure storage; the files only name them.
