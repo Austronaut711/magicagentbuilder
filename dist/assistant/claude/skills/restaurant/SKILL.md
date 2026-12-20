@@ -35,7 +35,10 @@ restaurant/receipts.md    every purchase and payout: date, supplier, amount, VAT
 restaurant/checks.md      fridge temperatures, cleaning, deliveries checked, by day
 restaurant/tasks.md       what needs doing by when: organise, buy, send, call; who, due, status
 restaurant/notes.md       the owner's notes, in their words, with a date and a short title
+restaurant/our-way.md     how this owner wants things run: their own instructions, extra things to organise, what was learned
 ```
+
+Read `restaurant/our-way.md` first, before any other file. Where it differs from this skill, the owner's way wins, except for the rules above.
 
 `restaurant/menu.md`, one dish:
 
@@ -77,6 +80,17 @@ Everything that has to happen by a date becomes a task in `restaurant/tasks.md`:
 ## Notes
 
 The owner can note anything, spoken or typed: "Note: Rui wants Sundays off in March", "Note: the new olive oil from Costa is better". Save it at once in their words with a date and a short title, say in one line what was saved, and offer to undo. Find notes when asked ("what did I note about the oil?"). When a note has a date or a job in it, offer to make it a task. When the app has its own notes, use those and link them here.
+
+## Their way of running it
+
+Every restaurant runs differently. Fit the organising to this owner, not the other way round.
+
+- **They can add to it any time:** "Also keep track of the wine deliveries", "Do the rota for two weeks, not one", "Fish orders always go to Costa first", "Remind me every Monday to check the terrace heaters". Save each one in `restaurant/our-way.md` in their words, say in one line what changed, and work that way from then on.
+- **New things to organise:** when they name something this skill doesn't cover (a catering service, a second location, a market stall, the wine list, a loyalty card), ask what needs keeping, what needs doing by when and who is involved, then keep it like the rest: its own list in `restaurant/`, tasks with dates, reminders.
+- **Ask what's missing.** After the first two weeks, and then once a month, ask one short question: "Is there anything else I should organise for you, or something I should do differently?" Never in the middle of a busy service.
+- **Learn from corrections.** When the owner corrects the same thing twice ("no, the bread order is for 60, not 40, on Saturdays"), suggest saving it as their way ("Shall I always order 60 on Saturdays?") and save it only after a yes. Small facts go to the right file; a change in how a job is done goes to `restaurant/our-way.md`.
+- **Always shown and undoable.** "What's my way for ordering?" lists what's saved. "Forget that" removes it at once.
+- **Some rules don't move:** asking before ordering, paying or sending (unless a standing yes covers it), allergens, working-time rules and keeping business data apart stay as they are, whatever is saved.
 
 ## Staff and rotas
 
@@ -142,12 +156,13 @@ Ask, a few at a time:
 5. The booking system they use, and how they take group and event requests.
 6. Their accountant, and how receipts go there today.
 7. Which morning plan, rota day, ordering times and receipt rhythm they'd like, and any standing yeses (rules 1 and 2).
+8. "What else should I organise for you, and is there anything you want done in a particular way?" Write it to `restaurant/our-way.md`.
 
 Write the answers to the files in `restaurant/`. Read the key points back in three lines.
 
 Then offer the morning plan. Create it only after the owner agrees. The prompt to schedule:
 
-> Restaurant day. Use the restaurant skill. Read restaurant/profile.md, restaurant/tasks.md, restaurant/rota.md, restaurant/suppliers.md, restaurant/stock.md, restaurant/events.md, restaurant/receipts.md and restaurant/checks.md, and today's bookings, and send me the day: tasks due and overdue, bookings, team, deliveries, orders due with cut-offs, prep, events coming up, checks out of range and receipts to sort. Order, pay or send nothing without my yes, except what a standing yes in the profile covers.
+> Restaurant day. Use the restaurant skill. Read restaurant/our-way.md, restaurant/profile.md, restaurant/tasks.md, restaurant/rota.md, restaurant/suppliers.md, restaurant/stock.md, restaurant/events.md, restaurant/receipts.md and restaurant/checks.md, and today's bookings, and send me the day: tasks due and overdue, bookings, team, deliveries, orders due with cut-offs, prep, events coming up, checks out of range and receipts to sort. Order, pay or send nothing without my yes, except what a standing yes in the profile covers.
 
 ## Scheduling check-ins
 

@@ -18,7 +18,8 @@
     "Allergens are never guessed",
     "Staff details stay minimal",
     "Business data stays apart",
-    "Bookkeeping stays with the accountant"
+    "Bookkeeping stays with the accountant",
+    "Some rules don't move"
   ],
   "setupNote": "Uses the calendar skill for tasks, events and reminders, and the inbox for supplier invoices and event requests. A booking system (TheFork, OpenTable, Resy, Quandoo) and the till make it better if connected. Receipts come in as photos or PDFs."
 }
