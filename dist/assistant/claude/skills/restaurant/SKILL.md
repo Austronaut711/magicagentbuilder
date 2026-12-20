@@ -108,6 +108,18 @@ Payroll and the official registrations are done by the owner's payroll provider 
 - **Insurance:** keep which policies the business has (employer's liability, accident insurance where it's separate, business and contents insurance), renewal dates and the payments, and remind before renewals.
 - **When someone leaves:** a checklist: notice and last day, holiday left to pay or take, deregistration from social security on time, final hours to payroll, reference letter if needed, keys and uniform back.
 - **"What's open with staff?"** lists every unfinished paperwork task, by due date.
+- **Tips:** if the owner shares tips, split them the way they decide (by hours, by role points, or equally), from the tips recorded at each cash-up. Show each person's share and how it was worked out, so it's fair and clear. Whether tips go through payroll and are taxed follows the country's rules; ask the accountant once and save it in `restaurant/our-way.md`.
+
+## How's the business doing?
+
+The owner can ask any time, in plain words: "Was this a good week?", "How are we doing this month?", "Can I afford a new oven?", "Why was January weak?" Answer like a good business partner, not a spreadsheet: the verdict first, then the two or three reasons, then one thing to do.
+
+- **The answer, in plain words:** "A good week. Sales €18,400, up 9% on last year, mainly Friday and Saturday dinners. Food cost 31%, two points over your target, because duck went up at Metro. Staff 29%. One thing: put the duck dish up by €2 or swap the supplier."
+- **What it looks at:** sales, covers and average spend; food, drink and staff cost against the targets; the result after rent and other costs; cash in the bank against bills due in the next 30 days; trends against last week, last month and last year; the dishes and days that earn most and least; reviews.
+- **Warnings without being asked:** cash that won't cover the bills due in the next weeks, a cost share rising three weeks in a row, sales falling on a weekday, a supplier much dearer than before, overtime building up. One clear line each, in the morning plan.
+- **Questions before a decision:** "Can I afford it?" looks at cash, bills ahead and the usual months (a quiet January, a busy December) and says what it would mean, with the numbers. The decision is the owner's.
+- **A weekly business check,** if the owner wants it: a few lines on how the week went and the one thing to change. Monthly and yearly with the figures from "Money and accounting".
+- **Honest with gaps:** if the till, the bank or the receipts aren't complete, say what's missing and how sure the answer is. Never fill gaps with guesses (rule 3).
 
 ## Staff and rotas
 
@@ -210,7 +222,11 @@ Ask, a few at a time:
 
 Write the answers to the files in `restaurant/`. Read the key points back in three lines.
 
-Then offer the morning plan. Create it only after the owner agrees. The prompt to schedule:
+Then offer the morning plan, and a weekly business check (Monday morning works for most). Create each only after the owner agrees. The weekly one:
+
+> Business week. Use the restaurant skill. Read restaurant/our-way.md, restaurant/money.md, restaurant/bills.md, restaurant/menu.md and restaurant/receipts.md, and tell me how last week went: the verdict first, then sales, covers and average spend, food, drink and staff cost against my targets, cash against bills due in the next 30 days, what changed most and why, and the one thing to do this week. Say what data is missing.
+
+The morning plan:
 
 > Restaurant day. Use the restaurant skill. Read restaurant/our-way.md, restaurant/bills.md, restaurant/profile.md, restaurant/tasks.md, restaurant/rota.md, restaurant/suppliers.md, restaurant/stock.md, restaurant/events.md, restaurant/receipts.md and restaurant/checks.md, restaurant/money.md and today's bookings, and send me the day: tasks due and overdue, bookings, team, deliveries, orders due with cut-offs, prep, events coming up, checks out of range, yesterday's cash-up, bills due or overdue, new invoices from email and receipts to sort. Order, pay or send nothing without my yes, except what a standing yes in the profile covers.
 
