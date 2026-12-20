@@ -4,7 +4,7 @@
 
 # 🧭 Assistant for Claude
 
-A personal assistant with skills for your day, inbox, calendar, family, travel, car and mobility, bookings, what's on, shopping, style, deals, gifts, returns, your trusted circle of friends, home search, savings, insurance, a personal digest, studying, health coaching, learning goals and finding your next chapter. It drafts and proposes; you approve anything that sends, books, buys or deletes.
+A personal assistant with skills for your day, inbox, calendar, family, travel, car and mobility, bookings, what's on, shopping, style, deals, gifts, returns, your trusted circle of friends, home search, savings, insurance, a personal digest, studying, health and fitness coaching, learning goals and finding your next chapter. It drafts and proposes; you approve anything that sends, books, buys or deletes.
 
 ## Claude Code
 
@@ -43,6 +43,7 @@ Zip each folder in `skills/` and upload it under Settings → Capabilities → S
 - **digest:** Uses a web search or browser tool, and RSS feeds if your framework can read them. Reads memory/interests.md if the memory skill is in use.
 - **study:** Uses the calendar skill for lectures and study blocks, and the daily brief for today's block and cards. A portal calendar export link (Moodle, Canvas and others) brings deadlines in by itself. Lecture transcripts need a speech-to-text tool.
 - **health-coach:** Uses the calendar skill for activity sessions, the companion's cooking ideas and alfai-shopping for meals and groceries, and bookings for check-ups and classes. Apple Health, Google Health Connect or a watch can add daily totals, read-only and only if the user connects them.
+- **fitness-coach:** Uses the calendar skill for sessions, the companion's cooking ideas and alfai-shopping for meals, groceries and kit, and bookings or whats-on for gyms, classes and races. Strava, Garmin, Apple Health or Google Health Connect can add sessions, read-only and only if the user connects them.
 - **growth:** Uses a web search or browser tool. Hands books to alfai-shopping, classes to whats-on and bookings, and reading to digest, if in use.
 - **next-chapter:** No tools needed to start. Uses growth for learning, calendar for steps, savings-coach for money questions, and a web search tool for official business sources, if in use.
 - **memory:** Plain markdown files next to the agent; nothing to install. Linked accounts (Booking, Airbnb, airline and hotel loyalty) need the framework's own account connection or secure storage; the files only name them.
