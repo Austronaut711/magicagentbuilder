@@ -19,7 +19,8 @@
     "Staff details stay minimal",
     "Business data stays apart",
     "Bookkeeping stays with the accountant",
-    "Some rules don't move"
+    "Some rules don't move",
+    "Never keep ID, passport, social security, tax or bank account numbers"
   ],
   "setupNote": "Uses the calendar skill for tasks, events and reminders, and the inbox for supplier invoices and event requests. A booking system (TheFork, OpenTable, Resy, Quandoo) and the till make it better if connected. Receipts come in as photos or PDFs."
 }
