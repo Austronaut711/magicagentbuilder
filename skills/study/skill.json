@@ -1,0 +1,23 @@
+{
+  "name": "study",
+  "description": "For students: deadlines from the uni portal, a study plan back from each exam, notes into flashcards, lecture summaries and nudges.",
+  "emoji": "🎓",
+  "tags": [
+    "study",
+    "university",
+    "exams",
+    "learning"
+  ],
+  "category": "productivity",
+  "dataDir": "study",
+  "files": [],
+  "mcpServers": {},
+  "requiredTools": [],
+  "mustContain": [
+    "Help them learn, never do the graded work",
+    "Record only where it's allowed",
+    "The portal link is a key",
+    "Nothing goes to others without a yes"
+  ],
+  "setupNote": "Uses the calendar skill for lectures and study blocks, and the daily brief for today's block and cards. A portal calendar export link (Moodle, Canvas and others) brings deadlines in by itself. Lecture transcripts need a speech-to-text tool."
+}
