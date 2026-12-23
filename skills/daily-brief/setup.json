@@ -1,0 +1,27 @@
+{
+  "explain": {
+    "does": "Every morning I tell you what's on today, what came in, what other skills prepared, and what needs your yes.",
+    "needs": "When your day starts, when you want the brief, and when I should be quiet.",
+    "alone": "I put the brief together by myself. I never act on anything in it without you."
+  },
+  "start": [
+    {
+      "key": "rhythm.brief",
+      "ask": "When does your day start, and when should I bring your morning brief? Which days?",
+      "save": "brief/profile.md"
+    },
+    {
+      "key": "rhythm.quiet",
+      "ask": "When should I be quiet, unless you ask me?",
+      "save": "brief/profile.md"
+    }
+  ],
+  "later": [
+    {
+      "key": "brief.contents",
+      "ask": "Anything you want more or less of in the brief: weather, mail, news, deals?",
+      "when": "after the third brief",
+      "save": "brief/profile.md"
+    }
+  ]
+}

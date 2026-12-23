@@ -58,3 +58,22 @@ Languages: <contact or domain: language>
 Skip: <senders or types>
 Save drafts in mail account: no
 ```
+
+
+## Setting up
+
+When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory:
+
+- Should I connect your mail now, or later? (Skip this if it's already connected.) (`inbox/profile.md`)
+
+Ask the rest later, one or two at a time, when they first matter:
+
+- Whose mails should I always bring to you first? (`inbox/profile.md`; when: the first sorted inbox)
+- Which mails can wait for the weekly round-up, like newsletters? (`inbox/profile.md`; when: after a week of mail)
+- Should I keep track of bills that come in and remind you to pay them? (`inbox/profile.md`; when: the first bill)
+
+When asked about this skill, explain it in three short sentences:
+
+- What it does: I read your mail, tell you what needs an answer and draft the replies.
+- What it needs to know: Your mail account, and later who matters most to you.
+- What it does alone, and what waits for a yes: I sort and draft by myself. A reply goes out only after your yes, and I never pay a bill on my own.

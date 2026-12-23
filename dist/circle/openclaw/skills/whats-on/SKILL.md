@@ -182,3 +182,24 @@ openclaw automations create "<cron>" "<prompt>" --name "<name>" --agent circle -
 ```
 
 Examples: `0 8 * * 6` is Saturdays at 08:00, `0 9 1 * *` is the 1st of each month at 09:00. The user can list and pause check-ins with `openclaw automations list --agent circle` and `openclaw automations disable <job-id>`.
+
+
+## Setting up
+
+When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory:
+
+- What do you like going to: concerts, theatre, ballet, sport, exhibitions, parties? (`whats-on/profile.md`)
+- What music do you like? Any favourite bands or musicians? (`memory/interests.md`)
+- Any sport or team you follow? (`memory/interests.md`)
+
+Ask the rest later, one or two at a time, when they first matter:
+
+- Are you into art or culture? What kind? (`memory/interests.md`; when: the first exhibition or cultural event)
+- How far would you go for a good event? (`whats-on/profile.md`; when: the first event that's further away)
+- How often should I suggest things on my own? (`whats-on/profile.md`; when: after the first few suggestions)
+
+When asked about this skill, explain it in three short sentences:
+
+- What it does: I find concerts, events, exhibitions and places to eat that fit your taste, near you or wherever you are.
+- What it needs to know: What kinds of events you like, your music, and your sport or team.
+- What it does alone, and what waits for a yes: I look and tell you by myself. Tickets and tables are booked only after your yes.

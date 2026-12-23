@@ -125,7 +125,7 @@ Skills are written once and frameworks get generated packages:
 
 ```text
 agents/<id>/        agent.json (name, emoji, skills), rules.md, soul.md
-skills/<dir>/       skill.json (name, description, tools, MCP servers, checks), SKILL.body.md, extra files
+skills/<dir>/       skill.json (name, description, tools, MCP servers, checks), SKILL.body.md, setup.json (optional), extra files
 frameworks/         frameworks.json: where each framework keeps files, and how it schedules check-ins
 scripts/build.mjs   builds dist/ and .claude-plugin/marketplace.json, and validates the cores
 dist/<id>/<fw>/     generated packages: OpenClaw workspace and skills, Hermes profile and skills, Claude plugin
@@ -150,6 +150,7 @@ npm run check   # validate the cores and fail if dist/ is out of date (CI runs t
 ```
 
 - **New skill:** add `skills/<dir>/skill.json` and `SKILL.body.md`, list it in an agent's `skills`, build. Put `{{SCHEDULING}}` where the skill explains how to schedule check-ins; each framework fills it in. `mustContain` in `skill.json` lists the safety lines the build checks for.
+- **Setup questions:** `setup.json` says what the skill does in three sentences (`explain`: does, needs, alone) and what it asks: `start` (at most three, when the skill is turned on) and `later` (each with `when`, asked when it first matters). Every question has a shared `key`, like `people.household`, so a question answered for one skill isn't asked again by another, and `save`, the memory file it goes to. Hosts that understand the file ask the questions themselves; for the others the build adds a "Setting up" section to the skill text.
 - **New agent:** add `agents/<id>/` with `agent.json`, `rules.md` and `soul.md`, build.
 - **New framework:** add an entry to `frameworks/frameworks.json` and a `build<Framework>` function in `scripts/build.mjs`.
 

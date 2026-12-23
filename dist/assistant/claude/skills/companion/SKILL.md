@@ -198,3 +198,22 @@ A rhythm check-in can run hourly during the day and stays quiet unless a rhythm 
 ## Scheduling check-ins
 
 You can't create a recurring schedule from inside this skill. Give the user the prompt and the rhythm, and suggest they set it up as a scheduled task in their Claude app if it offers one. Until then, run a check-in whenever the user asks for it, for example "do my routine shopping check-in".
+
+
+## Setting up
+
+When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory:
+
+- How should I call you? (`profile.md`)
+- Confirm where they live and their time zone (suggest what the phone says). (`profile.md`)
+
+Ask the rest later, one or two at a time, when they first matter:
+
+- Should I be brief and direct, or chat a bit more? (`companion/profile.md`; when: after the first few days)
+- Would an evening check-in or a short Sunday review help you? (`companion/profile.md`; when: after the first week)
+
+When asked about this skill, explain it in three short sentences:
+
+- What it does: I'm the voice you talk to. I plan your day with you, keep track of what you said you'd do, and bring in the other skills when they help.
+- What it needs to know: What to call you, where you live and what matters to you right now.
+- What it does alone, and what waits for a yes: I remind you and suggest things on my own. Anything I send, book or buy waits for your yes.

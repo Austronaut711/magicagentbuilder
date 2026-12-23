@@ -517,3 +517,23 @@ openclaw automations create "<cron>" "<prompt>" --name "<name>" --agent circle -
 ```
 
 Examples: `0 8 * * 6` is Saturdays at 08:00, `0 9 1 * *` is the 1st of each month at 09:00. The user can list and pause check-ins with `openclaw automations list --agent circle` and `openclaw automations disable <job-id>`.
+
+
+## Setting up
+
+When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory:
+
+- Who lives with you? Names, and birthdays if they know them. A partner's wedding day and other days to remember. (`people/<name>.md`)
+- Is this for your private life only, or also for your work or business? (`profile.md`)
+- What should I help you with most right now? (`memory.md`)
+
+Ask the rest later, one or two at a time, when they first matter:
+
+- Who else matters to you: family, friends, with birthdays? (`people/<name>.md`; when: when a person comes up for the first time)
+- Here's what I know about you now. Anything wrong or missing? (`memory.md`; when: day 7)
+
+When asked about this skill, explain it in three short sentences:
+
+- What it does: I remember your people, your tastes, your home and your plans, so you never have to say things twice.
+- What it needs to know: Who lives with you and the people who matter, with their birthdays if you know them.
+- What it does alone, and what waits for a yes: I write down what you tell me. Patterns I notice I save only after you say yes, and you can see, change or delete everything.

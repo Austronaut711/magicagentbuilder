@@ -1,0 +1,62 @@
+{
+  "explain": {
+    "does": "I organise your household: lists, school dates, birthdays, who drives where, and the helpers you rely on.",
+    "needs": "Who lives with you, what kind of home it is, and what you want me to take care of.",
+    "alone": "I keep lists and dates and remind you by myself. Orders, bookings and messages to others wait for your yes."
+  },
+  "start": [
+    {
+      "key": "people.household",
+      "ask": "Who lives with you?",
+      "save": "family/profile.md"
+    },
+    {
+      "key": "home.type",
+      "ask": "Do you live in a house or an apartment?",
+      "save": "memory/home.md"
+    },
+    {
+      "key": "family.organise",
+      "ask": "What should I plan for the household: groceries, household things, a cleaner, gardener, nanny, pets?",
+      "save": "family/profile.md"
+    }
+  ],
+  "later": [
+    {
+      "key": "family.kids",
+      "ask": "Where do the kids go to school, and what are they into?",
+      "when": "the first school date or activity",
+      "save": "family/profile.md"
+    },
+    {
+      "key": "home.garden",
+      "ask": "Should I help with the garden, a pool or anything else around the house?",
+      "when": "spring, or when the garden comes up",
+      "save": "memory/home.md"
+    },
+    {
+      "key": "family.bills",
+      "ask": "Should I keep an eye on bills and spending for the household?",
+      "when": "the first household bill",
+      "save": "family/profile.md"
+    },
+    {
+      "key": "family.contracts",
+      "ask": "Should I check insurance, energy and internet now and then for better offers?",
+      "when": "when a contract comes up",
+      "save": "memory/renewals.md"
+    },
+    {
+      "key": "family.seasonal",
+      "ask": "Anything seasonal you want me to think of: plants, furniture, kitchen, sport gear?",
+      "when": "at the start of a season",
+      "save": "memory/someday.md"
+    },
+    {
+      "key": "family.hive",
+      "ask": "Want a family Hive, so you can plan things together?",
+      "when": "after the first shared list",
+      "save": "family/profile.md"
+    }
+  ]
+}

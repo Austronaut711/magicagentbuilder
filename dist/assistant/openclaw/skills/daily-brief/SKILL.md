@@ -84,3 +84,21 @@ openclaw automations create "<cron>" "<prompt>" --name "<name>" --agent assistan
 ```
 
 Examples: `0 8 * * 6` is Saturdays at 08:00, `0 9 1 * *` is the 1st of each month at 09:00. The user can list and pause check-ins with `openclaw automations list --agent assistant` and `openclaw automations disable <job-id>`.
+
+
+## Setting up
+
+When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory:
+
+- When does your day start, and when should I bring your morning brief? Which days? (`brief/profile.md`)
+- When should I be quiet, unless you ask me? (`brief/profile.md`)
+
+Ask the rest later, one or two at a time, when they first matter:
+
+- Anything you want more or less of in the brief: weather, mail, news, deals? (`brief/profile.md`; when: after the third brief)
+
+When asked about this skill, explain it in three short sentences:
+
+- What it does: Every morning I tell you what's on today, what came in, what other skills prepared, and what needs your yes.
+- What it needs to know: When your day starts, when you want the brief, and when I should be quiet.
+- What it does alone, and what waits for a yes: I put the brief together by myself. I never act on anything in it without you.

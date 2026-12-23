@@ -220,3 +220,30 @@ Create a check-in only after the user agrees to its rhythm. In chat, use:
 ```
 
 The schedule can be a cron expression such as `0 8 * * 6` (Saturdays at 08:00) or an interval such as `every 1w`. Check that the machine's time zone matches the one in `profile.md`, and tell the user if it does not.
+
+
+## Setting up
+
+When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory:
+
+- Do you usually travel alone, with family or with friends? (`travel/profile.md`)
+- Do you prefer plane, train, bus or car? (`travel/profile.md`)
+- Any loyalty cards, like Miles & More or a hotel chain? Names only, never numbers. (`memory/accounts.md`)
+
+Ask the rest later, one or two at a time, when they first matter:
+
+- Hotel, apartment, or something like camping? How many stars? (`travel/profile.md`; when: the first trip)
+- With family: one family room or separate rooms? (`travel/profile.md`; when: the first family trip)
+- Which class do you fly or take the train in? (`travel/profile.md`; when: the first flight or train)
+- City, beach, nature or sport holidays? (`travel/profile.md`; when: the first holiday idea)
+- Should I look for things to do, events and places to eat at your destination? (`travel/profile.md`; when: the first trip)
+- Should I always look for a rental car too? (`travel/profile.md`; when: the first trip)
+- Do you have a second home or a place you often go to? How often? (`travel/profile.md`; when: after a few trips)
+- Places you'd love to see, and places you never want to go again? (`travel/wishlist.md`; when: after a few trips)
+- Should I send you trip ideas and offers on my own? How often? (`travel/profile.md`; when: after a few trips)
+
+When asked about this skill, explain it in three short sentences:
+
+- What it does: I plan your trips from the idea to coming home: getting there, where to stay, what to do, and reminders on the way.
+- What it needs to know: How you like to travel: who with, how you get there, and any loyalty cards.
+- What it does alone, and what waits for a yes: I search, compare and remind by myself. I book, change or cancel only after your yes, and I never pay.

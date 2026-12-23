@@ -1,0 +1,34 @@
+{
+  "explain": {
+    "does": "I read your mail, tell you what needs an answer and draft the replies.",
+    "needs": "Your mail account, and later who matters most to you.",
+    "alone": "I sort and draft by myself. A reply goes out only after your yes, and I never pay a bill on my own."
+  },
+  "start": [
+    {
+      "key": "inbox.source",
+      "ask": "Should I connect your mail now, or later? (Skip this if it's already connected.)",
+      "save": "inbox/profile.md"
+    }
+  ],
+  "later": [
+    {
+      "key": "inbox.vip",
+      "ask": "Whose mails should I always bring to you first?",
+      "when": "the first sorted inbox",
+      "save": "inbox/profile.md"
+    },
+    {
+      "key": "inbox.can-wait",
+      "ask": "Which mails can wait for the weekly round-up, like newsletters?",
+      "when": "after a week of mail",
+      "save": "inbox/profile.md"
+    },
+    {
+      "key": "inbox.bills",
+      "ask": "Should I keep track of bills that come in and remind you to pay them?",
+      "when": "the first bill",
+      "save": "inbox/profile.md"
+    }
+  ]
+}

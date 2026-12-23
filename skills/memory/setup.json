@@ -1,0 +1,38 @@
+{
+  "explain": {
+    "does": "I remember your people, your tastes, your home and your plans, so you never have to say things twice.",
+    "needs": "Who lives with you and the people who matter, with their birthdays if you know them.",
+    "alone": "I write down what you tell me. Patterns I notice I save only after you say yes, and you can see, change or delete everything."
+  },
+  "start": [
+    {
+      "key": "people.household",
+      "ask": "Who lives with you? Names, and birthdays if they know them. A partner's wedding day and other days to remember.",
+      "save": "people/<name>.md"
+    },
+    {
+      "key": "you.work",
+      "ask": "Is this for your private life only, or also for your work or business?",
+      "save": "profile.md"
+    },
+    {
+      "key": "you.goals",
+      "ask": "What should I help you with most right now?",
+      "save": "memory.md"
+    }
+  ],
+  "later": [
+    {
+      "key": "people.close",
+      "ask": "Who else matters to you: family, friends, with birthdays?",
+      "when": "when a person comes up for the first time",
+      "save": "people/<name>.md"
+    },
+    {
+      "key": "memory.recap",
+      "ask": "Here's what I know about you now. Anything wrong or missing?",
+      "when": "day 7",
+      "save": "memory.md"
+    }
+  ]
+}
