@@ -54,3 +54,22 @@ Buffer: <minutes>
 Default length: <minutes>
 Call tool: <e.g. Google Meet>
 ```
+
+
+## Setting up
+
+When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory:
+
+- Should I connect your calendar, or keep my own for you? (Skip this if one is already connected.) (`calendar/profile.md`)
+
+Ask the rest later, one or two at a time, when they first matter:
+
+- What are your usual work hours? (`calendar/profile.md`; when: the first time you plan a meeting)
+- Is there time I should always keep free, like lunch or sport? (`calendar/profile.md`; when: the first clash or busy week)
+- How early should I remind you before an appointment? (`calendar/profile.md`; when: the first reminder)
+
+When asked about this skill, explain it in three short sentences:
+
+- What it does: I keep your appointments, spot clashes, find free time and remind you early enough to get there.
+- What it needs to know: Your calendar, if you have one. If not, I keep my own for you.
+- What it does alone, and what waits for a yes: I read and remind by myself. I add, move or cancel an appointment only after your yes.

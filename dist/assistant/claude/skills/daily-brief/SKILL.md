@@ -77,3 +77,21 @@ Then offer to schedule the brief. Create the schedule only after the user agrees
 ## Scheduling check-ins
 
 You can't create a recurring schedule from inside this skill. Give the user the prompt and the rhythm, and suggest they set it up as a scheduled task in their Claude app if it offers one. Until then, run a check-in whenever the user asks for it, for example "do my routine shopping check-in".
+
+
+## Setting up
+
+When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory:
+
+- When does your day start, and when should I bring your morning brief? Which days? (`brief/profile.md`)
+- When should I be quiet, unless you ask me? (`brief/profile.md`)
+
+Ask the rest later, one or two at a time, when they first matter:
+
+- Anything you want more or less of in the brief: weather, mail, news, deals? (`brief/profile.md`; when: after the third brief)
+
+When asked about this skill, explain it in three short sentences:
+
+- What it does: Every morning I tell you what's on today, what came in, what other skills prepared, and what needs your yes.
+- What it needs to know: When your day starts, when you want the brief, and when I should be quiet.
+- What it does alone, and what waits for a yes: I put the brief together by myself. I never act on anything in it without you.

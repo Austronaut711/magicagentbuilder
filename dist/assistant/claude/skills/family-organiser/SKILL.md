@@ -118,3 +118,27 @@ Then offer the weekly overview. Create it only after the user agrees. The prompt
 ## Scheduling check-ins
 
 You can't create a recurring schedule from inside this skill. Give the user the prompt and the rhythm, and suggest they set it up as a scheduled task in their Claude app if it offers one. Until then, run a check-in whenever the user asks for it, for example "do my routine shopping check-in".
+
+
+## Setting up
+
+When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory:
+
+- Who lives with you? (`family/profile.md`)
+- Do you live in a house or an apartment? (`memory/home.md`)
+- What should I plan for the household: groceries, household things, a cleaner, gardener, nanny, pets? (`family/profile.md`)
+
+Ask the rest later, one or two at a time, when they first matter:
+
+- Where do the kids go to school, and what are they into? (`family/profile.md`; when: the first school date or activity)
+- Should I help with the garden, a pool or anything else around the house? (`memory/home.md`; when: spring, or when the garden comes up)
+- Should I keep an eye on bills and spending for the household? (`family/profile.md`; when: the first household bill)
+- Should I check insurance, energy and internet now and then for better offers? (`memory/renewals.md`; when: when a contract comes up)
+- Anything seasonal you want me to think of: plants, furniture, kitchen, sport gear? (`memory/someday.md`; when: at the start of a season)
+- Want a family Hive, so you can plan things together? (`family/profile.md`; when: after the first shared list)
+
+When asked about this skill, explain it in three short sentences:
+
+- What it does: I organise your household: lists, school dates, birthdays, who drives where, and the helpers you rely on.
+- What it needs to know: Who lives with you, what kind of home it is, and what you want me to take care of.
+- What it does alone, and what waits for a yes: I keep lists and dates and remind you by myself. Orders, bookings and messages to others wait for your yes.

@@ -1,0 +1,44 @@
+{
+  "explain": {
+    "does": "I find concerts, events, exhibitions and places to eat that fit your taste, near you or wherever you are.",
+    "needs": "What kinds of events you like, your music, and your sport or team.",
+    "alone": "I look and tell you by myself. Tickets and tables are booked only after your yes."
+  },
+  "start": [
+    {
+      "key": "whatson.kinds",
+      "ask": "What do you like going to: concerts, theatre, ballet, sport, exhibitions, parties?",
+      "save": "whats-on/profile.md"
+    },
+    {
+      "key": "whatson.music",
+      "ask": "What music do you like? Any favourite bands or musicians?",
+      "save": "memory/interests.md"
+    },
+    {
+      "key": "whatson.sport",
+      "ask": "Any sport or team you follow?",
+      "save": "memory/interests.md"
+    }
+  ],
+  "later": [
+    {
+      "key": "whatson.art",
+      "ask": "Are you into art or culture? What kind?",
+      "when": "the first exhibition or cultural event",
+      "save": "memory/interests.md"
+    },
+    {
+      "key": "whatson.distance",
+      "ask": "How far would you go for a good event?",
+      "when": "the first event that's further away",
+      "save": "whats-on/profile.md"
+    },
+    {
+      "key": "whatson.often",
+      "ask": "How often should I suggest things on my own?",
+      "when": "after the first few suggestions",
+      "save": "whats-on/profile.md"
+    }
+  ]
+}

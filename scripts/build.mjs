@@ -16,6 +16,31 @@ const frameworks = readJson(join(root, "frameworks/frameworks.json"));
 const errors = [];
 
 // ---------- load and validate ----------
+// setup.json (optional): what a skill says about itself, and what it asks when it is turned on
+// ("start", at most three) and later, when it is first needed. Keys are shared across skills,
+// so a question answered for one skill is never asked again by another.
+const KEY = /^[a-z][a-z0-9-]*\.[a-z][a-z0-9-]*$/;
+const SAVE = /^([a-z0-9-]+\/)?[a-z0-9<>-]+\.md$/;
+function checkSetup(dir, s) {
+  const out = [];
+  for (const k of ["does", "needs", "alone"])
+    if (typeof s.explain?.[k] !== "string" || !s.explain[k].trim()) out.push(`${dir}: setup.explain.${k} missing`);
+  if (!Array.isArray(s.start) || s.start.length > 3) out.push(`${dir}: setup.start must list at most 3 questions`);
+  if (!Array.isArray(s.later)) out.push(`${dir}: setup.later must be a list`);
+  const seen = new Set();
+  for (const [part, list] of [["start", s.start ?? []], ["later", s.later ?? []]]) {
+    for (const q of list) {
+      if (!KEY.test(q.key ?? "")) out.push(`${dir}: setup ${part} key "${q.key}" must look like area.name`);
+      if (seen.has(q.key)) out.push(`${dir}: setup key ${q.key} is listed twice`);
+      seen.add(q.key);
+      if (typeof q.ask !== "string" || !q.ask.trim() || q.ask.length > 240) out.push(`${dir}: setup ${q.key}: ask must be 1-240 characters`);
+      if (!SAVE.test(q.save ?? "")) out.push(`${dir}: setup ${q.key}: save must be a memory file like travel/profile.md`);
+      if (part === "later" && (typeof q.when !== "string" || !q.when.trim())) out.push(`${dir}: setup ${q.key}: later questions need "when"`);
+    }
+  }
+  return out;
+}
+
 const skills = {};
 for (const dir of readdirSync(join(root, "skills"))) {
   const meta = readJson(join(root, "skills", dir, "skill.json"));
@@ -25,7 +50,10 @@ for (const dir of readdirSync(join(root, "skills"))) {
   for (const t of meta.requiredTools) if (!body.includes(`\`${t}\``)) errors.push(`${dir}: tool ${t} not described`);
   for (const s of meta.mustContain) if (!body.includes(s)) errors.push(`${dir}: missing "${s}"`);
   for (const f of meta.files) if (!existsSync(join(root, "skills", dir, f))) errors.push(`${dir}: missing file ${f}`);
-  skills[dir] = { dir, meta, body };
+  const setupPath = join(root, "skills", dir, "setup.json");
+  const setup = existsSync(setupPath) ? readJson(setupPath) : null;
+  if (setup) errors.push(...checkSetup(dir, setup));
+  skills[dir] = { dir, meta, body, setup };
 }
 const agents = {};
 for (const dir of readdirSync(join(root, "agents"))) {
@@ -69,7 +97,14 @@ function skillMd(fw, agent, skill) {
   const i = text.indexOf("\n\n", text.indexOf("\n") + 1);
   const withFiles = i > 0 ? text.slice(0, i) + files + text.slice(i) : text + files;
   if (/\{\{[A-Z_]+\}\}/.test(withFiles)) throw new Error(`${meta.name}: unfilled placeholder for ${fw}`);
-  return front + withFiles;
+  return front + withFiles + setupSection(skill.setup);
+}
+
+// For frameworks that only read the skill text: the setup questions as a short section.
+function setupSection(s) {
+  if (!s) return "";
+  const line = (q) => `- ${q.ask} (\`${q.save}\`${q.when ? `; when: ${q.when}` : ""})`;
+  return `\n\n## Setting up\n\nWhen the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory:\n\n${s.start.map(line).join("\n")}\n\nAsk the rest later, one or two at a time, when they first matter:\n\n${s.later.map(line).join("\n")}\n\nWhen asked about this skill, explain it in three short sentences:\n\n- What it does: ${s.explain.does}\n- What it needs to know: ${s.explain.needs}\n- What it does alone, and what waits for a yes: ${s.explain.alone}`;
 }
 
 function copySkill(fw, agent, out) {

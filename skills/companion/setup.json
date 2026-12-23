@@ -1,0 +1,33 @@
+{
+  "explain": {
+    "does": "I'm the voice you talk to. I plan your day with you, keep track of what you said you'd do, and bring in the other skills when they help.",
+    "needs": "What to call you, where you live and what matters to you right now.",
+    "alone": "I remind you and suggest things on my own. Anything I send, book or buy waits for your yes."
+  },
+  "start": [
+    {
+      "key": "you.name",
+      "ask": "How should I call you?",
+      "save": "profile.md"
+    },
+    {
+      "key": "you.place",
+      "ask": "Confirm where they live and their time zone (suggest what the phone says).",
+      "save": "profile.md"
+    }
+  ],
+  "later": [
+    {
+      "key": "companion.style",
+      "ask": "Should I be brief and direct, or chat a bit more?",
+      "when": "after the first few days",
+      "save": "companion/profile.md"
+    },
+    {
+      "key": "companion.checkins",
+      "ask": "Would an evening check-in or a short Sunday review help you?",
+      "when": "after the first week",
+      "save": "companion/profile.md"
+    }
+  ]
+}

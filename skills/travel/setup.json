@@ -1,0 +1,80 @@
+{
+  "explain": {
+    "does": "I plan your trips from the idea to coming home: getting there, where to stay, what to do, and reminders on the way.",
+    "needs": "How you like to travel: who with, how you get there, and any loyalty cards.",
+    "alone": "I search, compare and remind by myself. I book, change or cancel only after your yes, and I never pay."
+  },
+  "start": [
+    {
+      "key": "travel.with",
+      "ask": "Do you usually travel alone, with family or with friends?",
+      "save": "travel/profile.md"
+    },
+    {
+      "key": "travel.how",
+      "ask": "Do you prefer plane, train, bus or car?",
+      "save": "travel/profile.md"
+    },
+    {
+      "key": "travel.loyalty",
+      "ask": "Any loyalty cards, like Miles & More or a hotel chain? Names only, never numbers.",
+      "save": "memory/accounts.md"
+    }
+  ],
+  "later": [
+    {
+      "key": "travel.stay",
+      "ask": "Hotel, apartment, or something like camping? How many stars?",
+      "when": "the first trip",
+      "save": "travel/profile.md"
+    },
+    {
+      "key": "travel.rooms",
+      "ask": "With family: one family room or separate rooms?",
+      "when": "the first family trip",
+      "save": "travel/profile.md"
+    },
+    {
+      "key": "travel.class",
+      "ask": "Which class do you fly or take the train in?",
+      "when": "the first flight or train",
+      "save": "travel/profile.md"
+    },
+    {
+      "key": "travel.kind",
+      "ask": "City, beach, nature or sport holidays?",
+      "when": "the first holiday idea",
+      "save": "travel/profile.md"
+    },
+    {
+      "key": "travel.there",
+      "ask": "Should I look for things to do, events and places to eat at your destination?",
+      "when": "the first trip",
+      "save": "travel/profile.md"
+    },
+    {
+      "key": "travel.car",
+      "ask": "Should I always look for a rental car too?",
+      "when": "the first trip",
+      "save": "travel/profile.md"
+    },
+    {
+      "key": "travel.second-home",
+      "ask": "Do you have a second home or a place you often go to? How often?",
+      "when": "after a few trips",
+      "save": "travel/profile.md"
+    },
+    {
+      "key": "travel.places",
+      "ask": "Places you'd love to see, and places you never want to go again?",
+      "when": "after a few trips",
+      "save": "travel/wishlist.md"
+    },
+    {
+      "key": "travel.ideas",
+      "ask": "Should I send you trip ideas and offers on my own? How often?",
+      "when": "after a few trips",
+      "save": "travel/profile.md"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "explain": {
+    "does": "I keep your appointments, spot clashes, find free time and remind you early enough to get there.",
+    "needs": "Your calendar, if you have one. If not, I keep my own for you.",
+    "alone": "I read and remind by myself. I add, move or cancel an appointment only after your yes."
+  },
+  "start": [
+    {
+      "key": "calendar.source",
+      "ask": "Should I connect your calendar, or keep my own for you? (Skip this if one is already connected.)",
+      "save": "calendar/profile.md"
+    }
+  ],
+  "later": [
+    {
+      "key": "calendar.work-hours",
+      "ask": "What are your usual work hours?",
+      "when": "the first time you plan a meeting",
+      "save": "calendar/profile.md"
+    },
+    {
+      "key": "calendar.keep-free",
+      "ask": "Is there time I should always keep free, like lunch or sport?",
+      "when": "the first clash or busy week",
+      "save": "calendar/profile.md"
+    },
+    {
+      "key": "calendar.lead-time",
+      "ask": "How early should I remind you before an appointment?",
+      "when": "the first reminder",
+      "save": "calendar/profile.md"
+    }
+  ]
+}

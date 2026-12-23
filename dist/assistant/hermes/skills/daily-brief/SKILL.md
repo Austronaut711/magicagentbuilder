@@ -88,3 +88,21 @@ Create a check-in only after the user agrees to its rhythm. In chat, use:
 ```
 
 The schedule can be a cron expression such as `0 8 * * 6` (Saturdays at 08:00) or an interval such as `every 1w`. Check that the machine's time zone matches the one in `profile.md`, and tell the user if it does not.
+
+
+## Setting up
+
+When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory:
+
+- When does your day start, and when should I bring your morning brief? Which days? (`brief/profile.md`)
+- When should I be quiet, unless you ask me? (`brief/profile.md`)
+
+Ask the rest later, one or two at a time, when they first matter:
+
+- Anything you want more or less of in the brief: weather, mail, news, deals? (`brief/profile.md`; when: after the third brief)
+
+When asked about this skill, explain it in three short sentences:
+
+- What it does: Every morning I tell you what's on today, what came in, what other skills prepared, and what needs your yes.
+- What it needs to know: When your day starts, when you want the brief, and when I should be quiet.
+- What it does alone, and what waits for a yes: I put the brief together by myself. I never act on anything in it without you.
