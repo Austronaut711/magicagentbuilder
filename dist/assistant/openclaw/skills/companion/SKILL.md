@@ -211,6 +211,7 @@ Examples: `0 8 * * 6` is Saturdays at 08:00, `0 9 1 * *` is the 1st of each mont
 
 When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory:
 
+- How would you like to call me? HeyBee, the colour you chose, or any name you like. (`companion/profile.md`)
 - How should I call you? (`profile.md`)
 - Confirm where they live and their time zone (suggest what the phone says). (`profile.md`)
 
