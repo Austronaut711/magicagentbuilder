@@ -17,6 +17,35 @@
   "files": [],
   "mcpServers": {},
   "requiredTools": [],
+  "tools": [
+    "calendar",
+    "reminders",
+    "contacts"
+  ],
+  "worksWith": [
+    "companion",
+    "daily-brief",
+    "bookings"
+  ],
+  "memory": {
+    "reads": [
+      "profile.md",
+      "calendar/profile.md"
+    ],
+    "writes": [
+      "calendar/profile.md"
+    ]
+  },
+  "needs": [
+    {
+      "connection": "calendar",
+      "without": "Keeps its own calendar for the user and reminds them; nothing is synced."
+    }
+  ],
+  "cost": "low",
+  "languages": [
+    "en"
+  ],
   "mustContain": [
     "Never book without a yes"
   ],

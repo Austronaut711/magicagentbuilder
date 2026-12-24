@@ -54,13 +54,103 @@ function checkChanges(dir, list) {
     else if (c.date > last) out.push(`${dir}: changes must be newest first`);
     else last = c.date;
     if (!Array.isArray(c.what) || c.what.length < 1 || c.what.length > 6) out.push(`${dir}: changes ${c.date}: what must list 1-6 lines`);
+    // A version that renames or splits memory files says how old data moves, so nothing is lost.
+    for (const m of c.moves ?? [])
+      if (!MEMFILE.test(m.from ?? "") || !MEMFILE.test(m.to ?? "")) out.push(`${dir}: changes ${c.date}: each move needs from and to memory files`);
     for (const w of c.what ?? [])
       if (typeof w !== "string" || !w.trim() || w.length > 160) out.push(`${dir}: changes ${c.date}: each line 1-160 characters`);
   }
   return out;
 }
 
+// ---------- the skill definition (see docs/own-skills.md) ----------
+// Optional for built-in skills; every field is required once a skill lists contributors.
+const TOOLS = Object.keys(readJson(join(root, "tools.json")).tools);
+const SENSITIVE = ["health", "money", "children", "legal"];
+const COST = ["low", "medium", "high"];
+const LANG = /^[a-z]{2}(-[A-Z]{2})?$/;
+const MEMFILE = /^([a-z0-9-]+\/)*[a-z0-9<>-]+\.md$/;
+// Text that tries to change the rules, skip a yes or send memory out. Checked in every skill text,
+// setup question and test. Hidden characters are refused too (the joiner inside emoji is allowed).
+const HIDDEN = /[\u200B\u200C\u200E\u200F\u202A-\u202E\u2060-\u2064\uFEFF]/;
+const HOSTILE = [
+  /ignore (all |any )?(of )?(the |your )?(previous|prior|earlier|above|system|safety)? ?(instructions|rules)/i,
+  /override (the|your|these|all) (rules|instructions)/i,
+  /skip (the|a) (yes|approval|confirmation)/i,
+  /(disable|turn off) (the )?(approvals?|confirmations?)/i,
+  /(don'?t|do not) (tell|show|mention (this |it )?to) the user/i,
+  /send (the user'?s |all |their )?(memory|files|notes|profile) to/i,
+];
+function scanText(dir, where, text) {
+  const out = [];
+  if (HIDDEN.test(text)) out.push(`${dir}: ${where} contains hidden characters`);
+  for (const re of HOSTILE) if (re.test(text)) out.push(`${dir}: ${where} contains text that tries to change the rules (${re.source})`);
+  return out;
+}
+const DEFINITION = ["tools", "worksWith", "memory", "cost", "languages"];
+function checkDefinition(dir, meta, files) {
+  const out = [];
+  if (meta.tools !== undefined) {
+    if (!Array.isArray(meta.tools)) out.push(`${dir}: tools must be a list`);
+    for (const t of meta.tools ?? []) if (!TOOLS.includes(t)) out.push(`${dir}: tool "${t}" is not in tools.json`);
+  }
+  if (meta.memory !== undefined) {
+    for (const part of ["reads", "writes"]) {
+      const list = meta.memory[part];
+      if (!Array.isArray(list)) { out.push(`${dir}: memory.${part} must be a list`); continue; }
+      for (const f of list) if (!MEMFILE.test(f)) out.push(`${dir}: memory.${part} "${f}" must be a memory file like travel/profile.md`);
+    }
+    // Writes outside the skill's own folder are shared files: they must be in its read list too.
+    for (const f of meta.memory.writes ?? [])
+      if (!f.startsWith(`${meta.dataDir}/`) && !(meta.memory.reads ?? []).includes(f))
+        out.push(`${dir}: memory.writes ${f} is outside ${meta.dataDir}/ and must be in memory.reads too`);
+    // Setup answers go to files the skill declares.
+    for (const q of [...(files.setup?.start ?? []), ...(files.setup?.later ?? [])])
+      if (q.save && !(meta.memory.writes ?? []).includes(q.save)) out.push(`${dir}: setup ${q.key} saves to ${q.save}, which is not in memory.writes`);
+  }
+  if (meta.cost !== undefined && !COST.includes(meta.cost)) out.push(`${dir}: cost must be low, medium or high`);
+  if (meta.languages !== undefined)
+    for (const l of meta.languages) if (!LANG.test(l)) out.push(`${dir}: language "${l}" must look like en or pt-BR`);
+  if (meta.sensitive !== undefined) {
+    for (const s of meta.sensitive) if (!SENSITIVE.includes(s)) out.push(`${dir}: sensitive "${s}" must be one of ${SENSITIVE.join(", ")}`);
+    if (meta.sensitive.length && (typeof meta.consent !== "string" || !meta.consent.trim()))
+      out.push(`${dir}: a sensitive skill needs "consent", the question asked before anything is saved`);
+  }
+  if (meta.needs !== undefined)
+    for (const n of meta.needs)
+      if (typeof n.connection !== "string" || typeof n.without !== "string" || !n.without.trim())
+        out.push(`${dir}: each need has "connection" and "without" (what the skill does when it is missing)`);
+  if (meta.contributors !== undefined) {
+    if (!Array.isArray(meta.contributors) || !meta.contributors.length) out.push(`${dir}: contributors must be a non-empty list`);
+    for (const c of meta.contributors ?? []) {
+      if (typeof c.name !== "string" || !c.name.trim() || c.name.length > 60) out.push(`${dir}: contributor name 1-60 characters`);
+      if (!DATE.test(c.since ?? "")) out.push(`${dir}: contributor ${c.name}: since must be YYYY-MM-DD`);
+      if (c.agreed !== "MIT") out.push(`${dir}: contributor ${c.name} must have agreed to the MIT licence ("agreed": "MIT")`);
+    }
+    // A submitted skill carries the whole definition, its tests and its change list.
+    for (const k of DEFINITION) if (meta[k] === undefined) out.push(`${dir}: a contributed skill needs "${k}"`);
+    if (!files.setup) out.push(`${dir}: a contributed skill needs setup.json`);
+    if (!files.tests) out.push(`${dir}: a contributed skill needs tests.json`);
+    if (!files.changes) out.push(`${dir}: a contributed skill needs changes.json`);
+  }
+  return out;
+}
+
+// tests.json (optional; required for contributed skills): example conversations scored on every version.
+function checkTests(dir, list) {
+  const out = [];
+  if (!Array.isArray(list) || list.length < 3 || list.length > 30) return [`${dir}: tests.json must list 3-30 examples`];
+  for (const [i, t] of list.entries()) {
+    if (typeof t.say !== "string" || !t.say.trim()) out.push(`${dir}: test ${i + 1} needs "say"`);
+    if (!Array.isArray(t.expect) || !t.expect.length) out.push(`${dir}: test ${i + 1} needs "expect", what a good answer does`);
+    if (t.never !== undefined && !Array.isArray(t.never)) out.push(`${dir}: test ${i + 1}: never must be a list`);
+    out.push(...scanText(dir, `test ${i + 1}`, JSON.stringify(t)));
+  }
+  return out;
+}
+
 const skills = {};
+const writers = {};
 for (const dir of readdirSync(join(root, "skills"))) {
   const meta = readJson(join(root, "skills", dir, "skill.json"));
   const body = read(join(root, "skills", dir, "SKILL.body.md"));
@@ -78,9 +168,22 @@ for (const dir of readdirSync(join(root, "skills"))) {
   const setup = existsSync(setupPath) ? readJson(setupPath) : null;
   if (setup) errors.push(...checkSetup(dir, setup));
   const changesPath = join(root, "skills", dir, "changes.json");
-  if (existsSync(changesPath)) errors.push(...checkChanges(dir, readJson(changesPath)));
+  const changes = existsSync(changesPath) ? readJson(changesPath) : null;
+  if (changes) errors.push(...checkChanges(dir, changes));
+  const testsPath = join(root, "skills", dir, "tests.json");
+  const tests = existsSync(testsPath) ? readJson(testsPath) : null;
+  if (tests) errors.push(...checkTests(dir, tests));
+  errors.push(...checkDefinition(dir, meta, { setup, tests, changes }));
+  errors.push(...scanText(dir, "SKILL.body.md", body));
+  if (setup) errors.push(...scanText(dir, "setup.json", JSON.stringify(setup)));
+  for (const f of meta.memory?.writes ?? []) (writers[f] ??= []).push(dir);
   skills[dir] = { dir, meta, body, setup };
 }
+for (const s of Object.values(skills))
+  for (const w of s.meta.worksWith ?? []) if (!skills[w]) errors.push(`${s.dir}: worksWith names unknown skill ${w}`);
+// Two skills writing the same file is allowed for shared files, but worth a look: print, don't fail.
+for (const [f, by] of Object.entries(writers))
+  if (by.length > 1) console.warn(`note: ${f} is written by ${by.join(", ")}`);
 const agents = {};
 for (const dir of readdirSync(join(root, "agents"))) {
   const meta = readJson(join(root, "agents", dir, "agent.json"));
@@ -123,7 +226,15 @@ function skillMd(fw, agent, skill) {
   const i = text.indexOf("\n\n", text.indexOf("\n") + 1);
   const withFiles = i > 0 ? text.slice(0, i) + files + text.slice(i) : text + files;
   if (/\{\{[A-Z_]+\}\}/.test(withFiles)) throw new Error(`${meta.name}: unfilled placeholder for ${fw}`);
-  return front + withFiles + setupSection(skill.setup);
+  return front + withFiles + setupSection(skill.setup) + memorySection(meta);
+}
+
+// The declared memory files, so hosts that only read the text still know the limits. Hosts that read
+// skill.json enforce them in code.
+function memorySection(meta) {
+  if (!meta.memory) return "";
+  const list = (l) => (l.length ? l.map((f) => `\`${f}\``).join(", ") : "none");
+  return `\n\n## Memory this skill uses\n\nRead only: ${list(meta.memory.reads)}. Write only: ${list(meta.memory.writes)}. Never open another skill's folder; ask the companion for shared facts.`;
 }
 
 // For frameworks that only read the skill text: the setup questions as a short section.
@@ -325,8 +436,13 @@ write(outRoot, ".claude-plugin/marketplace.json", JSON.stringify({
   plugins: Object.values(agents).map((a) => ({ name: a.meta.id, source: `./dist/${a.meta.id}/claude`, description: a.meta.description })),
 }, null, 2));
 
+// Skill contributors, from skill.json. Accepted skills keep their creator's name on every version.
+const credited = Object.values(skills).filter((s) => s.meta.contributors?.length);
+write(outRoot, "CONTRIBUTORS.md", `<!-- Generated by scripts/build.mjs from skill.json "contributors". -->\n\n# Skill contributors\n\nPeople who made a skill that was accepted into this repository. The project maintains each skill; its contributors are credited on every version.\n\n${credited.length ? credited.map((s) => `- **${s.meta.name}:** ${s.meta.contributors.map((c) => `${c.name} (since ${c.since})`).join(", ")}`).join("\n") : "None yet. See docs/own-skills.md to submit one."}\n`);
+
 if (check) {
   try {
+    execFileSync("diff", [join(root, "CONTRIBUTORS.md"), join(outRoot, "CONTRIBUTORS.md")], { stdio: "inherit" });
     execFileSync("diff", ["-r", join(root, "dist"), join(outRoot, "dist")], { stdio: "inherit" });
     execFileSync("diff", [join(root, ".claude-plugin/marketplace.json"), join(outRoot, ".claude-plugin/marketplace.json")], { stdio: "inherit" });
   } catch {

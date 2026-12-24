@@ -1,0 +1,13 @@
+{
+  "explain": {
+    "does": "I remember your plants, remind you to water them and help when one looks unwell.",
+    "needs": "Which plants you have and where they stand.",
+    "alone": "I remind by myself. I buy nothing without your yes."
+  },
+  "start": [
+    { "key": "plants.list", "ask": "Which plants do you have, and where do they stand?", "save": "plants/plants.md", "why": "So I know what each one needs." }
+  ],
+  "later": [
+    { "key": "plants.away", "ask": "Is someone watering while you're away?", "when": "the first trip in the calendar", "save": "plants/plants.md" }
+  ]
+}

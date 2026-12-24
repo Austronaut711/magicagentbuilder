@@ -1,0 +1,30 @@
+{
+  "name": "plant-care",
+  "description": "Keep house plants alive: what each needs, watering reminders, and help when a leaf looks wrong.",
+  "benefits": [
+    "Remembers each plant and what it needs",
+    "Reminds you to water, fitted to the season",
+    "Looks at a photo when something looks wrong"
+  ],
+  "emoji": "🪴",
+  "tags": ["plants", "home"],
+  "category": "personal",
+  "dataDir": "plants",
+  "files": [],
+  "mcpServers": {},
+  "requiredTools": [],
+  "tools": ["reminders", "files-read", "web-search"],
+  "worksWith": ["companion", "shopping"],
+  "memory": {
+    "reads": ["profile.md", "plants/plants.md"],
+    "writes": ["plants/plants.md"]
+  },
+  "needs": [
+    { "connection": "reminders", "without": "Tells the user in the chat when a plant is due, the next time they talk." }
+  ],
+  "cost": "low",
+  "languages": ["en"],
+  "mustContain": ["Never buy without a yes"],
+  "contributors": [{ "name": "Your name", "since": "2026-12-24", "agreed": "MIT" }],
+  "setupNote": "Uses reminders if connected, and reads photos the user shares."
+}
