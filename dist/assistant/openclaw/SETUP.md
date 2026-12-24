@@ -74,7 +74,7 @@ Each skill should be listed under "Ready and visible to model". Then run `opencl
 - **home-search:** Uses a web search or browser tool to read listing portals, and the inbox and calendar skills (if in use) to send inquiries and book viewings after the user's yes.
 - **travel:** Uses a travel booking tool if connected (for example Otto Travel in OpenClaw), otherwise a web search or browser tool; plus the inbox and calendar skills if in use.
 - **business-travel:** Works on top of the travel skill. Uses the calendar and inbox skills for meetings, approvals and receipts, and an expense or travel tool if connected.
-- **bookings:** Uses a web search or browser tool for booking sites, and the calendar and inbox skills if in use.
+- **bookings:** Books through the Aildo plugin where a place or platform is connected, and uses a places tool (for example Google Places) and a maps or routes tool if connected, otherwise web search or a browser. Uses the calendar, inbox, what's-on and memory skills if in use.
 - **whats-on:** Uses a maps or places tool if connected, otherwise a web search or browser tool. Works best in a chat app that can share the user's location, such as Telegram or WhatsApp.
 - **style:** Buys through alfai-shopping, watches prices and end-of-season sales with discount-hunter, and takes trend picks from creators the user follows through trusted-circle, if in use. Uses a web search or browser tool for fashion blogs and shops' trend pages.
 - **gifts:** Uses alfai-shopping and discount-hunter to find and buy gifts at certified shops, whats-on for experience gifts and tickets, and calendar for dates, if in use.

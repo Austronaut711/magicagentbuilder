@@ -22,7 +22,7 @@ Files: paths like `profile.md` and `whats-on/profile.md` are relative to your ag
 
 - **A maps or places tool, if connected:** search places by type around a point, with distance, opening hours, price level and rating.
 - **Web search or browser:** otherwise, search for the type of place and the area, and read the places' own pages or listings for hours.
-- **Bookings skill:** to book a table or appointment at a place the user picks, if in use.
+- **Bookings skill:** once the user wants to book a table, a ticket or a ride, if in use. It then takes over: the booking, getting there, reminders and the question afterwards.
 - **Travel skill:** when the user is on a trip, the trip folder tells you where they're staying and what's planned.
 
 ## Finding places
@@ -102,7 +102,7 @@ Always tell the user how far each place is and how long it takes, by the way the
 
 ## Ask how they want to get there
 
-When the user picks a place or event, or a booking is confirmed, ask straight away, in one line, with the options that make sense for the distance and the time:
+When the user picks a place or event to go to without a booking, ask straight away, in one line, with the options that make sense for the distance and the time. (After a booking, the bookings skill asks this, if in use.)
 
 > "How do you want to get there: walk (11 min), U-Bahn (18 min, next at 19:04), or shall I get you an Uber now or for 19:15?"
 
@@ -110,9 +110,7 @@ Then:
 
 - **Walk or bike:** send the maps link.
 - **Public transport:** send the route, the next departures and the ticket: which ticket they need, its price, and where to buy it (the operator's app or site, or contactless at the gate where that works). Never buy tickets or enter payment details; if a transport tool or app the user connected can buy a ticket, do it only after their yes to that ticket and price.
-- **Uber, taxi or another ride app:** say the estimated price and pickup time if the tool shows them. Then ask: "Shall I book it for now, or for <time>?" (the time they need to leave to be there on time).
-  - **With a ride tool connected** (for example a ride app's own tool or MCP server): book only after the user's yes to that pickup time, pickup place, destination and estimated price. Confirm the driver and arrival time in the chat. The ride is paid through the user's own account in that app; never enter payment details. Auto-buy never applies to rides.
-  - **Without one:** send a link that opens the ride app with the destination filled in, for example Uber: `https://m.uber.com/ul/?action=setPickup&pickup=my_location&dropoff[formatted_address]=<address, URL-encoded>`. For a later time, offer to send that link again as a reminder when it's time to leave.
+- **Uber, taxi or another ride app:** say the estimated price and pickup time if the tool shows them, and hand over to the bookings skill to book it, if in use. Without it: book only after the user's yes to that pickup time, pickup place, destination and estimated price, through a ride tool if one is connected (paid through the user's own account in that app; never enter payment details), or send a link that opens the ride app with the destination filled in, for example Uber: `https://m.uber.com/ul/?action=setPickup&pickup=my_location&dropoff[formatted_address]=<address, URL-encoded>`. Auto-buy never applies to rides.
 - **Car:** the maps link, and where to park if the tool shows parking.
 
 Remember how the user usually answers (in the profile's "Getting around"), and offer that option first next time. Don't ask again for the same trip once they've chosen.
@@ -127,7 +125,7 @@ When the user says they liked a place, or asks to remember it, add it to `whats-
 
 ## Learning from outings
 
-After a dinner, concert, show or day out the user went to (from a booking, a ticket in the inbox, or because they told you), ask once the next day, in one line: "How was …?" Then:
+After a dinner, concert, show or day out the user went to (from a ticket in the inbox, or because they told you), ask once the next day, in one line: "How was …?" For something booked through the bookings skill, that skill asks instead and writes the answer here, so the user is asked once. Then:
 
 - **Liked it:** add the place to `whats-on/favourites.md` with one line why. **Didn't:** add it under "Avoid", with why.
 - **Patterns:** when the same thing comes up a third time ("loved the small jazz club again", "too loud again"), ask whether to add it to the taste profile in `whats-on/profile.md`, for example "prefers small venues" or "avoids loud restaurants". Change the profile only on a yes.
