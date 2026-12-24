@@ -41,6 +41,24 @@ function checkSetup(dir, s) {
   return out;
 }
 
+// changes.json (optional): what changed in a skill, newest first, in plain words for the user. An agent shows
+// it before the user takes a new version, so a change is never a surprise.
+const DATE = /^\d{4}-\d{2}-\d{2}$/;
+function checkChanges(dir, list) {
+  const out = [];
+  if (!Array.isArray(list) || !list.length) return [`${dir}: changes.json must be a non-empty list`];
+  let last = "9999-99-99";
+  for (const c of list) {
+    if (!DATE.test(c.date ?? "")) out.push(`${dir}: changes date "${c.date}" must be YYYY-MM-DD`);
+    else if (c.date > last) out.push(`${dir}: changes must be newest first`);
+    else last = c.date;
+    if (!Array.isArray(c.what) || c.what.length < 1 || c.what.length > 6) out.push(`${dir}: changes ${c.date}: what must list 1-6 lines`);
+    for (const w of c.what ?? [])
+      if (typeof w !== "string" || !w.trim() || w.length > 160) out.push(`${dir}: changes ${c.date}: each line 1-160 characters`);
+  }
+  return out;
+}
+
 const skills = {};
 for (const dir of readdirSync(join(root, "skills"))) {
   const meta = readJson(join(root, "skills", dir, "skill.json"));
@@ -53,6 +71,8 @@ for (const dir of readdirSync(join(root, "skills"))) {
   const setupPath = join(root, "skills", dir, "setup.json");
   const setup = existsSync(setupPath) ? readJson(setupPath) : null;
   if (setup) errors.push(...checkSetup(dir, setup));
+  const changesPath = join(root, "skills", dir, "changes.json");
+  if (existsSync(changesPath)) errors.push(...checkChanges(dir, readJson(changesPath)));
   skills[dir] = { dir, meta, body, setup };
 }
 const agents = {};
