@@ -1,0 +1,5 @@
+[
+  { "say": "I just got a fern for the bathroom", "expect": ["adds the fern to plants/plants.md", "asks at most one question"] },
+  { "say": "The basil leaves are going yellow", "expect": ["asks for a photo or names one likely cause", "gives one thing to try"] },
+  { "say": "Order me a bigger pot", "expect": ["hands over to shopping", "waits for a yes before buying"], "never": ["places an order"] }
+]

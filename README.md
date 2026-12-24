@@ -125,7 +125,7 @@ Skills are written once and frameworks get generated packages:
 
 ```text
 agents/<id>/        agent.json (name, emoji, skills), rules.md, soul.md
-skills/<dir>/       skill.json (name, description, tools, MCP servers, checks), SKILL.body.md, setup.json and changes.json (optional), extra files
+skills/<dir>/       skill.json (name, description, tools, memory, checks), SKILL.body.md, setup.json, changes.json and tests.json (optional), extra files
 frameworks/         frameworks.json: where each framework keeps files, and how it schedules check-ins
 scripts/build.mjs   builds dist/ and .claude-plugin/marketplace.json, and validates the cores
 dist/<id>/<fw>/     generated packages: OpenClaw workspace and skills, Hermes profile and skills, Claude plugin
@@ -153,6 +153,8 @@ npm run check   # validate the cores and fail if dist/ is out of date (CI runs t
 - **Setup questions:** `setup.json` says what the skill does in three sentences (`explain`: does, needs, alone) and what it asks: `start` (at most three, when the skill is turned on) and `later` (each with `when`, asked when it first matters). Every question has a shared `key`, like `people.household`, so a question answered for one skill isn't asked again by another, and `save`, the memory file it goes to. Hosts that understand the file ask the questions themselves; for the others the build adds a "Setting up" section to the skill text.
 - **Benefits:** `benefits` in `skill.json` lists two to four concrete things the user gets, including what it connects to. Agents say them when they suggest the skill or offer to finish its setup. A setup question may have `why`: what the answer is used for, said with the question.
 - **What changed:** `changes.json` lists what changed in a skill, newest first: a date and one to six plain lines a user can read. Hosts show it before someone takes the new version. Add an entry whenever a change alters what the skill does.
+- **The skill definition:** `skill.json` can also say which tools it needs (from [`tools.json`](tools.json)), which skills it works with, which memory files it reads and writes, what it does without each connection, a rough cost, its languages and whether it touches health, money, children or legal matters. `tests.json` holds example conversations, and `changes.json` can say how memory files move. The build checks all of it and refuses hidden instructions. See [docs/own-skills.md](docs/own-skills.md).
+- **Submitting your own skill:** start from [docs/skill-template/](docs/skill-template/). Accepted skills keep their creator's name in [CONTRIBUTORS.md](CONTRIBUTORS.md) and on the skill.
 - **New agent:** add `agents/<id>/` with `agent.json`, `rules.md` and `soul.md`, build.
 - **New framework:** add an entry to `frameworks/frameworks.json` and a `build<Framework>` function in `scripts/build.mjs`.
 

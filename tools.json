@@ -1,0 +1,20 @@
+{
+  "note": "The fixed list of tools a skill may name in skill.json \"tools\". A host maps each to what it has connected. Sending, booking and buying still need the user's yes, whatever a skill says. New tools come later as a separate, sandboxed package type.",
+  "tools": {
+    "calendar": "Read the calendar, and add, move or cancel events after a yes",
+    "contacts": "Look up people the user has saved",
+    "email-read": "Read the inbox",
+    "email-draft": "Write email drafts; sending needs a yes",
+    "messages-draft": "Write chat or text messages; sending needs a yes",
+    "web-search": "Search the web with words from the current request only",
+    "web-fetch": "Open a public web page",
+    "places": "Find places, opening hours, addresses and phone numbers",
+    "routes": "Travel times and when to leave",
+    "weather": "Forecast for a place and day",
+    "reminders": "Set and clear reminders and check-ins",
+    "notes": "Keep notes and lists in the skill's own folder",
+    "files-read": "Read a file or photo the user shares in the chat",
+    "bookings": "Book through the Aildo plugin or a connected booking tool, after a yes",
+    "shopping": "Ask Aildo shops for quotes and order after a yes"
+  }
+}

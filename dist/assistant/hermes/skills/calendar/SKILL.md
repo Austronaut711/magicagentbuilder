@@ -78,3 +78,7 @@ When asked about this skill, explain it in three short sentences:
 - What it does: I keep your appointments, spot clashes, find free time and remind you early enough to get there.
 - What it needs to know: Your calendar, if you have one. If not, I keep my own for you.
 - What it does alone, and what waits for a yes: I read and remind by myself. I add, move or cancel an appointment only after your yes.
+
+## Memory this skill uses
+
+Read only: `profile.md`, `calendar/profile.md`. Write only: `calendar/profile.md`. Never open another skill's folder; ask the companion for shared facts.

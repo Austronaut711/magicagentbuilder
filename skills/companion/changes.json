@@ -2,7 +2,8 @@
   {
     "date": "2026-12-24",
     "what": [
-      "Says why it asks each of its first questions."
+      "Says why it asks each of its first questions.",
+      "Decides which skill wins when two fit, and keeps skills you add within their limits."
     ]
   }
 ]
