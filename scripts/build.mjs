@@ -84,6 +84,9 @@ for (const dir of readdirSync(join(root, "skills"))) {
   // What the user gets from it, said when the skill is suggested or its setup is offered: concrete, 2-4 lines.
   if (!Array.isArray(meta.benefits) || meta.benefits.length < 2 || meta.benefits.length > 4)
     errors.push(`${dir}: benefits must list 2-4 lines`);
+  // Text a user reads names no network behind it (owner, Dec 24, 2026): "verified, trusted shops", not Aildo.
+  for (const t of [meta.description, ...(meta.benefits ?? [])])
+    if (/aildo|alfai/i.test(t ?? "")) errors.push(`${dir}: user-facing text names Aildo: "${t}"`);
   for (const b of meta.benefits ?? [])
     if (typeof b !== "string" || !b.trim() || b.length > 140) errors.push(`${dir}: each benefit 1-140 characters`);
   for (const t of meta.requiredTools) if (!body.includes(`\`${t}\``)) errors.push(`${dir}: tool ${t} not described`);
@@ -92,8 +95,12 @@ for (const dir of readdirSync(join(root, "skills"))) {
   const setupPath = join(root, "skills", dir, "setup.json");
   const setup = existsSync(setupPath) ? readJson(setupPath) : null;
   if (setup) errors.push(...checkSetup(dir, setup));
+  if (setup && /aildo|alfai/i.test(JSON.stringify(setup))) errors.push(`${dir}: setup.json names Aildo`);
   const changesPath = join(root, "skills", dir, "changes.json");
-  if (existsSync(changesPath)) errors.push(...checkChanges(dir, readJson(changesPath)));
+  if (existsSync(changesPath)) {
+    errors.push(...checkChanges(dir, readJson(changesPath)));
+    if (/aildo|alfai/i.test(readFileSync(changesPath, "utf8"))) errors.push(`${dir}: changes.json names Aildo`);
+  }
   skills[dir] = { dir, meta, body, setup };
 }
 const agents = {};

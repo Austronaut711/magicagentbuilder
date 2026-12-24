@@ -5,7 +5,7 @@
       "Books tables, rides, appointments, tickets and activities, with a list of what it covers",
       "Asks like a person: the day in words, time and people together, your usual habits",
       "Suggests three options with ratings, their source and date",
-      "Looks for a booking through Aildo first, then the place's own booking, then a link or phone number",
+      "Books where it can, through trusted partners or the place's own booking, else gives the link or phone number",
       "Says the place, time, people and any fee before your yes, and says when it can't book itself",
       "After a booking: calendar, reminders, when to leave, and one question the next day"
     ]
