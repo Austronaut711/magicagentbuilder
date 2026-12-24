@@ -78,3 +78,29 @@ Create a check-in only after the user agrees to its rhythm. In chat, use:
 ```
 
 The schedule can be a cron expression such as `0 8 * * 6` (Saturdays at 08:00) or an interval such as `every 1w`. Check that the machine's time zone matches the one in `profile.md`, and tell the user if it does not.
+
+
+## Setting up
+
+When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
+
+- What are you saving for? An emergency fund, a trip, a home, retirement, or just to have more. (`money/profile.md`) Why: So everything works toward it.
+- How do you feel about risk? Safe and steady, a bit of ups and downs, or fine with more risk for more return. (`money/profile.md`) Why: So I only show options you're comfortable with.
+- Should I look for better savings rates and fees you might be overpaying, like bank, card or subscription fees? (`money/profile.md`) Why: So you keep more of your money.
+- Would you like offers that help you save, like better rates or cheaper accounts? (`money/profile.md`) Why: So you hear about real savings, compared for you.
+- How often should I check in on your goals? (`money/profile.md`) Why: So it stays on track.
+
+Ask the rest later, one or two at a time, when they first matter:
+
+- Where are you tax resident? One country or more. (`money/profile.md`; when: before any investment offer; only if they are open to investment offers)
+- Do you invest privately, or through a company, trust or foundation? If so, where is it based? (`money/profile.md`; when: before any investment offer; only if they are open to investment offers)
+- Are you a private investor, or do you qualify as a professional investor? (`money/profile.md`; when: before any investment offer; only if they are open to investment offers)
+- As a professional investor, you'll know the rules depend on a few criteria. May I ask three short questions to note it properly, with ranges, not exact figures? (`money/profile.md`; when: right after they say professional; only if they say they are a professional investor)
+- How much would you like to put aside each month? (`money/profile.md`; when: the first saving plan)
+- Which banks or apps do you use? Names only, never numbers. (`memory/accounts.md`; when: the first rate check)
+
+When asked about this skill, explain it in three short sentences:
+
+- What it does: I help you save toward your goals, find better rates and fees you overpay, and explain your options. You decide.
+- What it needs to know: Your goal, your comfort with risk, and whether you want offers.
+- What it does alone, and what waits for a yes: I compare and explain by myself. I never move money or buy anything, and this isn't financial advice.

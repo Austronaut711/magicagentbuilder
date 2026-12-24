@@ -1,0 +1,87 @@
+{
+  "explain": {
+    "does": "I buy for you from trusted shops, compare offers, reorder what runs out, and use your member prices.",
+    "needs": "What you buy, which shops you trust, how you like deliveries, and your shop accounts.",
+    "alone": "I search and compare by myself. I buy only after your yes, or within limits you set for standing orders."
+  },
+  "intro": "I can do a lot for your shopping: find the best offer from trusted shops, reorder what runs out, prepare for occasions, and use your member prices and points. Want me to explain any of that first, or shall we start?",
+  "areas": [
+    "everyday",
+    "occasions",
+    "interests"
+  ],
+  "start": [
+    {
+      "key": "shop.kinds",
+      "ask": "What do you buy online? Everyday things like groceries and refills, things for occasions, or things you're into, like fashion, tech or sport.",
+      "save": "shopping/profile.md",
+      "why": "So I set up only what you need."
+    },
+    {
+      "key": "shop.refills",
+      "ask": "What runs out regularly? And may I reorder it on my own, within a limit per item?",
+      "area": "everyday",
+      "save": "shopping/profile.md",
+      "why": "So you never run out, and nothing is bought above your limit."
+    },
+    {
+      "key": "deals.occasions",
+      "ask": "Any occasions coming up where you'll buy more than usual?",
+      "area": "occasions",
+      "save": "shopping/profile.md",
+      "why": "So I prepare in time."
+    },
+    {
+      "key": "you.brands",
+      "ask": "Which brands do you prefer, and any you avoid?",
+      "area": "interests",
+      "save": "shopping/profile.md",
+      "why": "So picks fit you."
+    },
+    {
+      "key": "you.sizes",
+      "ask": "Your sizes, and at which brands they fit best?",
+      "area": "interests",
+      "save": "style/profile.md",
+      "why": "So things fit the first time."
+    },
+    {
+      "key": "shop.trust",
+      "ask": "Should I buy only from verified, trusted shops, from shops you name, or from any shop, with a warning when one isn't verified?",
+      "save": "shopping/profile.md",
+      "why": "So you decide how careful I am."
+    },
+    {
+      "key": "shop.delivery",
+      "ask": "How do you like deliveries? Fast, cheapest, a pickup point, or fewer parcels bundled together.",
+      "save": "shopping/profile.md",
+      "why": "So delivery fits your day."
+    },
+    {
+      "key": "shop.offers",
+      "ask": "Would you like offers from trusted shops in the things you buy, and how often?",
+      "save": "shopping/profile.md",
+      "why": "So you hear about good offers, never spam."
+    },
+    {
+      "key": "you.member-cards",
+      "ask": "Do you have accounts or memberships at shops you use, like loyalty cards or member clubs? Names only.",
+      "save": "memory/accounts.md",
+      "why": "So you always get member prices and points."
+    },
+    {
+      "key": "shop.join",
+      "ask": "Would you be open to joining a shop's programme when it saves you money? I'd always ask first.",
+      "save": "shopping/profile.md",
+      "why": "So you don't miss member discounts."
+    }
+  ],
+  "later": [
+    {
+      "key": "shop.link",
+      "ask": "Want to link a shop account, so I can see your points, orders and member prices? You sign in on the shop's own page; I never see your password.",
+      "when": "the first purchase at a shop where they have an account",
+      "save": "shopping/profile.md"
+    }
+  ]
+}

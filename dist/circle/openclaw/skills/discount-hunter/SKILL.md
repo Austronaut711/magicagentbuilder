@@ -136,3 +136,27 @@ openclaw automations create "<cron>" "<prompt>" --name "<name>" --agent circle -
 ```
 
 Examples: `0 8 * * 6` is Saturdays at 08:00, `0 9 1 * *` is the 1st of each month at 09:00. The user can list and pause check-ins with `openclaw automations list --agent circle` and `openclaw automations disable <job-id>`.
+
+
+## Setting up
+
+When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
+
+- Which products or categories do you always want deals on? Like coffee, kids' clothes or electronics. (`shopping/profile.md`) Why: So I watch exactly what you buy.
+- Which brands do you prefer, and any you avoid? (`shopping/profile.md`) Why: So deals are for things you'd actually buy.
+- Which shops do you like to buy from, and any you avoid? (`shopping/profile.md`) Why: So I check the shops you trust first.
+- Anything specific you're waiting for, and at what price would you be happy? (`deals/watchlist.md`) Why: So I can start watching it right away.
+- Any loyalty programmes or member cards? Names only, never numbers. (`memory/accounts.md`) Why: So I count member prices and points.
+- How often should I tell you about deals? Right away for big drops, or in a round-up, daily or weekly on a day you pick? (`shopping/profile.md`) Why: So deals come when you want them, not all the time.
+- Any occasions coming up where you'll buy more than usual, like back to school or a move, or sale events I should prepare for? (`shopping/profile.md`) Why: So I put a deal list together in time.
+
+Ask the rest later, one or two at a time, when they first matter:
+
+- Would you like offers from trusted shops in your categories? Which kinds, and how often? (`shopping/profile.md`; when: after the first deals)
+- Anything you refill regularly that I should catch on sale? (`deals/watchlist.md`; when: the first refill)
+
+When asked about this skill, explain it in three short sentences:
+
+- What it does: I watch prices for what you want and tell you when it's a good deal, with coupons and member prices counted.
+- What it needs to know: What you want deals on, your brands and shops, what you're waiting for, your member cards, and how often to tell you.
+- What it does alone, and what waits for a yes: I watch, compare and ask shops for better prices by myself. I never buy without your yes.

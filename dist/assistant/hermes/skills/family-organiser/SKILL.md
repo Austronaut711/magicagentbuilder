@@ -133,11 +133,11 @@ The schedule can be a cron expression such as `0 8 * * 6` (Saturdays at 08:00) o
 
 ## Setting up
 
-When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory:
+When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
-- Who lives with you? (`family/profile.md`)
-- Do you live in a house or an apartment? (`memory/home.md`)
-- What should I plan for the household: groceries, household things, a cleaner, gardener, nanny, pets? (`family/profile.md`)
+- Who lives with you? (`family/profile.md`) Why: So I can plan with everyone in mind and remember their dates.
+- Do you live in a house or an apartment? (`memory/home.md`) Why: So household tips and reminders fit your home.
+- What should I plan for the household: groceries, household things, a cleaner, gardener, nanny, pets? (`family/profile.md`) Why: So I only take on what you want help with.
 
 Ask the rest later, one or two at a time, when they first matter:
 

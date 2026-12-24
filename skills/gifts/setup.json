@@ -1,0 +1,47 @@
+{
+  "explain": {
+    "does": "I remember the people you give to, suggest ideas in time and within budget, and buy at the best moment.",
+    "needs": "Who you give to, your budget, and how early I should remind you.",
+    "alone": "I remember, suggest and watch prices by myself. I buy only after your yes."
+  },
+  "start": [
+    {
+      "key": "gifts.people",
+      "ask": "Who do you usually give gifts to? Family, friends, colleagues.",
+      "save": "gifts/profile.md",
+      "why": "So I can remind you of their dates and ideas in time."
+    },
+    {
+      "key": "gifts.budget",
+      "ask": "What budget feels right, per person or per occasion?",
+      "save": "gifts/profile.md",
+      "why": "So ideas fit what you want to spend."
+    },
+    {
+      "key": "gifts.remind",
+      "ask": "Should I remind you before birthdays and holidays, and how early?",
+      "save": "gifts/profile.md",
+      "why": "So nothing comes as a surprise."
+    },
+    {
+      "key": "gifts.watch",
+      "ask": "Should I start watching prices for gift ideas early, so we buy at the best moment?",
+      "save": "gifts/profile.md",
+      "why": "So you pay less, with time to spare."
+    }
+  ],
+  "later": [
+    {
+      "key": "gifts.tastes",
+      "ask": "What does this person like, and their sizes if it's clothes?",
+      "when": "the first gift for each person",
+      "save": "people/<name>.md"
+    },
+    {
+      "key": "gifts.kind",
+      "ask": "Things or experiences, or both?",
+      "when": "the first gift idea",
+      "save": "gifts/profile.md"
+    }
+  ]
+}

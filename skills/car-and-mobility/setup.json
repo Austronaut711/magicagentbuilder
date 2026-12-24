@@ -1,0 +1,93 @@
+{
+  "explain": {
+    "does": "I look after your cars: service, inspection, tyres, tolls, parking, fuel and charging, and what the car costs you each month.",
+    "needs": "Your cars, their next due dates, where you drive, what you pay regularly, and whether you drive for work.",
+    "alone": "I keep dates, collect bills and remind by myself. I book, buy or pay nothing without your yes."
+  },
+  "intro": "I can take care of a lot around your car: service and inspection dates, tyres, tolls and vignettes, parking, fuel and charging, and the costs, from leasing and tax to fuel, with bills picked up from your mail. If you drive for work, I keep a simple logbook too. Want me to explain any of that first, or shall we start?",
+  "start": [
+    {
+      "key": "car.vehicles",
+      "ask": "Which car or cars do you have? Make, model, and petrol, diesel, hybrid or electric.",
+      "save": "mobility/vehicles.md",
+      "why": "So reminders, fuel or charging fit each car."
+    },
+    {
+      "key": "car.due",
+      "ask": "When are the next service and inspection due, and roughly how many kilometres is it on?",
+      "save": "mobility/vehicles.md",
+      "why": "So I can remind you in time. Service often goes by kilometres."
+    },
+    {
+      "key": "car.countries",
+      "ask": "Which countries do you drive in?",
+      "save": "mobility/profile.md",
+      "why": "So vignettes and toll passes never run out."
+    },
+    {
+      "key": "car.costs",
+      "ask": "What do you pay for the car regularly? Leasing or a loan, tax, insurance, and when each is due.",
+      "save": "mobility/vehicles.md",
+      "why": "So I remind you before each payment and show what the car costs you."
+    },
+    {
+      "key": "car.business",
+      "ask": "Do you also use the car for work?",
+      "save": "mobility/profile.md",
+      "why": "So I can keep a logbook and split costs between work and private."
+    }
+  ],
+  "later": [
+    {
+      "key": "you.getting-around",
+      "ask": "How do you usually get around: car, public transport, taxi or ride app, bike, or a mix?",
+      "when": "the first trip plan",
+      "save": "profile.md",
+      "why": "So I plan rides and when to leave the way you travel."
+    },
+    {
+      "key": "car.logbook",
+      "ask": "How should I log work trips: you tell me, or I suggest them from your calendar to confirm?",
+      "when": "the first work trip",
+      "only": "they use the car for work",
+      "save": "mobility/profile.md"
+    },
+    {
+      "key": "car.tyres",
+      "ask": "Summer and winter tyres: which size, and where are they stored?",
+      "when": "before the tyre change season",
+      "save": "mobility/vehicles.md"
+    },
+    {
+      "key": "car.parking",
+      "ask": "Where do you park at home and at work? Any resident permit?",
+      "when": "the first parking question",
+      "save": "mobility/profile.md"
+    },
+    {
+      "key": "car.fuel",
+      "ask": "Which fuel or charging cards or apps do you use? Names only.",
+      "when": "the first fuel or charging question",
+      "save": "memory/accounts.md"
+    },
+    {
+      "key": "car.bills",
+      "ask": "Should I pick up car bills from your mail, like tax, leasing or insurance?",
+      "when": "the first car bill",
+      "only": "the inbox is connected",
+      "save": "mobility/profile.md"
+    },
+    {
+      "key": "car.rental",
+      "ask": "For rentals: what size of car do you usually need?",
+      "when": "the first rental",
+      "save": "mobility/profile.md"
+    },
+    {
+      "key": "car.pass",
+      "ask": "Do you have a transit pass or monthly ticket?",
+      "when": "the first public transport question",
+      "save": "mobility/profile.md"
+    }
+  ]
+}

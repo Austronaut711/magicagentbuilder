@@ -3,7 +3,8 @@
     "date": "2026-12-24",
     "what": [
       "A ride or transfer to the airport or station is booked through the Bookings skill",
-      "Says why it asks each of its first questions."
+      "Says why it asks each of its first questions.",
+      "Asks where you usually start your trips from, once for Travel and Business travel."
     ]
   }
 ]

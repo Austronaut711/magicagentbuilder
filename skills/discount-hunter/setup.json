@@ -1,0 +1,65 @@
+{
+  "explain": {
+    "does": "I watch prices for what you want and tell you when it's a good deal, with coupons and member prices counted.",
+    "needs": "What you want deals on, your brands and shops, what you're waiting for, your member cards, and how often to tell you.",
+    "alone": "I watch, compare and ask shops for better prices by myself. I never buy without your yes."
+  },
+  "start": [
+    {
+      "key": "deals.categories",
+      "ask": "Which products or categories do you always want deals on? Like coffee, kids' clothes or electronics.",
+      "save": "shopping/profile.md",
+      "why": "So I watch exactly what you buy."
+    },
+    {
+      "key": "you.brands",
+      "ask": "Which brands do you prefer, and any you avoid?",
+      "save": "shopping/profile.md",
+      "why": "So deals are for things you'd actually buy."
+    },
+    {
+      "key": "you.shops",
+      "ask": "Which shops do you like to buy from, and any you avoid?",
+      "save": "shopping/profile.md",
+      "why": "So I check the shops you trust first."
+    },
+    {
+      "key": "deals.waiting",
+      "ask": "Anything specific you're waiting for, and at what price would you be happy?",
+      "save": "deals/watchlist.md",
+      "why": "So I can start watching it right away."
+    },
+    {
+      "key": "you.member-cards",
+      "ask": "Any loyalty programmes or member cards? Names only, never numbers.",
+      "save": "memory/accounts.md",
+      "why": "So I count member prices and points."
+    },
+    {
+      "key": "deals.rhythm",
+      "ask": "How often should I tell you about deals? Right away for big drops, or in a round-up, daily or weekly on a day you pick?",
+      "save": "shopping/profile.md",
+      "why": "So deals come when you want them, not all the time."
+    },
+    {
+      "key": "deals.occasions",
+      "ask": "Any occasions coming up where you'll buy more than usual, like back to school or a move, or sale events I should prepare for?",
+      "save": "shopping/profile.md",
+      "why": "So I put a deal list together in time."
+    }
+  ],
+  "later": [
+    {
+      "key": "deals.offers",
+      "ask": "Would you like offers from trusted shops in your categories? Which kinds, and how often?",
+      "when": "after the first deals",
+      "save": "shopping/profile.md"
+    },
+    {
+      "key": "deals.refills",
+      "ask": "Anything you refill regularly that I should catch on sale?",
+      "when": "the first refill",
+      "save": "deals/watchlist.md"
+    }
+  ]
+}

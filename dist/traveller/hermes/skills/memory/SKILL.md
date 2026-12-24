@@ -525,11 +525,11 @@ The schedule can be a cron expression such as `0 8 * * 6` (Saturdays at 08:00) o
 
 ## Setting up
 
-When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory:
+When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
-- Who lives with you? Names, and birthdays if they know them. A partner's wedding day and other days to remember. (`people/<name>.md`)
-- Is this for your private life only, or also for your work or business? (`profile.md`)
-- What should I help you with most right now? (`memory.md`)
+- Who lives with you? Names, and birthdays if they know them. A partner's wedding day and other days to remember. (`people/<name>.md`) Why: So I can plan with everyone in mind and remember their dates.
+- Is this for your private life only, or also for your work or business? (`profile.md`) Why: So I know whether to help with work things too.
+- What should I help you with most right now? (`memory.md`) Why: So I start with what matters most to you.
 
 Ask the rest later, one or two at a time, when they first matter:
 

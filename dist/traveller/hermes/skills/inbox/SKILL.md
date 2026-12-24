@@ -62,9 +62,9 @@ Save drafts in mail account: no
 
 ## Setting up
 
-When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory:
+When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
-- Should I connect your mail now, or later? (Skip this if it's already connected.) (`inbox/profile.md`)
+- Should I connect your mail now, or later? (Skip this if it's already connected.) (`inbox/profile.md`) Why: So I can sort your real mail and draft replies.
 
 Ask the rest later, one or two at a time, when they first matter:
 

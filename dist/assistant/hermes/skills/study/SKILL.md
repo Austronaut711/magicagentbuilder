@@ -109,3 +109,31 @@ Create a check-in only after the user agrees to its rhythm. In chat, use:
 ```
 
 The schedule can be a cron expression such as `0 8 * * 6` (Saturdays at 08:00) or an interval such as `every 1w`. Check that the machine's time zone matches the one in `profile.md`, and tell the user if it does not.
+
+
+## Setting up
+
+First say: "I can help you a lot with your studies: putting exams and deadlines in your calendar, planning revision back from each exam, turning notes into flashcards, summarising lectures and quizzing you. Want me to explain any of that first, or shall we start?"
+
+Ask which of these areas they want: deadlines, exams, understanding, motivation. Ask an area's questions only if they picked it. After each area, say what else you can do and offer it, until everything is set up or they say it's fine for now.
+
+When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
+
+- Where would help make the biggest difference for you? Staying on top of deadlines, revising for exams, understanding the material, or keeping motivated? (`study/profile.md`) Why: So we start where it helps you most.
+- What are you studying, and where? (`study/profile.md`) Why: So I know your subjects and your courses.
+- When are your exams and big deadlines? (`study/deadlines.md`; area: deadlines) Why: So I can plan back from them.
+- Which exams are coming, and which topics feel hardest? (`study/plan.md`; area: exams) Why: So revision starts with what you need most.
+- How do you study best? Flashcards, summaries, quizzes, or in a group. (`study/profile.md`; area: understanding) Why: So I prepare it that way.
+- How many hours a week can you study, and when? (`study/profile.md`; area: exams) Why: So the plan fits your week.
+- What usually gets in the way, and what helps you keep going? (`study/profile.md`; area: motivation) Why: So I check in the way that helps you.
+
+Ask the rest later, one or two at a time, when they first matter:
+
+- Should I connect your university portal or course pages? (`study/profile.md`; when: the first deadline)
+- Do you study with others I should plan with? (`study/profile.md`; when: the first group session)
+
+When asked about this skill, explain it in three short sentences:
+
+- What it does: I put your exams and deadlines in your calendar, plan revision back from each exam, make flashcards and quiz you.
+- What it needs to know: Where you need help, what you study, your exam dates, and how you study best.
+- What it does alone, and what waits for a yes: I plan, remind and quiz by myself. I submit or send nothing without your yes.

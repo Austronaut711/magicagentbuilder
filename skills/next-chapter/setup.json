@@ -1,0 +1,53 @@
+{
+  "explain": {
+    "does": "I help you think a big change through and turn it into small steps, and check in so it doesn't get lost.",
+    "needs": "What your next chapter might be, where you stand now, and how soon you want things to change.",
+    "alone": "I think it through with you and check in. I never decide for you."
+  },
+  "start": [
+    {
+      "key": "chapter.what",
+      "ask": "What would your next chapter be? Or, if you don't know yet, what would you like to be different?",
+      "save": "nextchapter/compass.md",
+      "why": "Your own words are the start; there's no wrong answer."
+    },
+    {
+      "key": "chapter.now",
+      "ask": "Where are you now, and how do you feel about it? Happy and wanting more, or unhappy and wanting a change?",
+      "save": "nextchapter/compass.md",
+      "why": "So the steps fit where you really are."
+    },
+    {
+      "key": "chapter.when",
+      "ask": "How soon? Something to change quickly, a longer-term plan, or just thinking it through for now?",
+      "save": "nextchapter/compass.md",
+      "why": "So I go at your pace."
+    },
+    {
+      "key": "chapter.matters",
+      "ask": "What matters most to you right now? Time, money, security, meaning, people.",
+      "save": "nextchapter/compass.md",
+      "why": "So the options fit your life."
+    },
+    {
+      "key": "chapter.checkins",
+      "ask": "How often would you like me to check in on this?",
+      "save": "nextchapter/compass.md",
+      "why": "So it stays with you, without pressure."
+    }
+  ],
+  "later": [
+    {
+      "key": "chapter.skills",
+      "ask": "What are you good at, and what have you done so far?",
+      "when": "the first options",
+      "save": "nextchapter/compass.md"
+    },
+    {
+      "key": "chapter.tried",
+      "ask": "What have you already tried, and what's holding you back?",
+      "when": "the first plan",
+      "save": "nextchapter/compass.md"
+    }
+  ]
+}

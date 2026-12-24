@@ -73,3 +73,25 @@ Create a check-in only after the user agrees to its rhythm. In chat, use:
 ```
 
 The schedule can be a cron expression such as `0 8 * * 6` (Saturdays at 08:00) or an interval such as `every 1w`. Check that the machine's time zone matches the one in `profile.md`, and tell the user if it does not.
+
+
+## Setting up
+
+When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
+
+- Which insurance policies do you have? Just the kinds, like health, car, home, liability, life, travel. (`insurance/cover.md`) Why: So I know what to look at.
+- Can you show me each policy, as a photo or a PDF? One at a time is fine. (`insurance/cover.md`) Why: From it I take what's covered, the price and the dates. The policy number stays in the document.
+- Who else is covered? Partner, kids, the car, the house. (`insurance/cover.md`) Why: So I can spot gaps and double cover.
+- Should I compare offers before each renewal, and remind you in time to cancel? (`insurance/cover.md`) Why: So you can switch in time when there's something better.
+- Are you open to insurance offers? I'll check each one against your policies and only tell you when one is really better. (`insurance/cover.md`) Why: So you hear only about offers worth it.
+
+Ask the rest later, one or two at a time, when they first matter:
+
+- Should I pick up insurance bills from your mail? (`insurance/cover.md`; when: the first insurance bill; only if the inbox is connected)
+- Anything changing soon, like a move, a new car or a baby? (`insurance/cover.md`; when: once a year)
+
+When asked about this skill, explain it in three short sentences:
+
+- What it does: I keep a simple list of your policies, spot gaps and double cover, and compare offers before each renewal.
+- What it needs to know: Your policies, as a photo or PDF, who's covered, and whether you want offers checked for you.
+- What it does alone, and what waits for a yes: I read, compare and remind by myself. I cancel, switch or sign nothing without your yes.

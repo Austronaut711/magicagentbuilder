@@ -89,3 +89,24 @@ Create a check-in only after the user agrees to its rhythm. In chat, use:
 ```
 
 The schedule can be a cron expression such as `0 8 * * 6` (Saturdays at 08:00) or an interval such as `every 1w`. Check that the machine's time zone matches the one in `profile.md`, and tell the user if it does not.
+
+
+## Setting up
+
+When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
+
+- Where do you usually shop online? (`claims/profile.md`) Why: So I can track orders and return deadlines there.
+- Should I find order confirmations in your mail by myself? (`claims/profile.md`) Why: So no order or deadline slips through.
+- Do you often order several sizes or options and send some back? (`claims/profile.md`) Why: So I keep every return window and refund in view.
+- Should I remind you before return deadlines, and how early? (`claims/profile.md`) Why: So nothing is kept by accident.
+
+Ask the rest later, one or two at a time, when they first matter:
+
+- Should I keep warranties for bigger items, like electronics or furniture? (`claims/profile.md`; when: the first bigger purchase)
+- How do you prefer refunds: back to the card, or store credit? (`claims/profile.md`; when: the first return)
+
+When asked about this skill, explain it in three short sentences:
+
+- What it does: I track your orders, catch return deadlines, prepare returns and chase refunds until the money is back.
+- What it needs to know: Where you shop, whether I may read order mails, and whether you often send things back.
+- What it does alone, and what waits for a yes: I track, prepare and remind by myself. I send claims or messages only after your yes.

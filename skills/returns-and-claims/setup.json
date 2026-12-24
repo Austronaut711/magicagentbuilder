@@ -1,0 +1,47 @@
+{
+  "explain": {
+    "does": "I track your orders, catch return deadlines, prepare returns and chase refunds until the money is back.",
+    "needs": "Where you shop, whether I may read order mails, and whether you often send things back.",
+    "alone": "I track, prepare and remind by myself. I send claims or messages only after your yes."
+  },
+  "start": [
+    {
+      "key": "claims.shops",
+      "ask": "Where do you usually shop online?",
+      "save": "claims/profile.md",
+      "why": "So I can track orders and return deadlines there."
+    },
+    {
+      "key": "claims.inbox",
+      "ask": "Should I find order confirmations in your mail by myself?",
+      "save": "claims/profile.md",
+      "why": "So no order or deadline slips through."
+    },
+    {
+      "key": "claims.often",
+      "ask": "Do you often order several sizes or options and send some back?",
+      "save": "claims/profile.md",
+      "why": "So I keep every return window and refund in view."
+    },
+    {
+      "key": "claims.remind",
+      "ask": "Should I remind you before return deadlines, and how early?",
+      "save": "claims/profile.md",
+      "why": "So nothing is kept by accident."
+    }
+  ],
+  "later": [
+    {
+      "key": "claims.warranty",
+      "ask": "Should I keep warranties for bigger items, like electronics or furniture?",
+      "when": "the first bigger purchase",
+      "save": "claims/profile.md"
+    },
+    {
+      "key": "claims.refund",
+      "ask": "How do you prefer refunds: back to the card, or store credit?",
+      "when": "the first return",
+      "save": "claims/profile.md"
+    }
+  ]
+}

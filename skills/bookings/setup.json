@@ -1,0 +1,73 @@
+{
+  "explain": {
+    "does": "I book what you do locally: tables, rides, appointments, tickets and activities, and look after each booking until it's over.",
+    "needs": "Your taste in restaurants, how you get around, and your regular places like your hairdresser or dentist.",
+    "alone": "I search, suggest and remind by myself. I book, change or cancel only after your yes, and I never pay."
+  },
+  "start": [
+    {
+      "key": "bookings.places",
+      "ask": "Do you have favourite restaurants or places you book often?",
+      "save": "bookings/profile.md",
+      "why": "So I can offer them first."
+    },
+    {
+      "key": "bookings.dining",
+      "ask": "How many of you usually go, and at what time do you like to eat?",
+      "save": "bookings/profile.md",
+      "why": "So I don't have to ask each time."
+    },
+    {
+      "key": "bookings.food",
+      "ask": "Any cuisines you love, a price level you like, or food you avoid?",
+      "save": "bookings/profile.md",
+      "why": "So I only suggest places that fit."
+    }
+  ],
+  "later": [
+    {
+      "key": "you.getting-around",
+      "ask": "How do you usually get around: car, public transport, taxi or ride app, bike, or a mix?",
+      "when": "the first ride or the first time I work out when to leave",
+      "save": "profile.md",
+      "why": "So I plan rides and when to leave the way you travel."
+    },
+    {
+      "key": "bookings.ride-app",
+      "ask": "Which ride app or taxi do you use, if any?",
+      "when": "the first ride",
+      "only": "they use taxis or ride apps",
+      "save": "bookings/profile.md"
+    },
+    {
+      "key": "bookings.providers",
+      "ask": "Who are your regular places for appointments: hairdresser, doctor, dentist, others?",
+      "when": "the first appointment",
+      "save": "memory/services.md"
+    },
+    {
+      "key": "bookings.rhythm",
+      "ask": "Anything you book on a rhythm, like a haircut every six weeks?",
+      "when": "the first appointment",
+      "save": "bookings/profile.md"
+    },
+    {
+      "key": "bookings.times",
+      "ask": "Which times suit you for appointments?",
+      "when": "the first appointment",
+      "save": "bookings/profile.md"
+    },
+    {
+      "key": "bookings.home-help",
+      "ask": "Anyone who helps at home or with the family, like a cleaner, babysitter or vet?",
+      "when": "the first booking of that kind",
+      "save": "memory/services.md"
+    },
+    {
+      "key": "bookings.tickets",
+      "ask": "For tickets: where do you like to sit, and what do you usually spend?",
+      "when": "the first tickets",
+      "save": "bookings/profile.md"
+    }
+  ]
+}

@@ -91,3 +91,24 @@ Create a check-in only after the user agrees to its rhythm. In chat, use:
 ```
 
 The schedule can be a cron expression such as `0 8 * * 6` (Saturdays at 08:00) or an interval such as `every 1w`. Check that the machine's time zone matches the one in `profile.md`, and tell the user if it does not.
+
+
+## Setting up
+
+When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
+
+- What topics do you want to read about? Anything from tech to football to cooking. (`digest/profile.md`) Why: So the digest only brings what interests you.
+- How often, and when? A short daily read in the morning, or a longer one on Sunday? (`digest/profile.md`) Why: So it fits your routine.
+- Any sources you love or never want to see? If you're not sure, I can suggest some for your topics. (`digest/profile.md`) Why: So it comes from places you trust.
+- Should I suggest new sources now and then? New ones are marked, and you keep or drop them with a word. (`digest/profile.md`) Why: So your digest keeps getting better.
+
+Ask the rest later, one or two at a time, when they first matter:
+
+- Which languages do you read in? (`digest/profile.md`; when: the first digest)
+- Short summaries or full articles? Podcasts or videos too? (`digest/profile.md`; when: after the first few digests)
+
+When asked about this skill, explain it in three short sentences:
+
+- What it does: I bring you a personal read on what interests you: stories, reviews and news, with one surprise.
+- What it needs to know: Your topics, when you want to read, and the sources you trust or avoid.
+- What it does alone, and what waits for a yes: I read, pick and summarise by myself. I never post, subscribe or buy.

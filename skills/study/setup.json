@@ -1,0 +1,77 @@
+{
+  "explain": {
+    "does": "I put your exams and deadlines in your calendar, plan revision back from each exam, make flashcards and quiz you.",
+    "needs": "Where you need help, what you study, your exam dates, and how you study best.",
+    "alone": "I plan, remind and quiz by myself. I submit or send nothing without your yes."
+  },
+  "intro": "I can help you a lot with your studies: putting exams and deadlines in your calendar, planning revision back from each exam, turning notes into flashcards, summarising lectures and quizzing you. Want me to explain any of that first, or shall we start?",
+  "areas": [
+    "deadlines",
+    "exams",
+    "understanding",
+    "motivation"
+  ],
+  "start": [
+    {
+      "key": "study.help",
+      "ask": "Where would help make the biggest difference for you? Staying on top of deadlines, revising for exams, understanding the material, or keeping motivated?",
+      "save": "study/profile.md",
+      "why": "So we start where it helps you most."
+    },
+    {
+      "key": "study.what",
+      "ask": "What are you studying, and where?",
+      "save": "study/profile.md",
+      "why": "So I know your subjects and your courses."
+    },
+    {
+      "key": "study.dates",
+      "ask": "When are your exams and big deadlines?",
+      "area": "deadlines",
+      "save": "study/deadlines.md",
+      "why": "So I can plan back from them."
+    },
+    {
+      "key": "study.exams",
+      "ask": "Which exams are coming, and which topics feel hardest?",
+      "area": "exams",
+      "save": "study/plan.md",
+      "why": "So revision starts with what you need most."
+    },
+    {
+      "key": "study.how",
+      "ask": "How do you study best? Flashcards, summaries, quizzes, or in a group.",
+      "area": "understanding",
+      "save": "study/profile.md",
+      "why": "So I prepare it that way."
+    },
+    {
+      "key": "study.time",
+      "ask": "How many hours a week can you study, and when?",
+      "area": "exams",
+      "save": "study/profile.md",
+      "why": "So the plan fits your week."
+    },
+    {
+      "key": "study.motivation",
+      "ask": "What usually gets in the way, and what helps you keep going?",
+      "area": "motivation",
+      "save": "study/profile.md",
+      "why": "So I check in the way that helps you."
+    }
+  ],
+  "later": [
+    {
+      "key": "study.portal",
+      "ask": "Should I connect your university portal or course pages?",
+      "when": "the first deadline",
+      "save": "study/profile.md"
+    },
+    {
+      "key": "study.partners",
+      "ask": "Do you study with others I should plan with?",
+      "when": "the first group session",
+      "save": "study/profile.md"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "explain": {
+    "does": "I bring you a personal read on what interests you: stories, reviews and news, with one surprise.",
+    "needs": "Your topics, when you want to read, and the sources you trust or avoid.",
+    "alone": "I read, pick and summarise by myself. I never post, subscribe or buy."
+  },
+  "start": [
+    {
+      "key": "digest.topics",
+      "ask": "What topics do you want to read about? Anything from tech to football to cooking.",
+      "save": "digest/profile.md",
+      "why": "So the digest only brings what interests you."
+    },
+    {
+      "key": "digest.rhythm",
+      "ask": "How often, and when? A short daily read in the morning, or a longer one on Sunday?",
+      "save": "digest/profile.md",
+      "why": "So it fits your routine."
+    },
+    {
+      "key": "digest.sources",
+      "ask": "Any sources you love or never want to see? If you're not sure, I can suggest some for your topics.",
+      "save": "digest/profile.md",
+      "why": "So it comes from places you trust."
+    },
+    {
+      "key": "digest.discover",
+      "ask": "Should I suggest new sources now and then? New ones are marked, and you keep or drop them with a word.",
+      "save": "digest/profile.md",
+      "why": "So your digest keeps getting better."
+    }
+  ],
+  "later": [
+    {
+      "key": "digest.language",
+      "ask": "Which languages do you read in?",
+      "when": "the first digest",
+      "save": "digest/profile.md"
+    },
+    {
+      "key": "digest.form",
+      "ask": "Short summaries or full articles? Podcasts or videos too?",
+      "when": "after the first few digests",
+      "save": "digest/profile.md"
+    }
+  ]
+}

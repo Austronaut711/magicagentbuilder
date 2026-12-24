@@ -130,3 +130,24 @@ Schedule it for the four dates above, for example `0 9 1 2,5,10 *` and `0 9 15 8
 ## Scheduling check-ins
 
 You can't create a recurring schedule from inside this skill. Give the user the prompt and the rhythm, and suggest they set it up as a scheduled task in their Claude app if it offers one. Until then, run a check-in whenever the user asks for it, for example "do my routine shopping check-in".
+
+
+## Setting up
+
+When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
+
+- How would you describe your style? Or show me a few photos of outfits you like. (`style/profile.md`) Why: So picks fit you.
+- What are your sizes for tops, trousers and shoes, and at which brands do they fit best? (`style/profile.md`) Why: So things fit the first time, and fewer go back.
+- What's your budget for clothes, roughly per season or per piece? (`style/profile.md`) Why: So ideas fit what you want to spend.
+- Should I do a check before each season of what you have and what's missing? (`style/profile.md`) Why: So you buy what you really need.
+
+Ask the rest later, one or two at a time, when they first matter:
+
+- Colours that suit you, or that you never wear? (`style/profile.md`; when: the first picks)
+- Occasions you dress for, like work, events or sport? (`style/profile.md`; when: the first picks)
+
+When asked about this skill, explain it in three short sentences:
+
+- What it does: I know your style, sizes and wardrobe, so picks really fit, with a check before each season.
+- What it needs to know: Your style, your sizes per brand, your budget, and whether you want a season check.
+- What it does alone, and what waits for a yes: I suggest and compare by myself. I buy only after your yes.

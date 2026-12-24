@@ -146,3 +146,27 @@ openclaw automations create "<cron>" "<prompt>" --name "<name>" --agent assistan
 ```
 
 Examples: `0 8 * * 6` is Saturdays at 08:00, `0 9 1 * *` is the 1st of each month at 09:00. The user can list and pause check-ins with `openclaw automations list --agent assistant` and `openclaw automations disable <job-id>`.
+
+
+## Setting up
+
+When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
+
+- What's your goal, and is there a date? A race, a weight, a sport, or just getting fitter. (`fitness/profile.md`) Why: So the plan works back from it.
+- Where are you now? Just starting, doing sport now and then, training regularly, or training for something specific. (`fitness/profile.md`) Why: So the plan starts at your level.
+- What do you do now, and how often? Running, gym, cycling, team sport. (`fitness/profile.md`) Why: So the plan builds on what you already do.
+- How many days a week can you train, and when? (`fitness/profile.md`) Why: So sessions fit your week and calendar.
+- Any injuries or limits I should know about? (`fitness/profile.md`) Why: So I never plan anything that hurts.
+
+Ask the rest later, one or two at a time, when they first matter:
+
+- What equipment or gym do you have access to? (`fitness/profile.md`; when: the first plan)
+- Should I help with sports nutrition and check supplements you take? (`fitness/profile.md`; when: after the first weeks)
+- Do you use a watch or app I should read sessions from? (`fitness/profile.md`; when: the first logged session)
+- How do you like to log: a word after training, or a weekly check? (`fitness/profile.md`; when: the first session)
+
+When asked about this skill, explain it in three short sentences:
+
+- What it does: I build a training plan to your goal and adjust it to how your sessions go, with food and recovery that fit.
+- What it needs to know: Your goal, your level, what you do now, when you can train, and any injuries.
+- What it does alone, and what waits for a yes: I plan, track and adjust by myself. I never replace your doctor, and I buy nothing without your yes.

@@ -17,15 +17,24 @@ const errors = [];
 
 // ---------- load and validate ----------
 // setup.json (optional): what a skill says about itself, and what it asks when it is turned on
-// ("start", at most three) and later, when it is first needed. Keys are shared across skills,
-// so a question answered for one skill is never asked again by another.
+// ("start", as many as the skill needs, at most ten) and later, when it is first needed. Keys are shared
+// across skills, so a question answered for one skill is never asked again by another; a shared key keeps
+// one memory file. "only" asks a question only when its condition holds ("renting"). A bigger skill may
+// open with "intro" (what it can do, offering to explain first) and pick "areas": then a question with
+// "area" is asked only for an area the user picked, and after each area the agent offers the rest.
 const KEY = /^[a-z][a-z0-9-]*\.[a-z][a-z0-9-]*$/;
 const SAVE = /^([a-z0-9-]+\/)?[a-z0-9<>-]+\.md$/;
+const savedAt = new Map();
+const warnings = [];
 function checkSetup(dir, s) {
   const out = [];
   for (const k of ["does", "needs", "alone"])
     if (typeof s.explain?.[k] !== "string" || !s.explain[k].trim()) out.push(`${dir}: setup.explain.${k} missing`);
-  if (!Array.isArray(s.start) || s.start.length > 3) out.push(`${dir}: setup.start must list at most 3 questions`);
+  if (!Array.isArray(s.start) || s.start.length < 1 || s.start.length > 10) out.push(`${dir}: setup.start must list 1-10 questions`);
+  if (s.intro !== undefined && (typeof s.intro !== "string" || !s.intro.trim() || s.intro.length > 500)) out.push(`${dir}: setup.intro must be 1-500 characters`);
+  const areas = s.areas ?? [];
+  if (s.areas !== undefined && (!Array.isArray(s.areas) || s.areas.length < 2 || s.areas.length > 10 || !s.areas.every((a) => typeof a === "string" && a.trim() && a.length <= 40)))
+    out.push(`${dir}: setup.areas must list 2-10 names of at most 40 characters`);
   if (!Array.isArray(s.later)) out.push(`${dir}: setup.later must be a list`);
   const seen = new Set();
   for (const [part, list] of [["start", s.start ?? []], ["later", s.later ?? []]]) {
@@ -37,6 +46,12 @@ function checkSetup(dir, s) {
       if (!SAVE.test(q.save ?? "")) out.push(`${dir}: setup ${q.key}: save must be a memory file like travel/profile.md`);
       if (part === "later" && (typeof q.when !== "string" || !q.when.trim())) out.push(`${dir}: setup ${q.key}: later questions need "when"`);
       if (q.why !== undefined && (typeof q.why !== "string" || !q.why.trim() || q.why.length > 160)) out.push(`${dir}: setup ${q.key}: why must be 1-160 characters`);
+      if (q.only !== undefined && (typeof q.only !== "string" || !q.only.trim() || q.only.length > 100)) out.push(`${dir}: setup ${q.key}: only must be 1-100 characters`);
+      if (q.area !== undefined && !areas.includes(q.area)) out.push(`${dir}: setup ${q.key}: area "${q.area}" is not in setup.areas`);
+      const shared = savedAt.get(q.key);
+      // A warning for now: memory and family-organiser already save people.household in two places.
+      if (shared && shared.save !== q.save) warnings.push(`${dir}: setup ${q.key} saves to ${q.save}, but ${shared.dir} saves it to ${shared.save}`);
+      else savedAt.set(q.key, { dir, save: q.save });
     }
   }
   return out;
@@ -87,6 +102,7 @@ for (const dir of readdirSync(join(root, "agents"))) {
   for (const s of meta.skills) if (!skills[s]) errors.push(`${dir}: unknown skill ${s}`);
   agents[dir] = { meta, rules: read(join(root, "agents", dir, "rules.md")), soul: read(join(root, "agents", dir, "soul.md")) };
 }
+for (const w of new Set(warnings)) console.warn(`warning: ${w}`);
 if (errors.length) {
   console.error(errors.join("\n"));
   process.exit(1);
@@ -129,8 +145,13 @@ function skillMd(fw, agent, skill) {
 // For frameworks that only read the skill text: the setup questions as a short section.
 function setupSection(s) {
   if (!s) return "";
-  const line = (q) => `- ${q.ask} (\`${q.save}\`${q.when ? `; when: ${q.when}` : ""})`;
-  return `\n\n## Setting up\n\nWhen the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory:\n\n${s.start.map(line).join("\n")}\n\nAsk the rest later, one or two at a time, when they first matter:\n\n${s.later.map(line).join("\n")}\n\nWhen asked about this skill, explain it in three short sentences:\n\n- What it does: ${s.explain.does}\n- What it needs to know: ${s.explain.needs}\n- What it does alone, and what waits for a yes: ${s.explain.alone}`;
+  const line = (q) =>
+    `- ${q.ask} (\`${q.save}\`${q.when ? `; when: ${q.when}` : ""}${q.only ? `; only if ${q.only}` : ""}${q.area ? `; area: ${q.area}` : ""})${q.why ? ` Why: ${q.why}` : ""}`;
+  const intro = s.intro ? `First say: "${s.intro}"\n\n` : "";
+  const areas = s.areas
+    ? `Ask which of these areas they want: ${s.areas.join(", ")}. Ask an area's questions only if they picked it. After each area, say what else you can do and offer it, until everything is set up or they say it's fine for now.\n\n`
+    : "";
+  return `\n\n## Setting up\n\n${intro}${areas}When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:\n\n${s.start.map(line).join("\n")}\n\nAsk the rest later, one or two at a time, when they first matter:\n\n${s.later.map(line).join("\n")}\n\nWhen asked about this skill, explain it in three short sentences:\n\n- What it does: ${s.explain.does}\n- What it needs to know: ${s.explain.needs}\n- What it does alone, and what waits for a yes: ${s.explain.alone}`;
 }
 
 function copySkill(fw, agent, out) {

@@ -88,10 +88,10 @@ Examples: `0 8 * * 6` is Saturdays at 08:00, `0 9 1 * *` is the 1st of each mont
 
 ## Setting up
 
-When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory:
+When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
-- When does your day start, and when should I bring your morning brief? Which days? (`brief/profile.md`)
-- When should I be quiet, unless you ask me? (`brief/profile.md`)
+- When does your day start, and when should I bring your morning brief? Which days? (`brief/profile.md`) Why: So your brief comes when it's useful, not too early.
+- When should I be quiet, unless you ask me? (`brief/profile.md`) Why: So I never disturb you when you don't want it.
 
 Ask the rest later, one or two at a time, when they first matter:
 
