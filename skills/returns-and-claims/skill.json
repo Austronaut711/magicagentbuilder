@@ -1,13 +1,29 @@
 {
   "name": "returns-and-claims",
   "description": "Track orders and deliveries, catch return deadlines, and handle returns, refunds, missing or damaged parcels and warranty claims until the money is back.",
+  "benefits": [
+    "Tracks orders and deliveries, and catches return deadlines before they pass",
+    "Handles returns, refunds, missing parcels and warranty claims",
+    "Follows up until the money is back"
+  ],
   "emoji": "📦",
-  "tags": ["returns", "refunds", "claims", "shopping", "assistant"],
+  "tags": [
+    "returns",
+    "refunds",
+    "claims",
+    "shopping",
+    "assistant"
+  ],
   "category": "shopping",
   "dataDir": "claims",
   "files": [],
   "mcpServers": {},
   "requiredTools": [],
-  "mustContain": ["Nothing is sent without a yes", "Rights from official sources", "Never give out bank or card details", "Signed receipts are evidence"],
+  "mustContain": [
+    "Nothing is sent without a yes",
+    "Rights from official sources",
+    "Never give out bank or card details",
+    "Signed receipts are evidence"
+  ],
   "setupNote": "Uses the inbox skill to find order confirmations, shipping and refund emails, and the Aildo plugin's receipts and shop agents for Aildo orders, if in use."
 }

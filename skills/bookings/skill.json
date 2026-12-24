@@ -1,6 +1,11 @@
 {
   "name": "bookings",
   "description": "Book tables, rides, appointments and tickets: asks like a person, suggests rated options, books via Aildo first after your yes, then reminds and follows up.",
+  "benefits": [
+    "Books your table, ride, appointment or tickets, through Aildo first, and says any fee before your yes",
+    "Remembers your usual places, times and who comes along, so it asks less each time",
+    "Puts each booking in your calendar, reminds you, tells you when to leave, and asks how it was"
+  ],
   "emoji": "📌",
   "tags": [
     "bookings",

@@ -1,6 +1,11 @@
 {
   "name": "whats-on",
   "description": "What's on around you: restaurants, concerts, opera, theatre, exhibitions, events and openings matched to your taste, at home and on trips.",
+  "benefits": [
+    "Finds restaurants, concerts, theatre and events near you that fit your taste",
+    "Tells you when a favourite artist plays or something you'd love opens",
+    "Says how far each place is and how to get there"
+  ],
   "emoji": "📍",
   "tags": [
     "local",

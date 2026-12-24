@@ -1,6 +1,11 @@
 {
   "name": "health-coach",
   "description": "A health coach for your own goal: a quick check of where you stand, food and activity plans, habits, logging and a weekly look at the trend.",
+  "benefits": [
+    "A quick check of where you stand, then food and activity plans for your goal",
+    "Helps you build habits and log them in seconds",
+    "A weekly look at the trend; it never replaces your doctor"
+  ],
   "emoji": "💚",
   "tags": [
     "health",

@@ -8,17 +8,20 @@
     {
       "key": "whatson.kinds",
       "ask": "What do you like going to: concerts, theatre, ballet, sport, exhibitions, parties?",
-      "save": "whats-on/profile.md"
+      "save": "whats-on/profile.md",
+      "why": "So I suggest only things you'd actually go to."
     },
     {
       "key": "whatson.music",
       "ask": "What music do you like? Any favourite bands or musicians?",
-      "save": "memory/interests.md"
+      "save": "memory/interests.md",
+      "why": "So I can tell you when an artist you like plays nearby."
     },
     {
       "key": "whatson.sport",
       "ask": "Any sport or team you follow?",
-      "save": "memory/interests.md"
+      "save": "memory/interests.md",
+      "why": "So I can tell you about the matches you care about."
     }
   ],
   "later": [

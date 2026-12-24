@@ -1,13 +1,24 @@
 {
   "name": "inbox",
   "description": "Triage the user's email: sort what needs them, draft replies in their voice, and send nothing without their yes.",
+  "benefits": [
+    "Connects your mail and sorts what really needs you",
+    "Drafts replies in your voice; nothing is sent without your yes",
+    "Tracks bills and puts newsletters in a weekly round-up"
+  ],
   "emoji": "📥",
-  "tags": ["email", "assistant", "triage"],
+  "tags": [
+    "email",
+    "assistant",
+    "triage"
+  ],
   "category": "productivity",
   "dataDir": "inbox",
   "files": [],
   "mcpServers": {},
   "requiredTools": [],
-  "mustContain": ["Never send without a yes"],
+  "mustContain": [
+    "Never send without a yes"
+  ],
   "setupNote": "Uses the email tool connected in your framework (for example a Gmail or Outlook MCP server or connector)."
 }

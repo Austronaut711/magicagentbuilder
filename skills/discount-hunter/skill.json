@@ -1,6 +1,11 @@
 {
   "name": "discount-hunter",
   "description": "Watch the user's wish list across the web and Aildo shops, and get the best price: alert on drops and deals, negotiate with Aildo shops. Never buys.",
+  "benefits": [
+    "Watches the things you want and tells you the moment they hit your price",
+    "Checks coupons and loyalty discounts before you buy",
+    "Asks Aildo shops to match a better price; it never buys by itself"
+  ],
   "emoji": "🏷️",
   "tags": [
     "shopping",

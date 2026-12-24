@@ -36,6 +36,7 @@ function checkSetup(dir, s) {
       if (typeof q.ask !== "string" || !q.ask.trim() || q.ask.length > 240) out.push(`${dir}: setup ${q.key}: ask must be 1-240 characters`);
       if (!SAVE.test(q.save ?? "")) out.push(`${dir}: setup ${q.key}: save must be a memory file like travel/profile.md`);
       if (part === "later" && (typeof q.when !== "string" || !q.when.trim())) out.push(`${dir}: setup ${q.key}: later questions need "when"`);
+      if (q.why !== undefined && (typeof q.why !== "string" || !q.why.trim() || q.why.length > 160)) out.push(`${dir}: setup ${q.key}: why must be 1-160 characters`);
     }
   }
   return out;
@@ -65,6 +66,11 @@ for (const dir of readdirSync(join(root, "skills"))) {
   const body = read(join(root, "skills", dir, "SKILL.body.md"));
   if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(meta.name)) errors.push(`${dir}: name must be kebab-case`);
   if (meta.description.length >= 160) errors.push(`${dir}: description must be under 160 characters`);
+  // What the user gets from it, said when the skill is suggested or its setup is offered: concrete, 2-4 lines.
+  if (!Array.isArray(meta.benefits) || meta.benefits.length < 2 || meta.benefits.length > 4)
+    errors.push(`${dir}: benefits must list 2-4 lines`);
+  for (const b of meta.benefits ?? [])
+    if (typeof b !== "string" || !b.trim() || b.length > 140) errors.push(`${dir}: each benefit 1-140 characters`);
   for (const t of meta.requiredTools) if (!body.includes(`\`${t}\``)) errors.push(`${dir}: tool ${t} not described`);
   for (const s of meta.mustContain) if (!body.includes(s)) errors.push(`${dir}: missing "${s}"`);
   for (const f of meta.files) if (!existsSync(join(root, "skills", dir, f))) errors.push(`${dir}: missing file ${f}`);

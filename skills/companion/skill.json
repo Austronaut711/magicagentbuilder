@@ -1,6 +1,11 @@
 {
   "name": "companion",
   "description": "The one voice for the whole agent: talk naturally and it pulls in the right skills, keeps a light daily rhythm, and coaches by asking, not telling.",
+  "benefits": [
+    "Talks with you in your language and pulls in the right skill for what you need",
+    "Keeps a light daily rhythm with check-ins you choose",
+    "Coaches by asking, not telling"
+  ],
   "emoji": "🤝",
   "tags": [
     "assistant",

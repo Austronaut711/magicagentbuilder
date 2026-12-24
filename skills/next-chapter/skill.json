@@ -1,8 +1,19 @@
 {
   "name": "next-chapter",
   "description": "For when someone feels stuck: find what matters, explore new directions (a new job, study, their own business), test them small, and plan 90 days.",
+  "benefits": [
+    "Helps you find what matters when you feel stuck",
+    "Breaks a big change into small, testable steps",
+    "Keeps track of what you tried and how it felt, and checks in now and then"
+  ],
   "emoji": "🧭",
-  "tags": ["purpose", "career", "business", "planning", "assistant"],
+  "tags": [
+    "purpose",
+    "career",
+    "business",
+    "planning",
+    "assistant"
+  ],
   "category": "personal",
   "dataDir": "nextchapter",
   "files": [],

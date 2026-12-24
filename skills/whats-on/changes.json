@@ -3,7 +3,8 @@
     "date": "2026-12-24",
     "what": [
       "Hands over to Bookings as soon as you want to book a table, a ticket or a ride",
-      "Asks how it was only for outings not booked through Bookings, so you're asked once"
+      "Asks how it was only for outings not booked through Bookings, so you're asked once",
+      "Says why it asks each of its first questions."
     ]
   }
 ]

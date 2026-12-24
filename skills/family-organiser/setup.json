@@ -8,17 +8,20 @@
     {
       "key": "people.household",
       "ask": "Who lives with you?",
-      "save": "family/profile.md"
+      "save": "family/profile.md",
+      "why": "So I can plan with everyone in mind and remember their dates."
     },
     {
       "key": "home.type",
       "ask": "Do you live in a house or an apartment?",
-      "save": "memory/home.md"
+      "save": "memory/home.md",
+      "why": "So household tips and reminders fit your home."
     },
     {
       "key": "family.organise",
       "ask": "What should I plan for the household: groceries, household things, a cleaner, gardener, nanny, pets?",
-      "save": "family/profile.md"
+      "save": "family/profile.md",
+      "why": "So I only take on what you want help with."
     }
   ],
   "later": [

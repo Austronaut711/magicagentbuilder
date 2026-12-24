@@ -8,17 +8,20 @@
     {
       "key": "people.household",
       "ask": "Who lives with you? Names, and birthdays if they know them. A partner's wedding day and other days to remember.",
-      "save": "people/<name>.md"
+      "save": "people/<name>.md",
+      "why": "So I can plan with everyone in mind and remember their dates."
     },
     {
       "key": "you.work",
       "ask": "Is this for your private life only, or also for your work or business?",
-      "save": "profile.md"
+      "save": "profile.md",
+      "why": "So I know whether to help with work things too."
     },
     {
       "key": "you.goals",
       "ask": "What should I help you with most right now?",
-      "save": "memory.md"
+      "save": "memory.md",
+      "why": "So I start with what matters most to you."
     }
   ],
   "later": [

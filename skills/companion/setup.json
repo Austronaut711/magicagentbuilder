@@ -8,17 +8,20 @@
     {
       "key": "bee.name",
       "ask": "How would you like to call me? HeyBee, the colour you chose, or any name you like.",
-      "save": "companion/profile.md"
+      "save": "companion/profile.md",
+      "why": "So I answer to the name you like."
     },
     {
       "key": "you.name",
       "ask": "How should I call you?",
-      "save": "profile.md"
+      "save": "profile.md",
+      "why": "So I talk to you the way you like."
     },
     {
       "key": "you.place",
       "ask": "Confirm where they live and their time zone (suggest what the phone says).",
-      "save": "profile.md"
+      "save": "profile.md",
+      "why": "So times, the weather and places nearby are right for you."
     }
   ],
   "later": [

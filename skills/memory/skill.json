@@ -1,6 +1,11 @@
 {
   "name": "memory",
   "description": "The agent's memory about the user: a short index read every time, plus files for people, pets, taste, home, services, renewals and history.",
+  "benefits": [
+    "Remembers the people, places and things that matter to you, so you never repeat yourself",
+    "Every skill reads the same memory, so each one knows you from the start",
+    "You can see, change or delete everything it knows"
+  ],
   "emoji": "🧠",
   "tags": [
     "memory",

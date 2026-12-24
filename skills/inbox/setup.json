@@ -8,7 +8,8 @@
     {
       "key": "inbox.source",
       "ask": "Should I connect your mail now, or later? (Skip this if it's already connected.)",
-      "save": "inbox/profile.md"
+      "save": "inbox/profile.md",
+      "why": "So I can sort your real mail and draft replies."
     }
   ],
   "later": [
