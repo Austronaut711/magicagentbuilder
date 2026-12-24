@@ -1,6 +1,11 @@
 {
   "name": "car-and-mobility",
   "description": "Keep the car and getting around sorted: service and inspection dates, tyres, insurance, tolls and vignettes, parking, fuel and charging, rentals and passes.",
+  "benefits": [
+    "Remembers service, inspection, tyre and vignette dates and reminds you in time",
+    "Finds parking, charging and fuel near where you're going",
+    "Compares rentals by the true total, with the terms read for you"
+  ],
   "emoji": "🚗",
   "tags": [
     "car",

@@ -1,8 +1,18 @@
 {
   "name": "digest",
   "description": "A personal read: stories, blog posts, reviews and news on the user's interests, with one wildcard, learning from what they open. Read-only.",
+  "benefits": [
+    "A personal read on what interests you: stories, reviews and news, with one surprise",
+    "Learns from what you open, so it gets better each week",
+    "Read-only: it never posts or buys"
+  ],
   "emoji": "📰",
-  "tags": ["news", "reading", "interests", "assistant"],
+  "tags": [
+    "news",
+    "reading",
+    "interests",
+    "assistant"
+  ],
   "category": "personal",
   "dataDir": "digest",
   "files": [],

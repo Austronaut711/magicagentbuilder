@@ -1,8 +1,20 @@
 {
   "name": "style",
   "description": "A personal stylist: keeps the user's style, sizes and wardrobe, runs a check before each season, spots trends that fit, and buys only after a yes.",
+  "benefits": [
+    "Keeps your style, sizes and wardrobe, so picks really fit",
+    "A check before each season, and trends that suit you",
+    "Buys only after your yes"
+  ],
   "emoji": "👗",
-  "tags": ["fashion", "style", "wardrobe", "trends", "shopping", "assistant"],
+  "tags": [
+    "fashion",
+    "style",
+    "wardrobe",
+    "trends",
+    "shopping",
+    "assistant"
+  ],
   "category": "shopping",
   "dataDir": "style",
   "files": [],

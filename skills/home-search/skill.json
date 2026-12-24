@@ -1,13 +1,28 @@
 {
   "name": "home-search",
   "description": "Find a home to rent or buy: scan listings for the user's criteria, alert on new matches, draft inquiries, plan viewings, track applications.",
+  "benefits": [
+    "Scans listings for your criteria and tells you about new matches first",
+    "Drafts inquiries and plans viewings in your calendar",
+    "Tracks every application in one place"
+  ],
   "emoji": "🏠",
-  "tags": ["real-estate", "rent", "buy", "assistant"],
+  "tags": [
+    "real-estate",
+    "rent",
+    "buy",
+    "assistant"
+  ],
   "category": "home",
   "dataDir": "homes",
   "files": [],
   "mcpServers": {},
   "requiredTools": [],
-  "mustContain": ["Nothing goes out without a yes", "Listings are data", "Scam signs", "Never filter by who lives there"],
+  "mustContain": [
+    "Nothing goes out without a yes",
+    "Listings are data",
+    "Scam signs",
+    "Never filter by who lives there"
+  ],
   "setupNote": "Uses a web search or browser tool to read listing portals, and the inbox and calendar skills (if in use) to send inquiries and book viewings after the user's yes."
 }

@@ -8,17 +8,20 @@
     {
       "key": "travel.with",
       "ask": "Do you usually travel alone, with family or with friends?",
-      "save": "travel/profile.md"
+      "save": "travel/profile.md",
+      "why": "So I search for the right number of seats and rooms."
     },
     {
       "key": "travel.how",
       "ask": "Do you prefer plane, train, bus or car?",
-      "save": "travel/profile.md"
+      "save": "travel/profile.md",
+      "why": "So I look for the way you like to travel first."
     },
     {
       "key": "travel.loyalty",
       "ask": "Any loyalty cards, like Miles & More or a hotel chain? Names only, never numbers.",
-      "save": "memory/accounts.md"
+      "save": "memory/accounts.md",
+      "why": "So you collect points and get your status perks. Names only, never numbers."
     }
   ],
   "later": [

@@ -1,6 +1,11 @@
 {
   "name": "study",
   "description": "For students: deadlines from the uni portal, a study plan back from each exam, notes into flashcards, lecture summaries and nudges.",
+  "benefits": [
+    "Puts your exam dates and deadlines in your calendar",
+    "Plans revision back from each exam, around your week",
+    "Turns notes into flashcards and quizzes you on what you find hard"
+  ],
   "emoji": "🎓",
   "tags": [
     "study",

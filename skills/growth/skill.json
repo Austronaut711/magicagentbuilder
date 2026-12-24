@@ -1,6 +1,11 @@
 {
   "name": "growth",
   "description": "Learning goals in the user's words, with a list of books, ebooks, podcasts, courses and classes for each, and light monthly check-ins.",
+  "benefits": [
+    "Turns your learning goals into a list of books, podcasts, courses and classes",
+    "Fits it to how much time you have",
+    "Light monthly check-ins to keep it going"
+  ],
   "emoji": "🌱",
   "tags": [
     "learning",

@@ -1,6 +1,11 @@
 {
   "name": "travel",
   "description": "Plan trips end to end: flights, trains and stays to your taste, fare watches, one folder per trip, live status, reminders. Books only after a yes.",
+  "benefits": [
+    "Searches flights, trains and stays to your taste, with your loyalty programmes",
+    "Keeps one folder per trip with live status and reminders",
+    "Watches fares and tells you when to book"
+  ],
   "emoji": "✈️",
   "tags": [
     "travel",

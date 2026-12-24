@@ -1,6 +1,11 @@
 {
   "name": "alfai-shopping",
   "description": "Buy from certified web shops through Aildo: find shops, check trust, compare quotes. Buys only after a yes, or within the user's auto-buy limits.",
+  "benefits": [
+    "Buys from certified Aildo shops, with their trust profile checked",
+    "Compares quotes for exactly the product you want",
+    "Buys only after your yes, or within limits you set"
+  ],
   "emoji": "🛒",
   "tags": [
     "shopping",

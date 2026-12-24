@@ -1,6 +1,11 @@
 {
   "name": "trusted-circle",
   "description": "Share picks with friends you trust: exchange recommendations with their agents per friend and category, and buy together, each paying their own part.",
+  "benefits": [
+    "Shares picks with friends you trust, per friend and topic",
+    "Swaps recommendations with their agents",
+    "Buy together, each paying their own part"
+  ],
   "emoji": "🤝",
   "tags": [
     "friends",

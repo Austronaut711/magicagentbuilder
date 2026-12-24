@@ -1,6 +1,11 @@
 {
   "name": "restaurant",
   "description": "For restaurant owners: the day's plan, tasks and reminders, rotas, supplier orders, stock, menus with food costs, events, receipts for the accountant.",
+  "benefits": [
+    "Plans your day, rotas and supplier orders",
+    "Keeps stock and menus with food costs",
+    "Collects receipts for the accountant"
+  ],
   "emoji": "🍽️",
   "tags": [
     "restaurant",

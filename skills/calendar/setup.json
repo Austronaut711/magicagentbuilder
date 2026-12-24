@@ -8,7 +8,8 @@
     {
       "key": "calendar.source",
       "ask": "Should I connect your calendar, or keep my own for you? (Skip this if one is already connected.)",
-      "save": "calendar/profile.md"
+      "save": "calendar/profile.md",
+      "why": "So I can find free times and spot clashes in your real calendar."
     }
   ],
   "later": [

@@ -1,8 +1,18 @@
 {
   "name": "insurance",
   "description": "Keeps a simple list of the user's insurance, spots gaps and double cover, and compares quotes before each renewal. Explains; the user picks.",
+  "benefits": [
+    "Keeps one simple list of your policies: what's covered, what it costs, when you can cancel",
+    "Spots gaps and double cover",
+    "Compares offers before each renewal and reminds you in time to switch"
+  ],
   "emoji": "🛡️",
-  "tags": ["insurance", "renewals", "money", "assistant"],
+  "tags": [
+    "insurance",
+    "renewals",
+    "money",
+    "assistant"
+  ],
   "category": "finance",
   "dataDir": "insurance",
   "files": [],

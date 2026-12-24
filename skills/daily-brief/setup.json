@@ -8,12 +8,14 @@
     {
       "key": "rhythm.brief",
       "ask": "When does your day start, and when should I bring your morning brief? Which days?",
-      "save": "brief/profile.md"
+      "save": "brief/profile.md",
+      "why": "So your brief comes when it's useful, not too early."
     },
     {
       "key": "rhythm.quiet",
       "ask": "When should I be quiet, unless you ask me?",
-      "save": "brief/profile.md"
+      "save": "brief/profile.md",
+      "why": "So I never disturb you when you don't want it."
     }
   ],
   "later": [

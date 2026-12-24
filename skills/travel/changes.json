@@ -2,7 +2,8 @@
   {
     "date": "2026-12-24",
     "what": [
-      "A ride or transfer to the airport or station is booked through the Bookings skill"
+      "A ride or transfer to the airport or station is booked through the Bookings skill",
+      "Says why it asks each of its first questions."
     ]
   }
 ]

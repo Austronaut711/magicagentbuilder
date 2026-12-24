@@ -1,6 +1,11 @@
 {
   "name": "savings-coach",
   "description": "A savings coach: goals, a risk comfort the user picks, better savings rates, fees they overpay. Research and education, not investment advice.",
+  "benefits": [
+    "Sets savings goals with a risk comfort you pick",
+    "Finds better savings rates and fees you overpay",
+    "Explains your options; you decide"
+  ],
   "emoji": "💶",
   "tags": [
     "money",

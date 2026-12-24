@@ -1,6 +1,11 @@
 {
   "name": "family-organiser",
   "description": "Run the household: shared lists, a family calendar with school dates and kids' activities, who drives whom, reminders, and tasks split between partners.",
+  "benefits": [
+    "Keeps shared lists and one family calendar with school dates, activities and birthdays",
+    "Knows who drives whom and splits tasks between you and your partner",
+    "Reminds everyone in time, and can share plans in a family Hive"
+  ],
   "emoji": "👨‍👩‍👧",
   "tags": [
     "family",

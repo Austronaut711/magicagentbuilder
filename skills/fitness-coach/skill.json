@@ -1,6 +1,11 @@
 {
   "name": "fitness-coach",
   "description": "A coach for people who train: training plans to a goal date, sports nutrition, a supplement check, recovery, session logs and weekly progress.",
+  "benefits": [
+    "Builds a training plan to your goal date and adjusts it to how sessions go",
+    "Sports nutrition, a supplement check and recovery tips that fit your training",
+    "A weekly look at your progress from your session logs"
+  ],
   "emoji": "🏋️",
   "tags": [
     "fitness",
