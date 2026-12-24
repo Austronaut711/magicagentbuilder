@@ -224,11 +224,12 @@ The schedule can be a cron expression such as `0 8 * * 6` (Saturdays at 08:00) o
 
 ## Setting up
 
-When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory:
+When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
-- Do you usually travel alone, with family or with friends? (`travel/profile.md`)
-- Do you prefer plane, train, bus or car? (`travel/profile.md`)
-- Any loyalty cards, like Miles & More or a hotel chain? Names only, never numbers. (`memory/accounts.md`)
+- Where do you usually start your trips from? Your home airport or station, or several. (`profile.md`) Why: So I search from the right place every time.
+- Do you usually travel alone, with family or with friends? (`travel/profile.md`) Why: So I search for the right number of seats and rooms.
+- Do you prefer plane, train, bus or car? (`travel/profile.md`) Why: So I look for the way you like to travel first.
+- Any loyalty cards, like Miles & More or a hotel chain? Names only, never numbers. (`memory/accounts.md`) Why: So you collect points and get your status perks. Names only, never numbers.
 
 Ask the rest later, one or two at a time, when they first matter:
 

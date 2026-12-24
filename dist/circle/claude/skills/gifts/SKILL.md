@@ -100,3 +100,24 @@ Then offer a monthly gift check. Create it only after the user agrees. The promp
 ## Scheduling check-ins
 
 You can't create a recurring schedule from inside this skill. Give the user the prompt and the rhythm, and suggest they set it up as a scheduled task in their Claude app if it offers one. Until then, run a check-in whenever the user asks for it, for example "do my routine shopping check-in".
+
+
+## Setting up
+
+When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
+
+- Who do you usually give gifts to? Family, friends, colleagues. (`gifts/profile.md`) Why: So I can remind you of their dates and ideas in time.
+- What budget feels right, per person or per occasion? (`gifts/profile.md`) Why: So ideas fit what you want to spend.
+- Should I remind you before birthdays and holidays, and how early? (`gifts/profile.md`) Why: So nothing comes as a surprise.
+- Should I start watching prices for gift ideas early, so we buy at the best moment? (`gifts/profile.md`) Why: So you pay less, with time to spare.
+
+Ask the rest later, one or two at a time, when they first matter:
+
+- What does this person like, and their sizes if it's clothes? (`people/<name>.md`; when: the first gift for each person)
+- Things or experiences, or both? (`gifts/profile.md`; when: the first gift idea)
+
+When asked about this skill, explain it in three short sentences:
+
+- What it does: I remember the people you give to, suggest ideas in time and within budget, and buy at the best moment.
+- What it needs to know: Who you give to, your budget, and how early I should remind you.
+- What it does alone, and what waits for a yes: I remember, suggest and watch prices by myself. I buy only after your yes.

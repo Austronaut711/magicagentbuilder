@@ -1,0 +1,47 @@
+{
+  "explain": {
+    "does": "I know your style, sizes and wardrobe, so picks really fit, with a check before each season.",
+    "needs": "Your style, your sizes per brand, your budget, and whether you want a season check.",
+    "alone": "I suggest and compare by myself. I buy only after your yes."
+  },
+  "start": [
+    {
+      "key": "style.look",
+      "ask": "How would you describe your style? Or show me a few photos of outfits you like.",
+      "save": "style/profile.md",
+      "why": "So picks fit you."
+    },
+    {
+      "key": "you.sizes",
+      "ask": "What are your sizes for tops, trousers and shoes, and at which brands do they fit best?",
+      "save": "style/profile.md",
+      "why": "So things fit the first time, and fewer go back."
+    },
+    {
+      "key": "style.budget",
+      "ask": "What's your budget for clothes, roughly per season or per piece?",
+      "save": "style/profile.md",
+      "why": "So ideas fit what you want to spend."
+    },
+    {
+      "key": "style.season",
+      "ask": "Should I do a check before each season of what you have and what's missing?",
+      "save": "style/profile.md",
+      "why": "So you buy what you really need."
+    }
+  ],
+  "later": [
+    {
+      "key": "style.colours",
+      "ask": "Colours that suit you, or that you never wear?",
+      "when": "the first picks",
+      "save": "style/profile.md"
+    },
+    {
+      "key": "style.occasions",
+      "ask": "Occasions you dress for, like work, events or sport?",
+      "when": "the first picks",
+      "save": "style/profile.md"
+    }
+  ]
+}

@@ -121,3 +121,24 @@ Create a check-in only after the user agrees to its rhythm. In chat, use:
 ```
 
 The schedule can be a cron expression such as `0 8 * * 6` (Saturdays at 08:00) or an interval such as `every 1w`. Check that the machine's time zone matches the one in `profile.md`, and tell the user if it does not.
+
+
+## Setting up
+
+When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
+
+- What's your goal? Feeling fitter, eating better, sleeping more, or losing or gaining weight. (`health/profile.md`) Why: So everything works toward it.
+- Where do you stand now? Roughly how you eat, move and sleep. (`health/profile.md`) Why: So the plan starts realistically.
+- Anything I must take into account, like a condition, allergies or medication your doctor knows about? (`health/profile.md`) Why: So nothing I suggest goes against it.
+- How would you like to log? A quick word after meals, a photo, or a weekly check-in. (`health/profile.md`) Why: So logging takes seconds.
+- Would you like offers that fit your goal, like healthy food, a gym membership or a device? Which kinds? (`health/profile.md`) Why: So you only hear about what helps. Shops never learn why.
+
+Ask the rest later, one or two at a time, when they first matter:
+
+- Do you use a watch, scale or app I should read from? (`health/profile.md`; when: the first week)
+
+When asked about this skill, explain it in three short sentences:
+
+- What it does: I help you eat, move and sleep better toward your goal, with plans, quick logging and a weekly look at the trend.
+- What it needs to know: Your goal, where you stand, anything I must take into account, and how you'd like to log.
+- What it does alone, and what waits for a yes: I plan and track by myself. I never replace your doctor, and your health details never go to shops.

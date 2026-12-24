@@ -6,6 +6,12 @@
   },
   "start": [
     {
+      "key": "you.travel-from",
+      "ask": "Where do you usually start your trips from? Your home airport or station, or several.",
+      "save": "profile.md",
+      "why": "So I search from the right place every time."
+    },
+    {
       "key": "travel.with",
       "ask": "Do you usually travel alone, with family or with friends?",
       "save": "travel/profile.md",

@@ -106,3 +106,27 @@ Write the policy to `travel/policy.md` and the rest to `travel/profile.md`, and 
 Business trips use the travel skill's reminders. Add one more after each trip, created only if the user agrees: two days after return, "Expenses for <trip>. Use the business-travel skill. Read the trip folder, list missing receipts and prepare the expense report. Do not send anything." Schedule it like this:
 
 You can't create a recurring schedule from inside this skill. Give the user the prompt and the rhythm, and suggest they set it up as a scheduled task in their Claude app if it offers one. Until then, run a check-in whenever the user asks for it, for example "do my routine shopping check-in".
+
+
+## Setting up
+
+First say: "I can do a lot for your work trips: plan them around your meetings, keep to your company's travel policy, use your loyalty status, and collect every expense, dictated or from a photo of the receipt, with totals per trip and per month. Want me to explain any of that first, or shall we start?"
+
+When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
+
+- Where do you usually start your trips from? Your home airport or station, or several. (`profile.md`) Why: So I search from the right place every time.
+- Does your company have a travel policy or an approval step for trips? (`travel/policy.md`) Why: So I only book what's allowed, and ask for approval in time.
+- How do you hand in expenses: a tool, a report, or to someone? (`travel/policy.md`) Why: So receipts end up in the right place, ready to hand in.
+- Any airline, hotel or rental programmes you collect with? Names only, never numbers. (`memory/accounts.md`) Why: So you keep your status and points.
+
+Ask the rest later, one or two at a time, when they first matter:
+
+- Where do you go most for work, and which clients or offices? (`travel/policy.md`; when: after the first work trip)
+- Seat and room preferences for work trips? (`travel/profile.md`; when: the first booking, if Travel doesn't know them yet)
+- Do expenses go to a cost centre or project code? (`travel/policy.md`; when: the first expense report; only if the company uses cost centres or projects)
+
+When asked about this skill, explain it in three short sentences:
+
+- What it does: I plan work trips around your meetings and your company's rules, and collect every expense so the report is ready.
+- What it needs to know: Where you start from, your travel policy and approvals, how you hand in expenses, and your loyalty programmes.
+- What it does alone, and what waits for a yes: I search, plan and collect expenses by myself. I book only after your yes and within your policy, and I never pay.

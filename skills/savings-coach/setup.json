@@ -1,0 +1,81 @@
+{
+  "explain": {
+    "does": "I help you save toward your goals, find better rates and fees you overpay, and explain your options. You decide.",
+    "needs": "Your goal, your comfort with risk, and whether you want offers.",
+    "alone": "I compare and explain by myself. I never move money or buy anything, and this isn't financial advice."
+  },
+  "start": [
+    {
+      "key": "money.goal",
+      "ask": "What are you saving for? An emergency fund, a trip, a home, retirement, or just to have more.",
+      "save": "money/profile.md",
+      "why": "So everything works toward it."
+    },
+    {
+      "key": "money.risk",
+      "ask": "How do you feel about risk? Safe and steady, a bit of ups and downs, or fine with more risk for more return.",
+      "save": "money/profile.md",
+      "why": "So I only show options you're comfortable with."
+    },
+    {
+      "key": "money.fees",
+      "ask": "Should I look for better savings rates and fees you might be overpaying, like bank, card or subscription fees?",
+      "save": "money/profile.md",
+      "why": "So you keep more of your money."
+    },
+    {
+      "key": "money.offers",
+      "ask": "Would you like offers that help you save, like better rates or cheaper accounts?",
+      "save": "money/profile.md",
+      "why": "So you hear about real savings, compared for you."
+    },
+    {
+      "key": "money.checkins",
+      "ask": "How often should I check in on your goals?",
+      "save": "money/profile.md",
+      "why": "So it stays on track."
+    }
+  ],
+  "later": [
+    {
+      "key": "money.residency",
+      "ask": "Where are you tax resident? One country or more.",
+      "when": "before any investment offer",
+      "only": "they are open to investment offers",
+      "save": "money/profile.md"
+    },
+    {
+      "key": "money.entity",
+      "ask": "Do you invest privately, or through a company, trust or foundation? If so, where is it based?",
+      "when": "before any investment offer",
+      "only": "they are open to investment offers",
+      "save": "money/profile.md"
+    },
+    {
+      "key": "money.investor",
+      "ask": "Are you a private investor, or do you qualify as a professional investor?",
+      "when": "before any investment offer",
+      "only": "they are open to investment offers",
+      "save": "money/profile.md"
+    },
+    {
+      "key": "money.professional",
+      "ask": "As a professional investor, you'll know the rules depend on a few criteria. May I ask three short questions to note it properly, with ranges, not exact figures?",
+      "when": "right after they say professional",
+      "only": "they say they are a professional investor",
+      "save": "money/profile.md"
+    },
+    {
+      "key": "money.monthly",
+      "ask": "How much would you like to put aside each month?",
+      "when": "the first saving plan",
+      "save": "money/profile.md"
+    },
+    {
+      "key": "money.accounts",
+      "ask": "Which banks or apps do you use? Names only, never numbers.",
+      "when": "the first rate check",
+      "save": "memory/accounts.md"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "explain": {
+    "does": "I keep a simple list of your policies, spot gaps and double cover, and compare offers before each renewal.",
+    "needs": "Your policies, as a photo or PDF, who's covered, and whether you want offers checked for you.",
+    "alone": "I read, compare and remind by myself. I cancel, switch or sign nothing without your yes."
+  },
+  "start": [
+    {
+      "key": "insurance.kinds",
+      "ask": "Which insurance policies do you have? Just the kinds, like health, car, home, liability, life, travel.",
+      "save": "insurance/cover.md",
+      "why": "So I know what to look at."
+    },
+    {
+      "key": "insurance.documents",
+      "ask": "Can you show me each policy, as a photo or a PDF? One at a time is fine.",
+      "save": "insurance/cover.md",
+      "why": "From it I take what's covered, the price and the dates. The policy number stays in the document."
+    },
+    {
+      "key": "insurance.who",
+      "ask": "Who else is covered? Partner, kids, the car, the house.",
+      "save": "insurance/cover.md",
+      "why": "So I can spot gaps and double cover."
+    },
+    {
+      "key": "insurance.renewals",
+      "ask": "Should I compare offers before each renewal, and remind you in time to cancel?",
+      "save": "insurance/cover.md",
+      "why": "So you can switch in time when there's something better."
+    },
+    {
+      "key": "insurance.offers",
+      "ask": "Are you open to insurance offers? I'll check each one against your policies and only tell you when one is really better.",
+      "save": "insurance/cover.md",
+      "why": "So you hear only about offers worth it."
+    }
+  ],
+  "later": [
+    {
+      "key": "insurance.bills",
+      "ask": "Should I pick up insurance bills from your mail?",
+      "when": "the first insurance bill",
+      "only": "the inbox is connected",
+      "save": "insurance/cover.md"
+    },
+    {
+      "key": "insurance.changes",
+      "ask": "Anything changing soon, like a move, a new car or a baby?",
+      "when": "once a year",
+      "save": "insurance/cover.md"
+    }
+  ]
+}

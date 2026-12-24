@@ -189,3 +189,33 @@ openclaw automations create "<cron>" "<prompt>" --name "<name>" --agent shopper 
 ```
 
 Examples: `0 8 * * 6` is Saturdays at 08:00, `0 9 1 * *` is the 1st of each month at 09:00. The user can list and pause check-ins with `openclaw automations list --agent shopper` and `openclaw automations disable <job-id>`.
+
+
+## Setting up
+
+First say: "I can do a lot for your shopping: find the best offer from trusted shops, reorder what runs out, prepare for occasions, and use your member prices and points. Want me to explain any of that first, or shall we start?"
+
+Ask which of these areas they want: everyday, occasions, interests. Ask an area's questions only if they picked it. After each area, say what else you can do and offer it, until everything is set up or they say it's fine for now.
+
+When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
+
+- What do you buy online? Everyday things like groceries and refills, things for occasions, or things you're into, like fashion, tech or sport. (`shopping/profile.md`) Why: So I set up only what you need.
+- What runs out regularly? And may I reorder it on my own, within a limit per item? (`shopping/profile.md`; area: everyday) Why: So you never run out, and nothing is bought above your limit.
+- Any occasions coming up where you'll buy more than usual? (`shopping/profile.md`; area: occasions) Why: So I prepare in time.
+- Which brands do you prefer, and any you avoid? (`shopping/profile.md`; area: interests) Why: So picks fit you.
+- Your sizes, and at which brands they fit best? (`style/profile.md`; area: interests) Why: So things fit the first time.
+- Should I buy only from verified, trusted shops, from shops you name, or from any shop, with a warning when one isn't verified? (`shopping/profile.md`) Why: So you decide how careful I am.
+- How do you like deliveries? Fast, cheapest, a pickup point, or fewer parcels bundled together. (`shopping/profile.md`) Why: So delivery fits your day.
+- Would you like offers from trusted shops in the things you buy, and how often? (`shopping/profile.md`) Why: So you hear about good offers, never spam.
+- Do you have accounts or memberships at shops you use, like loyalty cards or member clubs? Names only. (`memory/accounts.md`) Why: So you always get member prices and points.
+- Would you be open to joining a shop's programme when it saves you money? I'd always ask first. (`shopping/profile.md`) Why: So you don't miss member discounts.
+
+Ask the rest later, one or two at a time, when they first matter:
+
+- Want to link a shop account, so I can see your points, orders and member prices? You sign in on the shop's own page; I never see your password. (`shopping/profile.md`; when: the first purchase at a shop where they have an account)
+
+When asked about this skill, explain it in three short sentences:
+
+- What it does: I buy for you from trusted shops, compare offers, reorder what runs out, and use your member prices.
+- What it needs to know: What you buy, which shops you trust, how you like deliveries, and your shop accounts.
+- What it does alone, and what waits for a yes: I search and compare by myself. I buy only after your yes, or within limits you set for standing orders.

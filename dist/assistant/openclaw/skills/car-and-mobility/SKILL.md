@@ -175,3 +175,33 @@ openclaw automations create "<cron>" "<prompt>" --name "<name>" --agent assistan
 ```
 
 Examples: `0 8 * * 6` is Saturdays at 08:00, `0 9 1 * *` is the 1st of each month at 09:00. The user can list and pause check-ins with `openclaw automations list --agent assistant` and `openclaw automations disable <job-id>`.
+
+
+## Setting up
+
+First say: "I can take care of a lot around your car: service and inspection dates, tyres, tolls and vignettes, parking, fuel and charging, and the costs, from leasing and tax to fuel, with bills picked up from your mail. If you drive for work, I keep a simple logbook too. Want me to explain any of that first, or shall we start?"
+
+When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
+
+- Which car or cars do you have? Make, model, and petrol, diesel, hybrid or electric. (`mobility/vehicles.md`) Why: So reminders, fuel or charging fit each car.
+- When are the next service and inspection due, and roughly how many kilometres is it on? (`mobility/vehicles.md`) Why: So I can remind you in time. Service often goes by kilometres.
+- Which countries do you drive in? (`mobility/profile.md`) Why: So vignettes and toll passes never run out.
+- What do you pay for the car regularly? Leasing or a loan, tax, insurance, and when each is due. (`mobility/vehicles.md`) Why: So I remind you before each payment and show what the car costs you.
+- Do you also use the car for work? (`mobility/profile.md`) Why: So I can keep a logbook and split costs between work and private.
+
+Ask the rest later, one or two at a time, when they first matter:
+
+- How do you usually get around: car, public transport, taxi or ride app, bike, or a mix? (`profile.md`; when: the first trip plan) Why: So I plan rides and when to leave the way you travel.
+- How should I log work trips: you tell me, or I suggest them from your calendar to confirm? (`mobility/profile.md`; when: the first work trip; only if they use the car for work)
+- Summer and winter tyres: which size, and where are they stored? (`mobility/vehicles.md`; when: before the tyre change season)
+- Where do you park at home and at work? Any resident permit? (`mobility/profile.md`; when: the first parking question)
+- Which fuel or charging cards or apps do you use? Names only. (`memory/accounts.md`; when: the first fuel or charging question)
+- Should I pick up car bills from your mail, like tax, leasing or insurance? (`mobility/profile.md`; when: the first car bill; only if the inbox is connected)
+- For rentals: what size of car do you usually need? (`mobility/profile.md`; when: the first rental)
+- Do you have a transit pass or monthly ticket? (`mobility/profile.md`; when: the first public transport question)
+
+When asked about this skill, explain it in three short sentences:
+
+- What it does: I look after your cars: service, inspection, tyres, tolls, parking, fuel and charging, and what the car costs you each month.
+- What it needs to know: Your cars, their next due dates, where you drive, what you pay regularly, and whether you drive for work.
+- What it does alone, and what waits for a yes: I keep dates, collect bills and remind by myself. I book, buy or pay nothing without your yes.

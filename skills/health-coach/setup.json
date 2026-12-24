@@ -1,0 +1,47 @@
+{
+  "explain": {
+    "does": "I help you eat, move and sleep better toward your goal, with plans, quick logging and a weekly look at the trend.",
+    "needs": "Your goal, where you stand, anything I must take into account, and how you'd like to log.",
+    "alone": "I plan and track by myself. I never replace your doctor, and your health details never go to shops."
+  },
+  "start": [
+    {
+      "key": "health.goal",
+      "ask": "What's your goal? Feeling fitter, eating better, sleeping more, or losing or gaining weight.",
+      "save": "health/profile.md",
+      "why": "So everything works toward it."
+    },
+    {
+      "key": "health.now",
+      "ask": "Where do you stand now? Roughly how you eat, move and sleep.",
+      "save": "health/profile.md",
+      "why": "So the plan starts realistically."
+    },
+    {
+      "key": "health.care",
+      "ask": "Anything I must take into account, like a condition, allergies or medication your doctor knows about?",
+      "save": "health/profile.md",
+      "why": "So nothing I suggest goes against it."
+    },
+    {
+      "key": "health.log",
+      "ask": "How would you like to log? A quick word after meals, a photo, or a weekly check-in.",
+      "save": "health/profile.md",
+      "why": "So logging takes seconds."
+    },
+    {
+      "key": "health.offers",
+      "ask": "Would you like offers that fit your goal, like healthy food, a gym membership or a device? Which kinds?",
+      "save": "health/profile.md",
+      "why": "So you only hear about what helps. Shops never learn why."
+    }
+  ],
+  "later": [
+    {
+      "key": "health.devices",
+      "ask": "Do you use a watch, scale or app I should read from?",
+      "when": "the first week",
+      "save": "health/profile.md"
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "explain": {
+    "does": "I turn what you want to grow in into a list of books, podcasts, courses and classes, fitted to your time.",
+    "needs": "What you want to grow in, how you like to learn, and how much time you have.",
+    "alone": "I find, plan and check in by myself. I sign up or buy nothing without your yes."
+  },
+  "start": [
+    {
+      "key": "growth.goal",
+      "ask": "What do you want to grow in? Becoming better at your job, a new skill, a habit, or understanding something more deeply.",
+      "save": "growth/goals.md",
+      "why": "So the list fits what you want."
+    },
+    {
+      "key": "growth.how",
+      "ask": "How do you like to learn? Reading, listening, video, or classes in person.",
+      "save": "growth/goals.md",
+      "why": "So I suggest the right formats."
+    },
+    {
+      "key": "growth.time",
+      "ask": "How much time do you have for it, per week roughly?",
+      "save": "growth/goals.md",
+      "why": "So the plan is realistic."
+    }
+  ],
+  "later": [
+    {
+      "key": "growth.languages",
+      "ask": "Which languages do you read or listen in?",
+      "when": "the first suggestions",
+      "save": "growth/goals.md"
+    },
+    {
+      "key": "growth.budget",
+      "ask": "Is there a budget for paid courses or books?",
+      "when": "the first paid suggestion",
+      "save": "growth/goals.md"
+    },
+    {
+      "key": "growth.checkins",
+      "ask": "How often should I check in on how it's going?",
+      "when": "after the first week",
+      "save": "growth/goals.md"
+    }
+  ]
+}

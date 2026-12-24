@@ -213,11 +213,11 @@ The schedule can be a cron expression such as `0 8 * * 6` (Saturdays at 08:00) o
 
 ## Setting up
 
-When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory:
+When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
-- How would you like to call me? HeyBee, the colour you chose, or any name you like. (`companion/profile.md`)
-- How should I call you? (`profile.md`)
-- Confirm where they live and their time zone (suggest what the phone says). (`profile.md`)
+- How would you like to call me? HeyBee, the colour you chose, or any name you like. (`companion/profile.md`) Why: So I answer to the name you like.
+- How should I call you? (`profile.md`) Why: So I talk to you the way you like.
+- Confirm where they live and their time zone (suggest what the phone says). (`profile.md`) Why: So times, the weather and places nearby are right for you.
 
 Ask the rest later, one or two at a time, when they first matter:
 

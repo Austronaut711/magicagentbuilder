@@ -1,0 +1,55 @@
+{
+  "explain": {
+    "does": "I plan work trips around your meetings and your company's rules, and collect every expense so the report is ready.",
+    "needs": "Where you start from, your travel policy and approvals, how you hand in expenses, and your loyalty programmes.",
+    "alone": "I search, plan and collect expenses by myself. I book only after your yes and within your policy, and I never pay."
+  },
+  "intro": "I can do a lot for your work trips: plan them around your meetings, keep to your company's travel policy, use your loyalty status, and collect every expense, dictated or from a photo of the receipt, with totals per trip and per month. Want me to explain any of that first, or shall we start?",
+  "start": [
+    {
+      "key": "you.travel-from",
+      "ask": "Where do you usually start your trips from? Your home airport or station, or several.",
+      "save": "profile.md",
+      "why": "So I search from the right place every time."
+    },
+    {
+      "key": "biztravel.policy",
+      "ask": "Does your company have a travel policy or an approval step for trips?",
+      "save": "travel/policy.md",
+      "why": "So I only book what's allowed, and ask for approval in time."
+    },
+    {
+      "key": "biztravel.expenses",
+      "ask": "How do you hand in expenses: a tool, a report, or to someone?",
+      "save": "travel/policy.md",
+      "why": "So receipts end up in the right place, ready to hand in."
+    },
+    {
+      "key": "biztravel.loyalty",
+      "ask": "Any airline, hotel or rental programmes you collect with? Names only, never numbers.",
+      "save": "memory/accounts.md",
+      "why": "So you keep your status and points."
+    }
+  ],
+  "later": [
+    {
+      "key": "biztravel.places",
+      "ask": "Where do you go most for work, and which clients or offices?",
+      "when": "after the first work trip",
+      "save": "travel/policy.md"
+    },
+    {
+      "key": "biztravel.seats",
+      "ask": "Seat and room preferences for work trips?",
+      "when": "the first booking, if Travel doesn't know them yet",
+      "save": "travel/profile.md"
+    },
+    {
+      "key": "biztravel.cost-centre",
+      "ask": "Do expenses go to a cost centre or project code?",
+      "when": "the first expense report",
+      "only": "the company uses cost centres or projects",
+      "save": "travel/policy.md"
+    }
+  ]
+}

@@ -164,3 +164,28 @@ openclaw automations create "<cron>" "<prompt>" --name "<name>" --agent travelle
 ```
 
 Examples: `0 8 * * 6` is Saturdays at 08:00, `0 9 1 * *` is the 1st of each month at 09:00. The user can list and pause check-ins with `openclaw automations list --agent traveller` and `openclaw automations disable <job-id>`.
+
+
+## Setting up
+
+When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
+
+- Do you have favourite restaurants or places you book often? (`bookings/profile.md`) Why: So I can offer them first.
+- How many of you usually go, and at what time do you like to eat? (`bookings/profile.md`) Why: So I don't have to ask each time.
+- Any cuisines you love, a price level you like, or food you avoid? (`bookings/profile.md`) Why: So I only suggest places that fit.
+
+Ask the rest later, one or two at a time, when they first matter:
+
+- How do you usually get around: car, public transport, taxi or ride app, bike, or a mix? (`profile.md`; when: the first ride or the first time I work out when to leave) Why: So I plan rides and when to leave the way you travel.
+- Which ride app or taxi do you use, if any? (`bookings/profile.md`; when: the first ride; only if they use taxis or ride apps)
+- Who are your regular places for appointments: hairdresser, doctor, dentist, others? (`memory/services.md`; when: the first appointment)
+- Anything you book on a rhythm, like a haircut every six weeks? (`bookings/profile.md`; when: the first appointment)
+- Which times suit you for appointments? (`bookings/profile.md`; when: the first appointment)
+- Anyone who helps at home or with the family, like a cleaner, babysitter or vet? (`memory/services.md`; when: the first booking of that kind)
+- For tickets: where do you like to sit, and what do you usually spend? (`bookings/profile.md`; when: the first tickets)
+
+When asked about this skill, explain it in three short sentences:
+
+- What it does: I book what you do locally: tables, rides, appointments, tickets and activities, and look after each booking until it's over.
+- What it needs to know: Your taste in restaurants, how you get around, and your regular places like your hairdresser or dentist.
+- What it does alone, and what waits for a yes: I search, suggest and remind by myself. I book, change or cancel only after your yes, and I never pay.

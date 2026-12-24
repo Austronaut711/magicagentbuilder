@@ -1,0 +1,88 @@
+{
+  "explain": {
+    "does": "I help you run your restaurant: the day's plan, staff rotas, supplier orders, stock, menus with food costs, events and receipts for the accountant.",
+    "needs": "Only what the areas you pick need: your staff, suppliers, menu or opening hours.",
+    "alone": "I plan, track and remind by myself. I send, order or pay nothing without your yes."
+  },
+  "intro": "I can do a lot for you in running your restaurant: daily planning, staff rotas, supplier orders, stock, menus with food costs, events and receipts for your accountant. Want me to explain any of that first, or shall we start?",
+  "areas": [
+    "daily plan",
+    "rotas",
+    "orders",
+    "stock",
+    "menu",
+    "events",
+    "receipts"
+  ],
+  "start": [
+    {
+      "key": "restaurant.place",
+      "ask": "What kind of place do you run, and how big? Seats, staff, opening days.",
+      "save": "restaurant/profile.md",
+      "why": "So everything I plan fits your place."
+    },
+    {
+      "key": "restaurant.areas",
+      "ask": "What would you most like to organise or improve? Daily planning, rotas, orders, stock, menu, events or receipts.",
+      "save": "restaurant/profile.md",
+      "why": "So we start where it helps most, and set up only that."
+    },
+    {
+      "key": "restaurant.tasks",
+      "ask": "What has to happen every day, before opening and after closing?",
+      "area": "daily plan",
+      "save": "restaurant/tasks.md",
+      "why": "So I can plan your day and remind the team."
+    },
+    {
+      "key": "restaurant.staff",
+      "ask": "Who works with you, and how do you plan shifts today? Paper, an app, a group chat.",
+      "area": "rotas",
+      "save": "restaurant/staff.md",
+      "why": "So I can build the rota the way your team works."
+    },
+    {
+      "key": "restaurant.hours",
+      "ask": "What are your opening hours, and which days are busiest?",
+      "area": "rotas",
+      "save": "restaurant/profile.md",
+      "why": "So the rota covers the busy times."
+    },
+    {
+      "key": "restaurant.suppliers",
+      "ask": "Who are your main suppliers, and how do you order? Phone, email, an app.",
+      "area": "orders",
+      "save": "restaurant/suppliers.md",
+      "why": "So I can prepare orders the way each supplier takes them."
+    },
+    {
+      "key": "restaurant.stock",
+      "ask": "What do you keep in stock, and how do you count it today?",
+      "area": "stock",
+      "save": "restaurant/stock.md",
+      "why": "So I can warn you before something runs out."
+    },
+    {
+      "key": "restaurant.menu",
+      "ask": "What's on your menu, and do you know your food costs per dish?",
+      "area": "menu",
+      "save": "restaurant/menu.md",
+      "why": "So I can show what each dish earns."
+    },
+    {
+      "key": "restaurant.events",
+      "ask": "Do you host events or private dinners? How do people book them?",
+      "area": "events",
+      "save": "restaurant/events.md",
+      "why": "So I can handle inquiries and plan them."
+    },
+    {
+      "key": "restaurant.accountant",
+      "ask": "How do receipts get to your accountant today?",
+      "area": "receipts",
+      "save": "restaurant/receipts.md",
+      "why": "So I collect them the way your accountant wants."
+    }
+  ],
+  "later": []
+}

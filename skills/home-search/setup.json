@@ -1,0 +1,108 @@
+{
+  "explain": {
+    "does": "I scan listings for what you want, tell you about new matches first, and plan viewings and applications.",
+    "needs": "Where, rent or buy, the type and size, your budget and move date, then what's a must and what doesn't matter.",
+    "alone": "I search, filter and plan by myself. I send inquiries or applications only after your yes."
+  },
+  "intro": "I can do a lot for your home search: scan the listings for exactly what you want, tell you about new matches first, draft inquiries, plan viewings and keep track of every application. Want me to explain any of that first, or shall we start?",
+  "start": [
+    {
+      "key": "homesearch.where",
+      "ask": "Where are you looking? The city or region, and the districts or areas you like, or want to avoid.",
+      "save": "homes/profile.md",
+      "why": "So I search only the right places."
+    },
+    {
+      "key": "homesearch.deal",
+      "ask": "Rent or buy?",
+      "save": "homes/profile.md",
+      "why": "So I ask only what matters for that."
+    },
+    {
+      "key": "homesearch.type",
+      "ask": "What type of home: an apartment, a house, a penthouse, a townhouse?",
+      "save": "homes/profile.md",
+      "why": "So I ask only what matters for that type."
+    },
+    {
+      "key": "homesearch.size",
+      "ask": "What size do you need? Square metres, rooms, bedrooms and bathrooms.",
+      "save": "homes/profile.md",
+      "why": "So matches are real matches."
+    },
+    {
+      "key": "homesearch.budget",
+      "ask": "What's your budget, including running costs?",
+      "save": "homes/profile.md",
+      "why": "So I only show what you can really have."
+    },
+    {
+      "key": "homesearch.when",
+      "ask": "When do you need to move?",
+      "save": "homes/profile.md",
+      "why": "So I can plan viewings in time."
+    },
+    {
+      "key": "homesearch.rent-terms",
+      "ask": "Furnished or not, lease length, and pets?",
+      "only": "renting",
+      "save": "homes/profile.md",
+      "why": "So I skip places that won't work for you."
+    },
+    {
+      "key": "homesearch.buy-terms",
+      "ask": "Is financing in place? Willing to renovate? For yourself or as an investment?",
+      "only": "buying",
+      "save": "homes/profile.md",
+      "why": "So I count the full cost and show the right homes."
+    },
+    {
+      "key": "homesearch.apartment",
+      "ask": "Which floor, is an elevator a must, and a balcony or terrace?",
+      "only": "an apartment",
+      "save": "homes/profile.md",
+      "why": "So I filter on what matters in an apartment."
+    },
+    {
+      "key": "homesearch.house",
+      "ask": "Plot size, garden, detached or semi-detached, garage?",
+      "only": "a house",
+      "save": "homes/profile.md",
+      "why": "So I filter on what matters in a house."
+    }
+  ],
+  "later": [
+    {
+      "key": "homesearch.checklist",
+      "ask": "For each of these, is it a must, nice to have, or doesn't matter: new build or older, condition, kitchen, storage, heating, energy rating, light, view, parking or charging, schools, transport, shops, quiet or lively, accessibility?",
+      "when": "after the first matches",
+      "save": "homes/taste.md"
+    },
+    {
+      "key": "homesearch.commute",
+      "ask": "Where do you need to get to often, like work or school?",
+      "when": "the first matches",
+      "save": "homes/profile.md"
+    },
+    {
+      "key": "you.getting-around",
+      "ask": "How do you usually get around: car, public transport, taxi or ride app, bike, or a mix?",
+      "when": "the first commute check",
+      "save": "profile.md",
+      "why": "So I plan rides and when to leave the way you travel."
+    },
+    {
+      "key": "homesearch.alerts",
+      "ask": "How fast do you want new matches: right away, or once a day?",
+      "when": "the first match",
+      "save": "homes/profile.md"
+    },
+    {
+      "key": "homesearch.documents",
+      "ask": "For applications: which documents do you have ready?",
+      "when": "the first application",
+      "only": "renting",
+      "save": "homes/profile.md"
+    }
+  ]
+}

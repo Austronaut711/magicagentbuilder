@@ -58,9 +58,9 @@ Call tool: <e.g. Google Meet>
 
 ## Setting up
 
-When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory:
+When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
-- Should I connect your calendar, or keep my own for you? (Skip this if one is already connected.) (`calendar/profile.md`)
+- Should I connect your calendar, or keep my own for you? (Skip this if one is already connected.) (`calendar/profile.md`) Why: So I can find free times and spot clashes in your real calendar.
 
 Ask the rest later, one or two at a time, when they first matter:
 

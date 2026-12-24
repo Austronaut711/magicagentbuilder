@@ -177,11 +177,11 @@ You can't create a recurring schedule from inside this skill. Give the user the 
 
 ## Setting up
 
-When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory:
+When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
-- What do you like going to: concerts, theatre, ballet, sport, exhibitions, parties? (`whats-on/profile.md`)
-- What music do you like? Any favourite bands or musicians? (`memory/interests.md`)
-- Any sport or team you follow? (`memory/interests.md`)
+- What do you like going to: concerts, theatre, ballet, sport, exhibitions, parties? (`whats-on/profile.md`) Why: So I suggest only things you'd actually go to.
+- What music do you like? Any favourite bands or musicians? (`memory/interests.md`) Why: So I can tell you when an artist you like plays nearby.
+- Any sport or team you follow? (`memory/interests.md`) Why: So I can tell you about the matches you care about.
 
 Ask the rest later, one or two at a time, when they first matter:
 

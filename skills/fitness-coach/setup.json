@@ -1,0 +1,65 @@
+{
+  "explain": {
+    "does": "I build a training plan to your goal and adjust it to how your sessions go, with food and recovery that fit.",
+    "needs": "Your goal, your level, what you do now, when you can train, and any injuries.",
+    "alone": "I plan, track and adjust by myself. I never replace your doctor, and I buy nothing without your yes."
+  },
+  "start": [
+    {
+      "key": "fitness.goal",
+      "ask": "What's your goal, and is there a date? A race, a weight, a sport, or just getting fitter.",
+      "save": "fitness/profile.md",
+      "why": "So the plan works back from it."
+    },
+    {
+      "key": "fitness.level",
+      "ask": "Where are you now? Just starting, doing sport now and then, training regularly, or training for something specific.",
+      "save": "fitness/profile.md",
+      "why": "So the plan starts at your level."
+    },
+    {
+      "key": "fitness.now",
+      "ask": "What do you do now, and how often? Running, gym, cycling, team sport.",
+      "save": "fitness/profile.md",
+      "why": "So the plan builds on what you already do."
+    },
+    {
+      "key": "fitness.days",
+      "ask": "How many days a week can you train, and when?",
+      "save": "fitness/profile.md",
+      "why": "So sessions fit your week and calendar."
+    },
+    {
+      "key": "fitness.limits",
+      "ask": "Any injuries or limits I should know about?",
+      "save": "fitness/profile.md",
+      "why": "So I never plan anything that hurts."
+    }
+  ],
+  "later": [
+    {
+      "key": "fitness.equipment",
+      "ask": "What equipment or gym do you have access to?",
+      "when": "the first plan",
+      "save": "fitness/profile.md"
+    },
+    {
+      "key": "fitness.food",
+      "ask": "Should I help with sports nutrition and check supplements you take?",
+      "when": "after the first weeks",
+      "save": "fitness/profile.md"
+    },
+    {
+      "key": "fitness.devices",
+      "ask": "Do you use a watch or app I should read sessions from?",
+      "when": "the first logged session",
+      "save": "fitness/profile.md"
+    },
+    {
+      "key": "fitness.log",
+      "ask": "How do you like to log: a word after training, or a weekly check?",
+      "when": "the first session",
+      "save": "fitness/profile.md"
+    }
+  ]
+}
