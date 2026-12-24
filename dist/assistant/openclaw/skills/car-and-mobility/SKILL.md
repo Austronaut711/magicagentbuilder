@@ -26,7 +26,7 @@ Files: paths like `profile.md` and `mobility/profile.md` are relative to your ag
 - **Calendar skill:** put service, inspection and renewal dates in the calendar.
 - **Travel skill:** car trips abroad (vignettes, tolls, low-emission zones), rental cars at the destination.
 - **Bookings skill:** book a garage appointment after the user's yes.
-- **What's-on skill:** "Getting there" and ride booking for everyday trips.
+- **What's-on skill:** "Getting there" for everyday trips. **Bookings skill:** taxis and ride apps.
 
 ## Files
 

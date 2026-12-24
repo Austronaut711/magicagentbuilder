@@ -32,7 +32,7 @@ Start a chat with `traveller chat` (or `hermes -p traveller chat`) and say "set 
 - **travel:** Uses a travel booking tool if connected (for example Otto Travel in OpenClaw), otherwise a web search or browser tool; plus the inbox and calendar skills if in use.
 - **business-travel:** Works on top of the travel skill. Uses the calendar and inbox skills for meetings, approvals and receipts, and an expense or travel tool if connected.
 - **whats-on:** Uses a maps or places tool if connected, otherwise a web search or browser tool. Works best in a chat app that can share the user's location, such as Telegram or WhatsApp.
-- **bookings:** Uses a web search or browser tool for booking sites, and the calendar and inbox skills if in use.
+- **bookings:** Books through the Aildo plugin where a place or platform is connected, and uses a places tool (for example Google Places) and a maps or routes tool if connected, otherwise web search or a browser. Uses the calendar, inbox, what's-on and memory skills if in use.
 - **calendar:** Uses the calendar tool connected in your framework (for example a Google Calendar or Outlook MCP server or connector).
 - **inbox:** Uses the email tool connected in your framework (for example a Gmail or Outlook MCP server or connector).
 - **car-and-mobility:** Uses a maps or places tool, or a web search or browser tool, for parking, fuel and charging; a parking, charging or rental app if connected; and calendar and travel skills if in use.
