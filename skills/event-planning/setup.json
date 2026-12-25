@@ -99,6 +99,12 @@
       "save": "events/suppliers.md"
     },
     {
+      "key": "events.stay",
+      "ask": "When guests come from far away, do you usually arrange hotels for them, and who pays?",
+      "when": "the first event with guests from far away",
+      "save": "events/profile.md"
+    },
+    {
       "key": "events.promo",
       "ask": "How do you like to get the word out: a flyer, social posts, a page for the event, a newsletter? Do you have a logo or colours to use?",
       "when": "the first event that needs promotion",
