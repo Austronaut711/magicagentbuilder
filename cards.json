@@ -1,0 +1,54 @@
+{
+  "about": "The standard cards a skill can show in HeyBee (HeyBee ADR-0027). The app draws them in its own style; a skill only names the ones it uses in skill.json `cards` and fills them with its data. A skill never brings its own screen. A missing card is added here for everyone.",
+  "groups": [
+    {
+      "name": "Lists and tasks",
+      "cards": [
+        { "type": "checklist", "for": "Things to tick off, by category, who and deadline, with open, in progress and done." },
+        { "type": "list", "for": "A plain list with a detail and a tag per row." },
+        { "type": "board", "for": "Columns like to do, doing, done, with tiles showing who and one detail." }
+      ]
+    },
+    {
+      "name": "Time and projects",
+      "cards": [
+        { "type": "timeline", "for": "Bars and milestones over weeks or months." },
+        { "type": "runsheet", "for": "One day, by the minute, with who does what." },
+        { "type": "countdown", "for": "Days left to a date." },
+        { "type": "steps", "for": "A process: step 3 of 5 and what it's on now." }
+      ]
+    },
+    {
+      "name": "Money",
+      "cards": [
+        { "type": "budget", "for": "Planned, promised, paid and due per line, with warnings." },
+        { "type": "costs", "for": "A table of costs with the total, added up by the app." },
+        { "type": "actual", "for": "Budget against actual per line, with the difference." },
+        { "type": "payments", "for": "What is due to whom and when, and what is paid." },
+        { "type": "quotes", "for": "Up to six offers side by side: price, deposit, free cancel until." },
+        { "type": "split", "for": "Who pays what, and who still owes." }
+      ]
+    },
+    {
+      "name": "Numbers",
+      "cards": [
+        { "type": "chart", "for": "Line, bars up, bars across or a donut for shares; up to 12 points." },
+        { "type": "ring", "for": "Up to three rings with the share in the middle." },
+        { "type": "goal", "for": "Now against a target, with a bar." },
+        { "type": "trend", "for": "One value over days or weeks." }
+      ]
+    },
+    {
+      "name": "People and places",
+      "cards": [
+        { "type": "guests", "for": "Invited, not yet invited, confirmed, maybe, declined; remind and invite." },
+        { "type": "rota", "for": "Shifts: who, role, day and hours." },
+        { "type": "stay", "for": "Places to stay, with room blocks, codes and cut-off dates." }
+      ]
+    },
+    {
+      "name": "Things",
+      "cards": [{ "type": "stock", "for": "What you have against what you need." }]
+    }
+  ]
+}

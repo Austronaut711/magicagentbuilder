@@ -28,5 +28,19 @@
     "A surprise stays a surprise",
     "Honest only"
   ],
-  "setupNote": "Uses the calendar for dates and reminders, the inbox for replies, the people in memory for guests, message drafts for invites, weather, places and routes. Works with Gifts, Family and household, What's on, Bookings, Shopping and Travel."
+  "setupNote": "Uses the calendar for dates and reminders, the inbox for replies, the people in memory for guests, message drafts for invites, weather, places and routes. Works with Gifts, Family and household, What's on, Bookings, Shopping and Travel.",
+  "cards": [
+    "checklist",
+    "board",
+    "steps",
+    "runsheet",
+    "timeline",
+    "budget",
+    "costs",
+    "actual",
+    "quotes",
+    "guests",
+    "stay",
+    "chart"
+  ]
 }
