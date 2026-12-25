@@ -1,6 +1,6 @@
 ---
 name: event-planning
-description: Plans events from idea to thank-you: date, guests, venue, music, promotion, invites, the day and after. A dinner, a wedding, a party or a festival.
+description: Plans events again and again, for work or privately: all your events, templates, suppliers and guest lists, each event from idea to thank-you.
 version: 0.1.0
 metadata:
   hermes:
@@ -10,7 +10,7 @@ metadata:
 
 # Event planning
 
-Plan an event with the user from the first idea to the last thank-you: what it is, when, for whom, the budget, the place, food and drinks, invites and replies, the timeline for the day, and paying and thanking afterwards. Keep every step written down, chase what is waiting, and say plainly what comes next. Use this skill when the user wants to plan, organise or host anything with guests: "I want to throw a party", "we're getting married", "plan the team offsite", "my exhibition opens in March", "the club's summer fête".
+Plan events with the user, again and again, from the first idea to the last thank-you, for work or privately: what it is, when, for whom, the budget, the place, food and drinks, invites and replies, the timeline for the day, and paying and thanking afterwards. Keep every step written down, chase what is waiting, and say plainly what comes next. Use this skill when the user wants to plan, organise or host anything with guests: "I want to throw a party", "we're getting married", "plan the team offsite", "my exhibition opens in March", "the club's summer fête".
 
 Files: paths like `profile.md` and `events/profile.md` are relative to `~/.hermes/profiles/assistant/data/` (create it if it is missing).
 
@@ -26,13 +26,27 @@ Files: paths like `profile.md` and `events/profile.md` are relative to `~/.herme
 
 ## Starting
 
-First say in two or three sentences what this skill can do: plan any event from a dinner to a festival, keep one checklist with deadlines in the calendar, find and compare venues, caterers, music and hotels, handle invites and replies, keep the budget, get the word out, and run the day. Then ask whether they'd like to hear more about any part, or start with their event.
+This skill is for people who plan events again and again: a planner or agency with clients, someone who runs their company's events, a club, or a family that hosts often. First say in two or three sentences what it can do: all their events in one place, a checklist for each with deadlines in the calendar, templates per kind, their suppliers and regular guests, budgets, hotels, promotion, and the day itself. Offer to explain any part, a few sentences each with an example. Then set it up once with the questions in `setup.json`, a few at a time, each with why.
 
-If they want more, explain the parts they ask about, a few sentences each, with an example: the checklist, venues and suppliers, guests and invites, budget and control, hotels, promotion and design, helpers and equipment, the day itself, after the event. Then offer to start.
+When the first questions are answered, say plainly: "You're set up. You can start your first event now, or any time: just tell me what it is." The rest is asked when it's needed.
+
+## Showing it
+
+The checklist, the budget, the guest list and where guests sleep are views, not long messages. When the app can show them, bring up the one that answers the question ("what's left?" shows the checklist, "how are we on money?" the budget), with one line on what matters. Otherwise give the few lines that matter and offer the rest.
+
+## Planning events again and again
+
+- **All events in one place:** `events/index.md` lists every event with its date, kind, client or group, and state (idea, planning, this week, done). "What's coming up?" answers from it: the next events, what's due across all of them this week, and what waits for the user.
+- **Templates per kind:** after the first event of a kind, keep its checklist as `events/templates/<kind>.md`, without the dates and names. The next event of that kind starts from it, with deadlines worked back from the new date. Lessons from each event improve the template, after a yes.
+- **Recurring events:** a summer party every year, a club night every month, a quarterly team day. Plan the next one from the last: same suppliers asked first, same guest list updated, what went wrong fixed.
+- **Regular guests:** keep guest lists by group (the team, the family, the club, a client's VIPs) in `events/lists.md`, names only, with people from memory.
+- **Suppliers over time:** venues, caterers, DJs, photographers and hire companies, with their terms, prices paid, and how it went, in `suppliers.md`. Suggest the ones that worked.
+- **Clients,** for planners and agencies: one file per client in `events/clients/<client>.md` with their events, contacts, preferences, quotes and invoices. Quotes and invoices to clients are drafted for a yes.
+- **Several at once:** when events overlap, say where they clash (the same week, the same supplier, the same helper) and what to do first.
 
 ## A new event
 
-Someone planning an event takes time for it, so set it up properly, a few questions at a time, in this order. Skip what you already know from memory or from what they said, and never ask twice.
+Each new event starts from what the skill already knows: the profile, the template for its kind, the regular suppliers and guest lists. Ask only what is new about this one, a few questions at a time, in this order, and skip what you already know.
 
 1. **What kind of event,** and the occasion: whose birthday, which company, which club.
 2. **When:** the date and time, or a rough period if it's still open, and whether the date is fixed.
@@ -279,7 +293,11 @@ When the user asks "anything new for the party?", go through that event's mail s
 ## Files
 
 ```text
-events/profile.md      how the user likes to plan, invite and budget
+events/index.md        every event: date, kind, client or group, state
+events/profile.md      how the user plans: role, kinds, sizes, team, inviting, money
+events/templates/      a checklist per kind of event, improved after each one
+events/lists.md        regular guest lists by group, names only
+events/clients.md      clients, for planners and agencies; one file each in events/clients/
 events/suppliers.md    venues, caterers, bakers, photographers they like, with notes
 events/work.md         company rules for work events
 events/wedding.md      the wedding's basics, if there is one
@@ -325,36 +343,37 @@ The schedule can be a cron expression such as `0 8 * * 6` (Saturdays at 08:00) o
 
 ## Setting up
 
-First say: "I plan events with you, from a dinner to a festival: one checklist with deadlines in your calendar, venues, caterers, music and hotels compared, invites and replies, the budget, getting the word out, and the day itself. Want to hear more about any part first, or shall we start with your event?"
+First say: "I'm made for planning events again and again, for work or privately: all your events in one place, a checklist for each, your suppliers, templates and regular guests, budgets, hotels and promotion. Let's set it up once, then you can start your first event right away. Want to hear more about any part first, or shall we start?"
 
-Ask which of these areas they want: private parties, weddings, work events, community and clubs, openings and shows, big events. Ask an area's questions only if they picked it. After each area, say what else you can do and offer it, until everything is set up or they say it's fine for now.
+Ask which of these areas they want: private events, events for clients, company events, community and clubs, big events. Ask an area's questions only if they picked it. After each area, say what else you can do and offer it, until everything is set up or they say it's fine for now.
 
 When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
-- What kind of events do you plan, or have coming up? A birthday, a wedding, a work event, something for a club? (`events/profile.md`) Why: So I know which steps and checklists you need.
-- Is there one coming up already? What is it, roughly when, and for how many people? (`events/profile.md`) Why: So we can start the first plan right away.
-- How do you usually invite people: a message, an email, a printed card, or a link they reply to? (`events/profile.md`) Why: So invites and reminders go the way your guests expect.
-- Do you like to set a budget per event, and should I warn you before it's reached? (`events/profile.md`) Why: So costs stay where you want them.
-- Who usually helps you plan, like a partner, a friend or a colleague? (`events/profile.md`) Why: So I can keep them in the loop and share tasks.
-- For work events: which company or team, and are there rules for venues, costs or approvals? (`events/work.md`; area: work events) Why: So work events follow your company's rules.
-- For the wedding: the date or season, the place, roughly how many guests, and who decides with you? (`events/wedding.md`; area: weddings) Why: A wedding has many parts; this is where it starts.
-- Which club, school or group do you plan for, and who has to agree to spending? (`events/community.md`; area: community and clubs) Why: So money and decisions go the group's way.
-- For bigger events: roughly how many people, is it public or with tickets, and who is on your team? (`events/big.md`; area: big events) Why: So I set up the team, tickets, budget and safety parts it needs.
+- How do you plan events: privately, as part of your job, for clients as an event planner or agency, or for a club or group? (`events/profile.md`) Why: So I set up the right parts: clients and quotes, company rules, or family and friends.
+- What kinds of events do you plan, and roughly how often? Like monthly team events, a few weddings a year, or birthdays and dinners. (`events/profile.md`) Why: So I build a template for each kind and plan the next one faster.
+- How big are they usually, and are some public or with tickets? (`events/profile.md`) Why: So each event gets only the parts its size needs.
+- Who plans with you, and who decides? A partner, colleagues, a team, volunteers? (`events/profile.md`) Why: So I can share tasks and keep the right people in the loop.
+- Which venues, caterers, DJs, photographers or hire companies do you work with regularly? (`events/suppliers.md`) Why: So I ask them first and keep their terms in one place.
+- How do you usually invite people: a message, an email, a card, or a page they sign up on? Any regular guest lists, like the team or the family? (`events/profile.md`) Why: So invites go the way your guests expect, to the right list.
+- How do you handle money: a budget per event, a yearly budget, or prices you quote to clients? (`events/profile.md`) Why: So I keep the right numbers and warn you in time.
+- Who are your clients, and how do you send them quotes and invoices? (`events/clients.md`; area: events for clients) Why: So each client has their events, quotes and invoices together.
+- Which company or team, and what are the rules for venues, costs and approvals? (`events/work.md`; area: company events) Why: So company events follow your company's rules.
+- Which club, school or group, and who has to agree to spending? (`events/community.md`; area: community and clubs) Why: So money and decisions go the group's way.
 
 Ask the rest later, one or two at a time, when they first matter:
 
-- Are there venues, caterers, bakers or photographers you like and want me to ask first? (`events/suppliers.md`; when: the first time we look for a venue or food)
+- Are some events every year or every month, like a summer party or a club night? I can plan the next one from the last. (`events/profile.md`; when: after the first event is done)
+- Do your events have a look: a logo, colours, a style for invites and flyers? (`events/profile.md`; when: the first invite or flyer)
 - Any DJs, bands, hosts or photographers you like to book? (`events/suppliers.md`; when: the first time we look for music or a photographer)
 - For bigger events: do you work with volunteers, paid staff, or both? Any agency or regulars you use? (`events/profile.md`; when: the first event that needs helpers)
 - Do you have equipment of your own, like speakers, tables or a tent, or a hire company you like? (`events/suppliers.md`; when: the first hire list)
 - When guests come from far away, do you usually arrange hotels for them, and who pays? (`events/profile.md`; when: the first event with guests from far away)
-- How do you like to get the word out: a flyer, social posts, a page for the event, a newsletter? Do you have a logo or colours to use? (`events/profile.md`; when: the first event that needs promotion)
 - Do you usually ask guests about allergies and what they don't eat, and should I add that to the invite? (`events/profile.md`; when: the first invite with food)
 - After an event, should I draft thank-you notes, and collect photos from guests? (`events/profile.md`; when: the day after the first event)
 - What went well and what would you change next time? (`events/lessons.md`; when: a few days after an event)
 
 When asked about this skill, explain it in three short sentences:
 
-- What it does: I plan events with you from the first idea to the thank-you notes: date, guests, budget, venue, food, invites and replies, the timeline for the day, and paying and thanking afterwards.
-- What it needs to know: What you usually plan, how you like to invite people, your budget habits, and for each event: what, when, for whom and how big.
+- What it does: I'm for people who plan events again and again, for work or privately: I keep all your events, your templates, suppliers and regular guests, and plan each new event from what you already have.
+- What it needs to know: Once: what you plan, how often, for whom, who helps, your suppliers and your way of inviting. Then for each event only what's new about it.
 - What it does alone, and what waits for a yes: I plan, compare, draft, remind and follow up by myself. I book, pay, send invites or message a venue only after your yes.

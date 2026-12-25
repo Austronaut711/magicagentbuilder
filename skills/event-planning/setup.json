@@ -1,84 +1,94 @@
 {
   "explain": {
-    "does": "I plan events with you from the first idea to the thank-you notes: date, guests, budget, venue, food, invites and replies, the timeline for the day, and paying and thanking afterwards.",
-    "needs": "What you usually plan, how you like to invite people, your budget habits, and for each event: what, when, for whom and how big.",
+    "does": "I'm for people who plan events again and again, for work or privately: I keep all your events, your templates, suppliers and regular guests, and plan each new event from what you already have.",
+    "needs": "Once: what you plan, how often, for whom, who helps, your suppliers and your way of inviting. Then for each event only what's new about it.",
     "alone": "I plan, compare, draft, remind and follow up by myself. I book, pay, send invites or message a venue only after your yes."
   },
-  "intro": "I plan events with you, from a dinner to a festival: one checklist with deadlines in your calendar, venues, caterers, music and hotels compared, invites and replies, the budget, getting the word out, and the day itself. Want to hear more about any part first, or shall we start with your event?",
+  "intro": "I'm made for planning events again and again, for work or privately: all your events in one place, a checklist for each, your suppliers, templates and regular guests, budgets, hotels and promotion. Let's set it up once, then you can start your first event right away. Want to hear more about any part first, or shall we start?",
   "areas": [
-    "private parties",
-    "weddings",
-    "work events",
+    "private events",
+    "events for clients",
+    "company events",
     "community and clubs",
-    "openings and shows",
     "big events"
   ],
   "start": [
     {
-      "key": "events.kinds",
-      "ask": "What kind of events do you plan, or have coming up? A birthday, a wedding, a work event, something for a club?",
+      "key": "events.role",
+      "ask": "How do you plan events: privately, as part of your job, for clients as an event planner or agency, or for a club or group?",
       "save": "events/profile.md",
-      "why": "So I know which steps and checklists you need."
+      "why": "So I set up the right parts: clients and quotes, company rules, or family and friends."
     },
     {
-      "key": "events.next",
-      "ask": "Is there one coming up already? What is it, roughly when, and for how many people?",
+      "key": "events.kinds",
+      "ask": "What kinds of events do you plan, and roughly how often? Like monthly team events, a few weddings a year, or birthdays and dinners.",
       "save": "events/profile.md",
-      "why": "So we can start the first plan right away."
+      "why": "So I build a template for each kind and plan the next one faster."
+    },
+    {
+      "key": "events.sizes",
+      "ask": "How big are they usually, and are some public or with tickets?",
+      "save": "events/profile.md",
+      "why": "So each event gets only the parts its size needs."
+    },
+    {
+      "key": "events.team",
+      "ask": "Who plans with you, and who decides? A partner, colleagues, a team, volunteers?",
+      "save": "events/profile.md",
+      "why": "So I can share tasks and keep the right people in the loop."
+    },
+    {
+      "key": "events.suppliers",
+      "ask": "Which venues, caterers, DJs, photographers or hire companies do you work with regularly?",
+      "save": "events/suppliers.md",
+      "why": "So I ask them first and keep their terms in one place."
     },
     {
       "key": "events.invite",
-      "ask": "How do you usually invite people: a message, an email, a printed card, or a link they reply to?",
+      "ask": "How do you usually invite people: a message, an email, a card, or a page they sign up on? Any regular guest lists, like the team or the family?",
       "save": "events/profile.md",
-      "why": "So invites and reminders go the way your guests expect."
+      "why": "So invites go the way your guests expect, to the right list."
     },
     {
       "key": "events.budget",
-      "ask": "Do you like to set a budget per event, and should I warn you before it's reached?",
+      "ask": "How do you handle money: a budget per event, a yearly budget, or prices you quote to clients?",
       "save": "events/profile.md",
-      "why": "So costs stay where you want them."
+      "why": "So I keep the right numbers and warn you in time."
     },
     {
-      "key": "events.help",
-      "ask": "Who usually helps you plan, like a partner, a friend or a colleague?",
-      "save": "events/profile.md",
-      "why": "So I can keep them in the loop and share tasks."
+      "key": "events.clients",
+      "ask": "Who are your clients, and how do you send them quotes and invoices?",
+      "save": "events/clients.md",
+      "area": "events for clients",
+      "why": "So each client has their events, quotes and invoices together."
     },
     {
       "key": "events.company",
-      "ask": "For work events: which company or team, and are there rules for venues, costs or approvals?",
+      "ask": "Which company or team, and what are the rules for venues, costs and approvals?",
       "save": "events/work.md",
-      "area": "work events",
-      "why": "So work events follow your company's rules."
-    },
-    {
-      "key": "events.wedding",
-      "ask": "For the wedding: the date or season, the place, roughly how many guests, and who decides with you?",
-      "save": "events/wedding.md",
-      "area": "weddings",
-      "why": "A wedding has many parts; this is where it starts."
+      "area": "company events",
+      "why": "So company events follow your company's rules."
     },
     {
       "key": "events.club",
-      "ask": "Which club, school or group do you plan for, and who has to agree to spending?",
+      "ask": "Which club, school or group, and who has to agree to spending?",
       "save": "events/community.md",
       "area": "community and clubs",
       "why": "So money and decisions go the group's way."
-    },
-    {
-      "key": "events.big",
-      "ask": "For bigger events: roughly how many people, is it public or with tickets, and who is on your team?",
-      "save": "events/big.md",
-      "area": "big events",
-      "why": "So I set up the team, tickets, budget and safety parts it needs."
     }
   ],
   "later": [
     {
-      "key": "events.suppliers",
-      "ask": "Are there venues, caterers, bakers or photographers you like and want me to ask first?",
-      "when": "the first time we look for a venue or food",
-      "save": "events/suppliers.md"
+      "key": "events.recurring",
+      "ask": "Are some events every year or every month, like a summer party or a club night? I can plan the next one from the last.",
+      "when": "after the first event is done",
+      "save": "events/profile.md"
+    },
+    {
+      "key": "events.brand",
+      "ask": "Do your events have a look: a logo, colours, a style for invites and flyers?",
+      "when": "the first invite or flyer",
+      "save": "events/profile.md"
     },
     {
       "key": "events.acts",
@@ -102,12 +112,6 @@
       "key": "events.stay",
       "ask": "When guests come from far away, do you usually arrange hotels for them, and who pays?",
       "when": "the first event with guests from far away",
-      "save": "events/profile.md"
-    },
-    {
-      "key": "events.promo",
-      "ask": "How do you like to get the word out: a flyer, social posts, a page for the event, a newsletter? Do you have a logo or colours to use?",
-      "when": "the first event that needs promotion",
       "save": "events/profile.md"
     },
     {
