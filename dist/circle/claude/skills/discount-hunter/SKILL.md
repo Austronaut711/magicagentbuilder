@@ -1,6 +1,6 @@
 ---
 name: discount-hunter
-description: Watch the user's wish list across the web and Aildo shops, and get the best price: alert on drops and deals, negotiate with Aildo shops. Never buys.
+description: Watch the user's wish list across the web and trusted shops, and get the best price: alert on drops and deals, ask shops to match. Never buys alone.
 ---
 
 # Discount hunter

@@ -1,6 +1,6 @@
 ---
 name: bookings
-description: Book tables, rides, appointments and tickets: asks like a person, suggests rated options, books via Aildo first after your yes, then reminds and follows up.
+description: Book tables, rides, appointments and tickets: asks like a person, suggests rated options, books after your yes, then reminds and follows up.
 ---
 
 # Bookings

@@ -1,6 +1,6 @@
 ---
 name: alfai-shopping
-description: Buy from certified web shops through Aildo: find shops, check trust, compare quotes. Buys only after a yes, or within the user's auto-buy limits.
+description: Buy from verified, trusted web shops: find shops, check trust, compare quotes. Buys only after a yes, or within the user's auto-buy limits.
 metadata: {"openclaw":{"emoji":"🛒","requires":{"config":["mcp.servers.alfai"]}}}
 ---
 
