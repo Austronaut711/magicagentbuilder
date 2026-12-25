@@ -4,7 +4,7 @@
 
 # 🧭 Assistant for OpenClaw
 
-A personal assistant with skills for your day, inbox, calendar, family, travel, car and mobility, bookings, what's on, shopping, style, deals, gifts, returns, your trusted circle of friends, home search, savings, insurance, a personal digest, studying, running a restaurant, health and fitness coaching, learning goals and finding your next chapter. It drafts and proposes; you approve anything that sends, books, buys or deletes.
+A personal assistant with skills for your day, inbox, calendar, family, travel, car and mobility, bookings, what's on, event planning, shopping, style, deals, gifts, returns, your trusted circle of friends, home search, savings, insurance, a personal digest, studying, running a restaurant, health and fitness coaching, learning goals and finding your next chapter. It drafts and proposes; you approve anything that sends, books, buys or deletes.
 
 Tested with OpenClaw 2026.12.10. Run these from this folder.
 
@@ -42,6 +42,7 @@ openclaw skills install ./skills/travel --agent assistant
 openclaw skills install ./skills/business-travel --agent assistant
 openclaw skills install ./skills/bookings --agent assistant
 openclaw skills install ./skills/whats-on --agent assistant
+openclaw skills install ./skills/event-planning --agent assistant
 openclaw skills install ./skills/style --agent assistant
 openclaw skills install ./skills/gifts --agent assistant
 openclaw skills install ./skills/returns-and-claims --agent assistant
@@ -76,6 +77,7 @@ Each skill should be listed under "Ready and visible to model". Then run `opencl
 - **business-travel:** Works on top of the travel skill. Uses the calendar and inbox skills for meetings, approvals and receipts, and an expense or travel tool if connected.
 - **bookings:** Books through the Aildo plugin where a place or platform is connected, and uses a places tool (for example Google Places) and a maps or routes tool if connected, otherwise web search or a browser. Uses the calendar, inbox, what's-on and memory skills if in use.
 - **whats-on:** Uses a maps or places tool if connected, otherwise a web search or browser tool. Works best in a chat app that can share the user's location, such as Telegram or WhatsApp.
+- **event-planning:** Uses the calendar skill for dates and reminders, the inbox for replies from venues and suppliers, and the people in memory for the guest list. Bookings and shopping can take over a table or an order after a yes.
 - **style:** Buys through alfai-shopping, watches prices and end-of-season sales with discount-hunter, and takes trend picks from creators the user follows through trusted-circle, if in use. Uses a web search or browser tool for fashion blogs and shops' trend pages.
 - **gifts:** Uses alfai-shopping and discount-hunter to find and buy gifts at certified shops, whats-on for experience gifts and tickets, and calendar for dates, if in use.
 - **returns-and-claims:** Uses the inbox skill to find order confirmations, shipping and refund emails, and the Aildo plugin's receipts and shop agents for Aildo orders, if in use.

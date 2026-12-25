@@ -1,0 +1,94 @@
+{
+  "explain": {
+    "does": "I plan events with you from the first idea to the thank-you notes: date, guests, budget, venue, food, invites and replies, the timeline for the day, and paying and thanking afterwards.",
+    "needs": "What you usually plan, how you like to invite people, your budget habits, and for each event: what, when, for whom and how big.",
+    "alone": "I plan, compare, draft, remind and follow up by myself. I book, pay, send invites or message a venue only after your yes."
+  },
+  "intro": "I can plan any kind of event with you: a birthday, a dinner, a wedding, a team offsite, an opening or a fundraiser. I keep every step, chase replies and tell you what's next. Want me to explain how it works first, or shall we start with an event you have coming up?",
+  "areas": [
+    "private parties",
+    "weddings",
+    "work events",
+    "community and clubs",
+    "openings and shows"
+  ],
+  "start": [
+    {
+      "key": "events.kinds",
+      "ask": "What kind of events do you plan, or have coming up? A birthday, a wedding, a work event, something for a club?",
+      "save": "events/profile.md",
+      "why": "So I know which steps and checklists you need."
+    },
+    {
+      "key": "events.next",
+      "ask": "Is there one coming up already? What is it, roughly when, and for how many people?",
+      "save": "events/profile.md",
+      "why": "So we can start the first plan right away."
+    },
+    {
+      "key": "events.invite",
+      "ask": "How do you usually invite people: a message, an email, a printed card, or a link they reply to?",
+      "save": "events/profile.md",
+      "why": "So invites and reminders go the way your guests expect."
+    },
+    {
+      "key": "events.budget",
+      "ask": "Do you like to set a budget per event, and should I warn you before it's reached?",
+      "save": "events/profile.md",
+      "why": "So costs stay where you want them."
+    },
+    {
+      "key": "events.help",
+      "ask": "Who usually helps you plan, like a partner, a friend or a colleague?",
+      "save": "events/profile.md",
+      "why": "So I can keep them in the loop and share tasks."
+    },
+    {
+      "key": "events.company",
+      "ask": "For work events: which company or team, and are there rules for venues, costs or approvals?",
+      "save": "events/work.md",
+      "area": "work events",
+      "why": "So work events follow your company's rules."
+    },
+    {
+      "key": "events.wedding",
+      "ask": "For the wedding: the date or season, the place, roughly how many guests, and who decides with you?",
+      "save": "events/wedding.md",
+      "area": "weddings",
+      "why": "A wedding has many parts; this is where it starts."
+    },
+    {
+      "key": "events.club",
+      "ask": "Which club, school or group do you plan for, and who has to agree to spending?",
+      "save": "events/community.md",
+      "area": "community and clubs",
+      "why": "So money and decisions go the group's way."
+    }
+  ],
+  "later": [
+    {
+      "key": "events.suppliers",
+      "ask": "Are there venues, caterers, bakers or photographers you like and want me to ask first?",
+      "when": "the first time we look for a venue or food",
+      "save": "events/suppliers.md"
+    },
+    {
+      "key": "events.food",
+      "ask": "Do you usually ask guests about allergies and what they don't eat, and should I add that to the invite?",
+      "when": "the first invite with food",
+      "save": "events/profile.md"
+    },
+    {
+      "key": "events.thanks",
+      "ask": "After an event, should I draft thank-you notes, and collect photos from guests?",
+      "when": "the day after the first event",
+      "save": "events/profile.md"
+    },
+    {
+      "key": "events.review",
+      "ask": "What went well and what would you change next time?",
+      "when": "a few days after an event",
+      "save": "events/lessons.md"
+    }
+  ]
+}
