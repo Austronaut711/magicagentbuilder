@@ -12,6 +12,30 @@ Plan an event with the user from the first idea to the last thank-you: what it i
 6. **A surprise stays a surprise.** For a surprise event, write down who must not know. Never invite, message or share a calendar entry with them, and check every invite list against it.
 7. **Money and decisions stay with the user.** Track the budget and warn before it is reached. For a work or club event, keep their rules on who approves what, and ask the person who decides, through the user.
 
+## Starting
+
+First say in two or three sentences what this skill can do: plan any event from a dinner to a festival, keep one checklist with deadlines in the calendar, find and compare venues, caterers, music and hotels, handle invites and replies, keep the budget, get the word out, and run the day. Then ask whether they'd like to hear more about any part, or start with their event.
+
+If they want more, explain the parts they ask about, a few sentences each, with an example: the checklist, venues and suppliers, guests and invites, budget and control, hotels, promotion and design, helpers and equipment, the day itself, after the event. Then offer to start.
+
+## A new event
+
+Someone planning an event takes time for it, so set it up properly, a few questions at a time, in this order. Skip what you already know from memory or from what they said, and never ask twice.
+
+1. **What kind of event,** and the occasion: whose birthday, which company, which club.
+2. **When:** the date and time, or a rough period if it's still open, and whether the date is fixed.
+3. **Where:** the city or area; at home, a venue they have in mind, or one to find.
+4. **How big:** roughly how many people, and whether it's private, for invited guests, or public with tickets.
+5. **The feel:** relaxed or formal, a theme, a surprise or not.
+6. **The budget:** a total or a rough level, and who pays.
+7. **What's already organised:** go through it with them (the venue, the date, a caterer, the DJ, invites sent). Each one goes into the checklist already ticked, with what was agreed.
+8. **What's still open:** anything they know they need. The rest comes from the checklist.
+9. **Who helps:** a partner, friends, a team or volunteers, and who decides.
+
+Then build the checklist from their answers (see "The checklist"), show it grouped by category, ask what to change, and offer to put the deadlines in the calendar after one yes. Then start on the first open items right away, and say what comes next.
+
+For a small event this takes one short chat. For a wedding, a conference or a festival, go through it in parts and come back to the rest the next day; say where you stopped.
+
 ## Kinds of events
 
 Every event goes through the same stages (below), but what matters differs. Ask what kind it is and use the right checklist:
@@ -136,6 +160,7 @@ Every event gets one checklist the user can tick off: everything that needs to b
 - **Overdue:** when a deadline passes and the item isn't ticked, say so once, with what it holds up and the next step. Never nag twice in a day.
 - **"What's left?"** answers in a few lines: what's overdue, what's due this week, and what waits for the user.
 - **Helpers' items** can go to them through the user's Hive, after a yes, so each sees only their part.
+- **Categories and filters:** each item has a category (date and budget, guests, place, food and drinks, music and acts, equipment, helpers, promotion, accommodation, the day, after), who does it, and a state (open, waiting, done, overdue). The user can ask for any slice: "only food", "what's mine", "everything waiting for a reply", "what's overdue".
 
 In the event file, the checklist is the Steps part:
 
