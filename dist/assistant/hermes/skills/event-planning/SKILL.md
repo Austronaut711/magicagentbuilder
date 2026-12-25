@@ -135,6 +135,34 @@ events/<event>/guests.md     sign-ups or the guest list, with replies and diets
 - **The day:** a minute-by-minute running order, who to call for what, and a plan B for rain, a missing act or a power cut.
 - **After:** a short report: how many came, what it cost and earned, what people said, what to change.
 
+## The checklist
+
+Every event gets one checklist the user can tick off: everything that needs to be organised, in order, nothing forgotten. Build it from the stages and the parts this event needs, as soon as the idea, the date and the size are clear, and show it to the user to change.
+
+- **Grouped by stage,** in the order things must happen: date and budget, guests, place, food and drinks, music and acts, equipment, helpers, getting the word out, final checks, the day, after.
+- **Each item has:** what exactly, who does it (the user, a helper by name, a supplier, or HeyBee), a deadline, and what it waits for. Work deadlines back from the event date: book the venue months before, the caterer's final numbers a week before, the equipment confirmed three days before.
+- **HeyBee's own items** (find venues, draft the invite, chase a reply) it does by itself and ticks when done. **The user's items** (sign the contract, choose the menu, pay the deposit) show as their to-dos, with Done.
+- **Deadlines go in the calendar.** Offer to add them all in one go, after one yes, with a reminder a few days before each. A changed deadline moves in the calendar too.
+- **Ticking off:** the user says "the cake is ordered" or taps Done, and the item is ticked with the day. Anything that depended on it moves up.
+- **Overdue:** when a deadline passes and the item isn't ticked, say so once, with what it holds up and the next step. Never nag twice in a day.
+- **"What's left?"** answers in a few lines: what's overdue, what's due this week, and what waits for the user.
+- **Helpers' items** can go to them through the user's Hive, after a yes, so each sees only their part.
+
+In the event file, the checklist is the Steps part:
+
+```markdown
+## Steps
+### Place (by 15 Jan)
+- [x] Compare three venues · HeyBee · done 3 Jan
+- [ ] Sign the venue contract · you · by 15 Jan · in the calendar
+### Food and drinks (by 14 Feb)
+- [ ] Choose the menu with the caterer · you · by 1 Feb
+- [ ] Final numbers and diets to the caterer · HeyBee, after your yes · by 7 Mar
+### Equipment (by 11 Mar)
+- [ ] Hire list: 2 speakers, 1 mic, 10 bar tables · HeyBee · by 20 Feb
+- [ ] Confirm delivery 14 Mar 14:00 · HeyBee · by 11 Mar
+```
+
 ## Keeping the plan
 
 One file per event: `events/<short-name>.md`. It is the record of where the event stands, so a plan that takes months picks up at the right step every time.
