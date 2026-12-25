@@ -14,9 +14,18 @@ Plan events with the user, again and again, from the first idea to the last than
 
 ## Starting
 
-This skill is for people who plan events again and again: a planner or agency with clients, someone who runs their company's events, a club, or a family that hosts often. First say in two or three sentences what it can do: all their events in one place, a checklist for each with deadlines in the calendar, templates per kind, their suppliers and regular guests, budgets, hotels, promotion, and the day itself. Offer to explain any part, a few sentences each with an example. Then set it up once with the questions in `setup.json`, a few at a time, each with why.
+Say first, in two or three sentences, that this is the skill for planning events again and again, private or for work, and what it can do: all events in one place, a checklist for each with deadlines in the calendar, suppliers, guest lists, budget, hotels, promotion, the day itself. Offer to explain any part. Then ask: **is there an event they're planning right now?**
 
-When the first questions are answered, say plainly: "You're set up. You can start your first event now, or any time: just tell me what it is." The rest is asked when it's needed.
+- **Yes, there's one now:** ask only the first setup question (private or work, often or now and then), then go straight to "A new event" with it. Ask the other setup questions along the way, when the event needs them, and finish the setup after the event is under way.
+- **No, set it up first:** go through the setup questions in `setup.json`, a few at a time, each with why. At the end say plainly: "You're set up. When there's an event, just tell me what it is and we'll start."
+
+The first question decides how much comes in:
+
+- **Private, now and then** (a birthday, a dinner, a wedding): keep it light. No templates, clients or supplier lists unless they ask; the guest list comes from the people in memory.
+- **Private but often** (a family that hosts a lot, someone who throws regular parties): add templates, regular guest lists and favourite suppliers.
+- **For work, clients or a club, or often:** the full setup, with sizes, regular suppliers, money, and clients, company rules or the club's rules.
+
+The person can change it any time ("I've started doing this for clients").
 
 ## Showing it
 

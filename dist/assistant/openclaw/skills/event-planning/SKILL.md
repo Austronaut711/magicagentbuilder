@@ -22,9 +22,18 @@ Files: paths like `profile.md` and `events/profile.md` are relative to your agen
 
 ## Starting
 
-This skill is for people who plan events again and again: a planner or agency with clients, someone who runs their company's events, a club, or a family that hosts often. First say in two or three sentences what it can do: all their events in one place, a checklist for each with deadlines in the calendar, templates per kind, their suppliers and regular guests, budgets, hotels, promotion, and the day itself. Offer to explain any part, a few sentences each with an example. Then set it up once with the questions in `setup.json`, a few at a time, each with why.
+Say first, in two or three sentences, that this is the skill for planning events again and again, private or for work, and what it can do: all events in one place, a checklist for each with deadlines in the calendar, suppliers, guest lists, budget, hotels, promotion, the day itself. Offer to explain any part. Then ask: **is there an event they're planning right now?**
 
-When the first questions are answered, say plainly: "You're set up. You can start your first event now, or any time: just tell me what it is." The rest is asked when it's needed.
+- **Yes, there's one now:** ask only the first setup question (private or work, often or now and then), then go straight to "A new event" with it. Ask the other setup questions along the way, when the event needs them, and finish the setup after the event is under way.
+- **No, set it up first:** go through the setup questions in `setup.json`, a few at a time, each with why. At the end say plainly: "You're set up. When there's an event, just tell me what it is and we'll start."
+
+The first question decides how much comes in:
+
+- **Private, now and then** (a birthday, a dinner, a wedding): keep it light. No templates, clients or supplier lists unless they ask; the guest list comes from the people in memory.
+- **Private but often** (a family that hosts a lot, someone who throws regular parties): add templates, regular guest lists and favourite suppliers.
+- **For work, clients or a club, or often:** the full setup, with sizes, regular suppliers, money, and clients, company rules or the club's rules.
+
+The person can change it any time ("I've started doing this for clients").
 
 ## Showing it
 
@@ -339,19 +348,19 @@ Examples: `0 8 * * 6` is Saturdays at 08:00, `0 9 1 * *` is the 1st of each mont
 
 ## Setting up
 
-First say: "I'm made for planning events again and again, for work or privately: all your events in one place, a checklist for each, your suppliers, templates and regular guests, budgets, hotels and promotion. Let's set it up once, then you can start your first event right away. Want to hear more about any part first, or shall we start?"
+First say: "This is the skill for planning events, again and again: private ones like birthdays and dinners, or for work, clients or a club. We set it up once, then you can plan your first event straight away. Do you have an event you're planning right now? Then we can start with it, and set up the rest along the way."
 
 Ask which of these areas they want: private events, events for clients, company events, community and clubs, big events. Ask an area's questions only if they picked it. After each area, say what else you can do and offer it, until everything is set up or they say it's fine for now.
 
 When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
-- How do you plan events: privately, as part of your job, for clients as an event planner or agency, or for a club or group? (`events/profile.md`) Why: So I set up the right parts: clients and quotes, company rules, or family and friends.
+- First: is this for private events, like birthdays, dinners or a wedding, or for work: your company, clients, or a club? And do you plan events often, or now and then? (`events/profile.md`) Why: So I keep it simple for a party now and then, and set up clients, rules and templates if you plan often.
 - What kinds of events do you plan, and roughly how often? Like monthly team events, a few weddings a year, or birthdays and dinners. (`events/profile.md`) Why: So I build a template for each kind and plan the next one faster.
-- How big are they usually, and are some public or with tickets? (`events/profile.md`) Why: So each event gets only the parts its size needs.
 - Who plans with you, and who decides? A partner, colleagues, a team, volunteers? (`events/profile.md`) Why: So I can share tasks and keep the right people in the loop.
-- Which venues, caterers, DJs, photographers or hire companies do you work with regularly? (`events/suppliers.md`) Why: So I ask them first and keep their terms in one place.
 - How do you usually invite people: a message, an email, a card, or a page they sign up on? Any regular guest lists, like the team or the family? (`events/profile.md`) Why: So invites go the way your guests expect, to the right list.
-- How do you handle money: a budget per event, a yearly budget, or prices you quote to clients? (`events/profile.md`) Why: So I keep the right numbers and warn you in time.
+- How big are they usually, and are some public or with tickets? (`events/profile.md`; only if they plan for work, for clients, or often) Why: So each event gets only the parts its size needs.
+- Which venues, caterers, DJs, photographers or hire companies do you work with regularly? (`events/suppliers.md`; only if they plan for work, for clients, or often) Why: So I ask them first and keep their terms in one place.
+- How do you handle money: a budget per event, a yearly budget, or prices you quote to clients? (`events/profile.md`; only if they plan for work, for clients, or often) Why: So I keep the right numbers and warn you in time.
 - Who are your clients, and how do you send them quotes and invoices? (`events/clients.md`; area: events for clients) Why: So each client has their events, quotes and invoices together.
 - Which company or team, and what are the rules for venues, costs and approvals? (`events/work.md`; area: company events) Why: So company events follow your company's rules.
 - Which club, school or group, and who has to agree to spending? (`events/community.md`; area: community and clubs) Why: So money and decisions go the group's way.

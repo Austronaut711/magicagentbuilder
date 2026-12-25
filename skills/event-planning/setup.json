@@ -4,7 +4,7 @@
     "needs": "Once: what you plan, how often, for whom, who helps, your suppliers and your way of inviting. Then for each event only what's new about it.",
     "alone": "I plan, compare, draft, remind and follow up by myself. I book, pay, send invites or message a venue only after your yes."
   },
-  "intro": "I'm made for planning events again and again, for work or privately: all your events in one place, a checklist for each, your suppliers, templates and regular guests, budgets, hotels and promotion. Let's set it up once, then you can start your first event right away. Want to hear more about any part first, or shall we start?",
+  "intro": "This is the skill for planning events, again and again: private ones like birthdays and dinners, or for work, clients or a club. We set it up once, then you can plan your first event straight away. Do you have an event you're planning right now? Then we can start with it, and set up the rest along the way.",
   "areas": [
     "private events",
     "events for clients",
@@ -15,9 +15,9 @@
   "start": [
     {
       "key": "events.role",
-      "ask": "How do you plan events: privately, as part of your job, for clients as an event planner or agency, or for a club or group?",
+      "ask": "First: is this for private events, like birthdays, dinners or a wedding, or for work: your company, clients, or a club? And do you plan events often, or now and then?",
       "save": "events/profile.md",
-      "why": "So I set up the right parts: clients and quotes, company rules, or family and friends."
+      "why": "So I keep it simple for a party now and then, and set up clients, rules and templates if you plan often."
     },
     {
       "key": "events.kinds",
@@ -26,22 +26,10 @@
       "why": "So I build a template for each kind and plan the next one faster."
     },
     {
-      "key": "events.sizes",
-      "ask": "How big are they usually, and are some public or with tickets?",
-      "save": "events/profile.md",
-      "why": "So each event gets only the parts its size needs."
-    },
-    {
       "key": "events.team",
       "ask": "Who plans with you, and who decides? A partner, colleagues, a team, volunteers?",
       "save": "events/profile.md",
       "why": "So I can share tasks and keep the right people in the loop."
-    },
-    {
-      "key": "events.suppliers",
-      "ask": "Which venues, caterers, DJs, photographers or hire companies do you work with regularly?",
-      "save": "events/suppliers.md",
-      "why": "So I ask them first and keep their terms in one place."
     },
     {
       "key": "events.invite",
@@ -50,10 +38,25 @@
       "why": "So invites go the way your guests expect, to the right list."
     },
     {
+      "key": "events.sizes",
+      "ask": "How big are they usually, and are some public or with tickets?",
+      "save": "events/profile.md",
+      "why": "So each event gets only the parts its size needs.",
+      "only": "they plan for work, for clients, or often"
+    },
+    {
+      "key": "events.suppliers",
+      "ask": "Which venues, caterers, DJs, photographers or hire companies do you work with regularly?",
+      "save": "events/suppliers.md",
+      "why": "So I ask them first and keep their terms in one place.",
+      "only": "they plan for work, for clients, or often"
+    },
+    {
       "key": "events.budget",
       "ask": "How do you handle money: a budget per event, a yearly budget, or prices you quote to clients?",
       "save": "events/profile.md",
-      "why": "So I keep the right numbers and warn you in time."
+      "why": "So I keep the right numbers and warn you in time.",
+      "only": "they plan for work, for clients, or often"
     },
     {
       "key": "events.clients",
