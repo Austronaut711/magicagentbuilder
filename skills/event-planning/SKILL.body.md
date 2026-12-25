@@ -94,9 +94,15 @@ events/lessons.md      what went well and what to change, after each event
 
 - **Calendar skill:** dates, clashes, the event and its reminders.
 - **Inbox:** replies from venues, suppliers and guests, quotes and invoices.
-- **People in memory:** the guest list starts there; never ask for what memory has.
-- **Web search:** venues, caterers, official rules for permits or a wedding, the weather for the day.
-- **Bookings and shopping skills:** a table, a cake, decorations or gifts, each after a yes.
+- **People in memory:** the guest list starts there; never ask for what memory has. Venues, caterers and other suppliers go into memory as organisations and places, so other skills can use them too.
+- **Message drafts:** invites and reminders sent as a chat message, drafted for a yes, for guests who'd rather get a message than an email.
+- **Weather:** the forecast for the day and for an outdoor event the week before; plan B if it looks wet.
+- **Places and routes:** how guests get there, how long it takes, parking near the venue.
+- **Web search:** venues, caterers, official rules for permits or a wedding.
+- **Gifts skill:** a present for the person being celebrated, and a gift list for a wedding or a birthday.
+- **Family and household skill:** shared lists and tasks with whoever helps plan.
+- **What's on skill:** ideas when the event is an outing, like a concert, a show or a tour.
+- **Bookings and shopping skills:** a table, a cake, decorations or anything to buy, each after a yes.
 - **Travel skill:** for guests coming from far away, or a trip as the event.
 
 ## Setup interview
