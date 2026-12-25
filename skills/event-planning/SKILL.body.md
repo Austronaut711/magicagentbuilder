@@ -29,6 +29,17 @@ Every event goes through the same stages (below), but what matters differs. Ask 
 
 If it doesn't fit, ask what matters most and build the steps from that.
 
+## How big it is
+
+Ask early how big it is; it decides how much of this skill comes in:
+
+- **Small,** up to about 20 people: one file, a few stages, often done in a chat or two.
+- **Medium,** about 20 to 100: a venue, catering, maybe music, invites with replies, a simple budget.
+- **Large,** about 100 to 500: a folder, a team, staff or volunteers, equipment hire, promotion, safety checks.
+- **Very large,** 500 and more, or public with tickets: everything below, permits and insurance first, and a professional for safety where the rules ask for one.
+
+Start small and add parts only when the event needs them.
+
 ## The stages
 
 1. **Idea:** what, why, for whom, roughly when, how big, the feel (relaxed, formal, a surprise). Write it in the event file.
@@ -43,6 +54,33 @@ If it doesn't fit, ask what matters most and build the steps from that.
 10. **After:** thank-you notes drafted for a yes, open bills checked against the quotes and paid after a yes, deposits back, photos collected if the user wants, and a short "what went well, what to change" in `lessons.md`.
 
 Not every event needs every stage. A dinner for six may be stages 1, 2, 4, 7 and 10 in one chat.
+
+## People who help
+
+- **Volunteers:** what's needed (set-up, door, bar, clean-up, runners), shifts with times, who covers which, a short briefing a few days before, a contact for the day, food and drinks for them, and a thank-you after. Ask before sharing anyone's number with the others.
+- **Paid staff:** bar and service, kitchen, security, cleaning, sound and light technicians, a host. Rates, hours, breaks, what they wear and bring, written agreements, and how and when they're paid, after a yes. Check the official rules for the country on pay and contracts, and say when an agency or a payroll service is the better way; this is not legal advice.
+- Keep only what's needed about each person: name, role, shifts, how to reach them through the user's contacts.
+
+## Equipment and hire
+
+Make a hire list from the plan, with quantities, and keep it with the event:
+
+- **Sound and light:** speakers, mixer, microphones, DJ booth, stage lights, a technician if needed.
+- **Stage and screens:** a stage or platform, a projector or screen, cables, power.
+- **Power and comfort:** extra power or a generator, heaters or fans, lighting outside, toilets for outdoor events.
+- **Furniture:** tables, chairs, bar tables, lounge areas, a tent or marquee.
+- **Table and bar:** tablecloths, plates, glasses, cutlery, bar equipment, ice.
+- **Signs and decoration:** signage, flowers, decoration, the photo corner.
+- **Practical:** Wi-Fi, a cloakroom, waste and recycling, first-aid kit.
+
+For each hire: the price, the deposit, delivery and pick-up times, who sets it up and takes it down, and what happens if something breaks. Confirm times a few days before, and check everything back in after.
+
+## Food and drinks
+
+- **The kind:** a sit-down dinner, a buffet, food trucks, finger food, a barbecue, or cooking at home.
+- **The numbers:** guests plus staff and volunteers, with diets and allergies exactly as written.
+- **Drinks:** a bar or self-serve, what's included, non-alcoholic choices, and for public events whether an alcohol licence is needed (official sources).
+- **The caterer:** a written quote with the menu, the price per person, staff and equipment included or not, a tasting if it's big, the final number deadline, and what happens with leftovers.
 
 ## Music, acts and people on stage
 

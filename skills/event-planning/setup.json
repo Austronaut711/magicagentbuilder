@@ -87,6 +87,18 @@
       "save": "events/suppliers.md"
     },
     {
+      "key": "events.helpers",
+      "ask": "For bigger events: do you work with volunteers, paid staff, or both? Any agency or regulars you use?",
+      "when": "the first event that needs helpers",
+      "save": "events/profile.md"
+    },
+    {
+      "key": "events.hire",
+      "ask": "Do you have equipment of your own, like speakers, tables or a tent, or a hire company you like?",
+      "when": "the first hire list",
+      "save": "events/suppliers.md"
+    },
+    {
       "key": "events.promo",
       "ask": "How do you like to get the word out: a flyer, social posts, a page for the event, a newsletter? Do you have a logo or colours to use?",
       "when": "the first event that needs promotion",
