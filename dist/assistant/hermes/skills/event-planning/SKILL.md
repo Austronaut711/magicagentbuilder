@@ -124,7 +124,8 @@ events/<event>/plan.md       status line, stages and steps, what waits for whom
 events/<event>/programme.md  the running order, by day and minute
 events/<event>/people.md     the team and their roles, speakers, acts, volunteers
 events/<event>/suppliers.md  quotes, contracts, deposits, contacts
-events/<event>/budget.md     income (tickets, sponsors) and costs, line by line
+events/<event>/budget.md     plan, promised, paid and due per line; income; buffer
+events/<event>/stay.md       hotels, room blocks, cut-off dates, the rooming list
 events/<event>/guests.md     sign-ups or the guest list, with replies and diets
 ```
 
@@ -162,6 +163,40 @@ In the event file, the checklist is the Steps part:
 - [ ] Hire list: 2 speakers, 1 mic, 10 bar tables · HeyBee · by 20 Feb
 - [ ] Confirm delivery 14 Mar 14:00 · HeyBee · by 11 Mar
 ```
+
+## Budget and control
+
+Keep a real budget for every event bigger than a dinner, in `budget.md` (or a spreadsheet, if the user wants one):
+
+- **Lines:** venue, food and drinks, music and acts, equipment, staff, promotion and design, accommodation, transport, decoration, fees and licences, insurance, and a buffer of about ten percent for surprises.
+- **For each line:** the plan, what is promised (quote accepted), what is paid, and what is still due and when.
+- **Income,** if there is any: tickets, sponsors, a contribution from the company or the club, guests chipping in. For a ticketed event, the break-even: how many tickets cover the costs.
+- **Per head:** the cost per guest, so the user sees what one more or one less person means.
+- **Cash:** when each deposit and payment is due, so no due date surprises the user; every payment after a yes.
+- **Warnings:** say it when a line reaches 80 percent of its plan, and again when it's over, with what it means for the total and where to save.
+- **Splitting costs:** for a private event shared with friends or family, who pays what, and who still owes; drafts of a friendly reminder for a yes.
+- **At the end:** the final account against the plan, every receipt and invoice kept, deposits back, and for a work or club event a summary for whoever approves it.
+
+## Where guests sleep
+
+For guests from far away, a wedding, a retreat or a conference:
+
+- **The list:** hotels and other places to stay near the venue, with the distance or travel time, the price range, how many rooms, and what suits whom (families, budget, accessible rooms).
+- **Asking first:** after a yes, ask two or three for availability on the dates and a group rate.
+- **Room blocks:** a group rate, how many rooms are held, the date by which guests must book (the cut-off), what happens to rooms nobody books, and whether the user has to pay for them. Get it in writing before saying yes.
+- **For guests:** a booking code or link and the deadline, in the invite or a separate message after a yes; a reminder before the cut-off.
+- **The rooming list:** who sleeps where and which nights, who pays (each guest, the user, the company), arrival and departure, check-in times.
+- **Getting there:** a shuttle or taxis between the hotel and the venue, and late rides home.
+
+## Often forgotten
+
+- **Plan B:** for rain, a sick act, a caterer or venue that cancels. Every big item has a backup, and the budget has its buffer.
+- **Getting there and home:** parking, public transport, shuttles, late taxis, and directions in the invite.
+- **The date:** check it doesn't clash with holidays, school breaks or a big match.
+- **Neighbours and noise:** the local noise times, and a friendly note before a party at home.
+- **Photos:** ask before posting pictures of guests, and say so in the invite for a bigger event.
+- **First aid and emergencies:** a first-aid kit, who to call, the nearest hospital, and for bigger events the first-aid cover the rules ask for.
+- **The end of the night:** clean-up, waste and recycling, hired gear back on time, lost and found, and deposits returned.
 
 ## Keeping the plan
 
@@ -287,6 +322,7 @@ Ask the rest later, one or two at a time, when they first matter:
 - Any DJs, bands, hosts or photographers you like to book? (`events/suppliers.md`; when: the first time we look for music or a photographer)
 - For bigger events: do you work with volunteers, paid staff, or both? Any agency or regulars you use? (`events/profile.md`; when: the first event that needs helpers)
 - Do you have equipment of your own, like speakers, tables or a tent, or a hire company you like? (`events/suppliers.md`; when: the first hire list)
+- When guests come from far away, do you usually arrange hotels for them, and who pays? (`events/profile.md`; when: the first event with guests from far away)
 - How do you like to get the word out: a flyer, social posts, a page for the event, a newsletter? Do you have a logo or colours to use? (`events/profile.md`; when: the first event that needs promotion)
 - Do you usually ask guests about allergies and what they don't eat, and should I add that to the invite? (`events/profile.md`; when: the first invite with food)
 - After an event, should I draft thank-you notes, and collect photos from guests? (`events/profile.md`; when: the day after the first event)
