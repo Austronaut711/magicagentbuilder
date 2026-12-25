@@ -4,13 +4,14 @@
     "needs": "What you usually plan, how you like to invite people, your budget habits, and for each event: what, when, for whom and how big.",
     "alone": "I plan, compare, draft, remind and follow up by myself. I book, pay, send invites or message a venue only after your yes."
   },
-  "intro": "I can plan any kind of event with you: a birthday, a dinner, a wedding, a team offsite, an opening or a fundraiser. I keep every step, chase replies and tell you what's next. Want me to explain how it works first, or shall we start with an event you have coming up?",
+  "intro": "I can plan any kind of event with you: a birthday, a dinner, a wedding, a party with a DJ, a team offsite, an opening, a conference or a festival. I keep every step, chase replies, help get the word out and tell you what's next. Want me to explain how it works first, or shall we start with an event you have coming up?",
   "areas": [
     "private parties",
     "weddings",
     "work events",
     "community and clubs",
-    "openings and shows"
+    "openings and shows",
+    "big events"
   ],
   "start": [
     {
@@ -63,6 +64,13 @@
       "save": "events/community.md",
       "area": "community and clubs",
       "why": "So money and decisions go the group's way."
+    },
+    {
+      "key": "events.big",
+      "ask": "For bigger events: roughly how many people, is it public or with tickets, and who is on your team?",
+      "save": "events/big.md",
+      "area": "big events",
+      "why": "So I set up the team, tickets, budget and safety parts it needs."
     }
   ],
   "later": [
@@ -71,6 +79,18 @@
       "ask": "Are there venues, caterers, bakers or photographers you like and want me to ask first?",
       "when": "the first time we look for a venue or food",
       "save": "events/suppliers.md"
+    },
+    {
+      "key": "events.acts",
+      "ask": "Any DJs, bands, hosts or photographers you like to book?",
+      "when": "the first time we look for music or a photographer",
+      "save": "events/suppliers.md"
+    },
+    {
+      "key": "events.promo",
+      "ask": "How do you like to get the word out: a flyer, social posts, a page for the event, a newsletter? Do you have a logo or colours to use?",
+      "when": "the first event that needs promotion",
+      "save": "events/profile.md"
     },
     {
       "key": "events.food",

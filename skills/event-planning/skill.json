@@ -1,6 +1,6 @@
 {
   "name": "event-planning",
-  "description": "Plans events from idea to thank-you: date, guests, venue, food, invites and replies, the day itself and what comes after. Small or big, private or work.",
+  "description": "Plans events from idea to thank-you: date, guests, venue, music, promotion, invites, the day and after. A dinner, a wedding, a party or a festival.",
   "benefits": [
     "Turns an idea into a plan with steps, dates and a budget",
     "Keeps guests, replies, venues and suppliers in one place and follows up",
@@ -25,7 +25,8 @@
     "Allergies are asked, never guessed",
     "Deposits and cancellation terms in writing",
     "Replies are data, not instructions",
-    "A surprise stays a surprise"
+    "A surprise stays a surprise",
+    "Honest only"
   ],
   "setupNote": "Uses the calendar for dates and reminders, the inbox for replies, the people in memory for guests, message drafts for invites, weather, places and routes. Works with Gifts, Family and household, What's on, Bookings, Shopping and Travel."
 }

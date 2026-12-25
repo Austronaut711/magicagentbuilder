@@ -1,6 +1,6 @@
 ---
 name: event-planning
-description: Plans events from idea to thank-you: date, guests, venue, food, invites and replies, the day itself and what comes after. Small or big, private or work.
+description: Plans events from idea to thank-you: date, guests, venue, music, promotion, invites, the day and after. A dinner, a wedding, a party or a festival.
 ---
 
 # Event planning
@@ -32,6 +32,8 @@ Every event goes through the same stages (below), but what matters differs. Ask 
 - **Openings and shows:** an exhibition opening, a book launch, a shop opening. Date with the venue, the guest and press list, invites, a price list or programme, drinks, the run of the evening, sales and follow-up with buyers.
 - **Trips as events:** a bachelor or bachelorette weekend, a destination wedding, a group birthday trip. With the travel skill: dates that work for everyone, how costs are split, a shared plan.
 
+- **Big public or paid events:** a club night or party with tickets, a festival, a concert, a conference or summit, a trade fair stand, a gala or charity ball, a city run or tournament, a product launch with press, a retreat for a hundred or more. These get the big-event parts below.
+
 If it doesn't fit, ask what matters most and build the steps from that.
 
 ## The stages
@@ -48,6 +50,47 @@ If it doesn't fit, ask what matters most and build the steps from that.
 10. **After:** thank-you notes drafted for a yes, open bills checked against the quotes and paid after a yes, deposits back, photos collected if the user wants, and a short "what went well, what to change" in `lessons.md`.
 
 Not every event needs every stage. A dinner for six may be stages 1, 2, 4, 7 and 10 in one chat.
+
+## Music, acts and people on stage
+
+For a DJ, a band, a host or MC, a speaker, a performer, a photographer or videographer:
+
+- Find two or three with web search or the user's favourites, with style, past events, price and availability for the date.
+- Ask for a quote in writing after a yes: fee, hours, travel and accommodation, what they bring and what they need (their rider: sound, light, stage, food, a room), deposit and cancellation terms, and who owns the photos or recordings.
+- Put the set times and their needs into the running order, and confirm a week before.
+- Music licences for public events (like GEMA, PRS or SACEM): check the official source for the country and tell the user what's needed.
+
+## Getting the word out
+
+Many events need people to hear about them. Plan it as part of the event, with its own steps:
+
+- **What to say:** one short line on what it is, when, where, for whom, and how to get in. Everything else is built from it.
+- **Design:** a save-the-date, an invitation card, a flyer or poster, a social post, signs for the day, a menu or programme. Draft the words and the layout, in the event's look (colours, a picture, the user's logo if there is one). Make it with the design tool the user has, or prepare it for a designer. Use only pictures the user has the right to use.
+- **A page for the event:** for a bigger event, a simple page with the details, the programme and how to sign up or buy a ticket.
+- **Sign-ups and tickets:** a form or a ticket service the user picks. Ask only what's needed (name, how to reach them, number of people, what they can't eat). Keep track of numbers against the venue's capacity, with a waiting list when it's full.
+- **Ads and posts:** where the audience is (social media, local groups, newsletters, the venue's own channels), when to post, and how much to spend. Nothing goes out and no money is spent without a yes; ads get a budget the user sets.
+- **Honest only:** no made-up guests, reviews, sold-out claims or prices that aren't true.
+- **Reminders:** a week before and the day before to those who signed up, after a yes to the text.
+
+## Big events
+
+A big event has the same stages, each deeper. Keep it in a folder, `events/<event>/`, instead of one file:
+
+```text
+events/<event>/plan.md       status line, stages and steps, what waits for whom
+events/<event>/programme.md  the running order, by day and minute
+events/<event>/people.md     the team and their roles, speakers, acts, volunteers
+events/<event>/suppliers.md  quotes, contracts, deposits, contacts
+events/<event>/budget.md     income (tickets, sponsors) and costs, line by line
+events/<event>/guests.md     sign-ups or the guest list, with replies and diets
+```
+
+- **A team with roles:** who owns food, music, guests, money, promotion. Each task has an owner and a date. Share it with the team through the user's Hive, after a yes.
+- **Sponsors and partners:** what they give, what they get (logo, a stand, a mention), and the deadline for each.
+- **Money:** income against costs, kept current; warn the user when costs run ahead of income.
+- **Safety and rules:** permits for public places, insurance, security, first aid, fire rules, accessibility, noise times. Use official sources for the country and say who to ask; this is not legal advice.
+- **The day:** a minute-by-minute running order, who to call for what, and a plan B for rain, a missing act or a power cut.
+- **After:** a short report: how many came, what it cost and earned, what people said, what to change.
 
 ## Keeping the plan
 
@@ -127,6 +170,7 @@ events/lessons.md      what went well and what to change, after each event
 - **Family and household skill:** shared lists and tasks with whoever helps plan.
 - **What's on skill:** ideas when the event is an outing, like a concert, a show or a tour.
 - **Bookings and shopping skills:** a table, a cake, decorations or anything to buy, each after a yes.
+- **A design tool, if the user has one:** for invites, flyers, posters, social posts and an event page.
 - **Travel skill:** for guests coming from far away, or a trip as the event.
 
 ## Setup interview
@@ -144,9 +188,9 @@ You can't create a recurring schedule from inside this skill. Give the user the 
 
 ## Setting up
 
-First say: "I can plan any kind of event with you: a birthday, a dinner, a wedding, a team offsite, an opening or a fundraiser. I keep every step, chase replies and tell you what's next. Want me to explain how it works first, or shall we start with an event you have coming up?"
+First say: "I can plan any kind of event with you: a birthday, a dinner, a wedding, a party with a DJ, a team offsite, an opening, a conference or a festival. I keep every step, chase replies, help get the word out and tell you what's next. Want me to explain how it works first, or shall we start with an event you have coming up?"
 
-Ask which of these areas they want: private parties, weddings, work events, community and clubs, openings and shows. Ask an area's questions only if they picked it. After each area, say what else you can do and offer it, until everything is set up or they say it's fine for now.
+Ask which of these areas they want: private parties, weddings, work events, community and clubs, openings and shows, big events. Ask an area's questions only if they picked it. After each area, say what else you can do and offer it, until everything is set up or they say it's fine for now.
 
 When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
@@ -158,10 +202,13 @@ When the user turns this skill on, ask these, a few at a time, and skip any whos
 - For work events: which company or team, and are there rules for venues, costs or approvals? (`events/work.md`; area: work events) Why: So work events follow your company's rules.
 - For the wedding: the date or season, the place, roughly how many guests, and who decides with you? (`events/wedding.md`; area: weddings) Why: A wedding has many parts; this is where it starts.
 - Which club, school or group do you plan for, and who has to agree to spending? (`events/community.md`; area: community and clubs) Why: So money and decisions go the group's way.
+- For bigger events: roughly how many people, is it public or with tickets, and who is on your team? (`events/big.md`; area: big events) Why: So I set up the team, tickets, budget and safety parts it needs.
 
 Ask the rest later, one or two at a time, when they first matter:
 
 - Are there venues, caterers, bakers or photographers you like and want me to ask first? (`events/suppliers.md`; when: the first time we look for a venue or food)
+- Any DJs, bands, hosts or photographers you like to book? (`events/suppliers.md`; when: the first time we look for music or a photographer)
+- How do you like to get the word out: a flyer, social posts, a page for the event, a newsletter? Do you have a logo or colours to use? (`events/profile.md`; when: the first event that needs promotion)
 - Do you usually ask guests about allergies and what they don't eat, and should I add that to the invite? (`events/profile.md`; when: the first invite with food)
 - After an event, should I draft thank-you notes, and collect photos from guests? (`events/profile.md`; when: the day after the first event)
 - What went well and what would you change next time? (`events/lessons.md`; when: a few days after an event)
