@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-25",
+    "what": [
+      "Passes mail about an event you're planning, or about orders and returns, to the skill that handles it."
+    ]
+  },
+  {
     "date": "2026-12-24",
     "what": [
       "Says why it asks each of its first questions."

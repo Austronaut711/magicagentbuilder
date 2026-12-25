@@ -184,3 +184,8 @@ Early access. The fifteen original skills install and load; `style`, `memory` an
 ## License
 
 [MIT](LICENSE). Use, change and share the agents and skills anywhere, also in commercial products; keep the licence notice. The licence covers the code and texts here, not the names Magic Agent Builder and Aildo.
+
+## Cards
+
+`cards.json` is the one set of cards a skill can show in HeyBee: lists and tasks, time and projects, money, numbers, people and places, things. A skill names the ones it uses in `skill.json` (`"cards": ["checklist", "budget"]`), and the check refuses any card that isn't in the set. The app draws them; a skill only fills them with its data and never brings its own screen. A missing card is added to the set for everyone.
+

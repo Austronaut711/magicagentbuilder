@@ -2,7 +2,7 @@
   "name": "assistant",
   "displayName": "Assistant",
   "version": "0.1.0",
-  "description": "A personal assistant with skills for your day, inbox, calendar, family, travel, car and mobility, bookings, what's on, shopping, style, deals, gifts, returns, your trusted circle of friends, home search, savings, insurance, a personal digest, studying, running a restaurant, health and fitness coaching, learning goals and finding your next chapter. It drafts and proposes; you approve anything that sends, books, buys or deletes.",
+  "description": "A personal assistant with skills for your day, inbox, calendar, family, travel, car and mobility, bookings, what's on, event planning, shopping, style, deals, gifts, returns, your trusted circle of friends, home search, savings, insurance, a personal digest, studying, running a restaurant, health and fitness coaching, learning goals and finding your next chapter. It drafts and proposes; you approve anything that sends, books, buys or deletes.",
   "author": {
     "name": "Magic Agent Builder"
   },
@@ -42,6 +42,9 @@
     "events",
     "local",
     "culture",
+    "party",
+    "wedding",
+    "planning",
     "fashion",
     "style",
     "wardrobe",
@@ -84,7 +87,6 @@
     "goals",
     "purpose",
     "career",
-    "planning",
     "memory",
     "profile",
     "privacy"

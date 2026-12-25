@@ -75,6 +75,7 @@ function checkChanges(dir, list) {
   return out;
 }
 
+const CARD_TYPES = new Set(readJson(join(root, "cards.json")).groups.flatMap((g) => g.cards.map((c) => c.type)));
 const skills = {};
 for (const dir of readdirSync(join(root, "skills"))) {
   const meta = readJson(join(root, "skills", dir, "skill.json"));
@@ -92,6 +93,11 @@ for (const dir of readdirSync(join(root, "skills"))) {
   for (const t of meta.requiredTools) if (!body.includes(`\`${t}\``)) errors.push(`${dir}: tool ${t} not described`);
   for (const s of meta.mustContain) if (!body.includes(s)) errors.push(`${dir}: missing "${s}"`);
   for (const f of meta.files) if (!existsSync(join(root, "skills", dir, f))) errors.push(`${dir}: missing file ${f}`);
+  // Cards a skill shows come from the one set in cards.json (HeyBee ADR-0027); a skill can't bring its own.
+  if (meta.cards !== undefined) {
+    if (!Array.isArray(meta.cards) || meta.cards.length > 12) errors.push(`${dir}: cards must be a list of at most 12`);
+    for (const c of meta.cards ?? []) if (!CARD_TYPES.has(c)) errors.push(`${dir}: card "${c}" is not in cards.json`);
+  }
   const setupPath = join(root, "skills", dir, "setup.json");
   const setup = existsSync(setupPath) ? readJson(setupPath) : null;
   if (setup) errors.push(...checkSetup(dir, setup));
