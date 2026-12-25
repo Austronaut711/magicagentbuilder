@@ -31,6 +31,8 @@ Read `profile.md` and `inbox/profile.md`. Then go through unread or recent mail 
 
 Show "Needs you" first, one line each: sender, subject, what they want, by when. Offer a draft for each item that needs a reply.
 
+Mail that belongs to a skill the user has goes to that skill, which knows what to do with it: replies, invites, quotes and invoices for an event the user is planning go to event planning; orders, deliveries, returns and refunds to returns and claims. Mention it in one line ("2 new for the Spring show: the venue replied, a quote from the caterer") and let that skill handle it.
+
 ## Drafting
 
 - Write in the user's voice from `inbox/profile.md`: tone, length, sign-off, language per contact if set.
