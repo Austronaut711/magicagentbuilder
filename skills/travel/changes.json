@@ -2,6 +2,17 @@
   {
     "date": "2026-12-27",
     "what": [
+      "Looks things up by itself and comes back with a recommendation, instead of asking before each look-up",
+      "A tour with several stops: asks how you like to travel, then shows two or three different routes to choose from",
+      "Works out the route you pick: flights, the way between the stops, a hotel for each, what to do and the total",
+      "Asks what you want to do there, like diving, exploring or relaxing, and builds the route around it",
+      "In a group, uses what the group remembers; gives good links to go with the plan",
+      "No to-do list before you agree to a plan. After your yes it takes over and leaves you as little as possible"
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "what": [
       "Plans like a good travel planner: gets the picture first, thinks wide, then has an opinion",
       "Asks follow-up questions that build on your last answer, one at a time",
       "Suggests five quite different places, then asks what you like or miss",
