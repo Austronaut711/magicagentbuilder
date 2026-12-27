@@ -1,5 +1,16 @@
 [
   {
+    "date": "2026-12-27",
+    "what": [
+      "Leads a trip from the first wish to a finished plan, instead of starting with a search",
+      "Asks one short question at a time, and only what it doesn't know yet",
+      "Suggests two or three places that fit, then plans the way there, the stay, the days and the total",
+      "Knows what matters for skiing, beach, city, road trips, hiking, wellness and small children",
+      "Plans for groups: different starting places, rooms, cost per person and who does what",
+      "Says what is still open and offers one next step"
+    ]
+  },
+  {
     "date": "2026-12-24",
     "what": [
       "A ride or transfer to the airport or station is booked through the Bookings skill",

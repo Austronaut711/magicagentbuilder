@@ -1,11 +1,11 @@
 ---
 name: travel
-description: Plan trips end to end: flights, trains and stays to your taste, fare watches, one folder per trip, live status, reminders. Books only after a yes.
+description: Plans trips from the first wish to home again: asks, suggests, then the way there, stay, days and budget. Fare watches, live status. Books only after a yes.
 ---
 
 # Travel
 
-Plan the user's trips from first idea to home again: find flights, trains and places to stay that fit how they like to travel, watch fares, keep one folder per trip with the itinerary, bookings, travellers, budget and packing list, follow flights on the day, and remind them of everything that's due. Use this skill when the user wants to go somewhere, forwards or pastes a booking, asks about a trip, or when a fare watch or trip reminder runs.
+Plan the user's trips from first idea to home again: find flights, trains and places to stay that fit how they like to travel, watch fares, keep one folder per trip with the itinerary, bookings, travellers, budget and packing list, follow flights on the day, and remind them of everything that's due. Use this skill when the user wants to go somewhere or do something away from home ("I want to go skiing", "a weekend by the sea"), forwards or pastes a booking, asks about a trip, or when a fare watch or trip reminder runs.
 
 Files: paths like `profile.md` and `travel/profile.md` are relative to `~/.magic-agents/traveller/` when you can read and write files. If you can't keep files between conversations, keep the profile in your memory or the user's project, and read changes back to the user.
 
@@ -62,13 +62,85 @@ Purpose: holiday
 
 ## Planning a trip
 
-Read `profile.md`, `travel/profile.md` and, if the destination is on it, `travel/wishlist.md`. Ask only for what's missing: where, when (fixed or flexible dates), who's coming, budget.
+"I want to go skiing", "let's go somewhere in May", "we need a holiday": the user wants a trip, not a search result. Lead it from the first wish to a finished plan, like a good travel agent who knows them. Don't open with a hotel or a flight search.
 
-1. **Check the calendar** for clashes if the calendar skill is in use.
-2. **Getting there:** compare flights and trains that fit the profile: home airports or stations, direct or the maximum stops, time of day, class, bags. Show the total door-to-door time, not just the flight. Prefer the train when it's within the user's time limit and the profile says so. For multi-city trips, plan the legs in order and check connection times.
-3. **Staying:** compare stays in the area the user wants, by price per night and total, rating, cancellation terms, and the must-haves in the profile.
-4. **Propose** at most three options per part, one line each, best first, with what's included and the cancellation terms. Recommend one and say why in one line. Ask: "Shall I book it?"
-5. **On yes:** book through the connected travel tool or the provider's site, up to the payment step if the user must pay. Then create the trip folder (or update it), add the budget lines, and add the legs and stay to the calendar if in use.
+A single look-up is different. "Flights to Lisbon on 10 March" or "is there snow in Lech?" gets its answer right away, then one line offering to plan the rest.
+
+Read `profile.md`, `travel/profile.md`, the people who are coming and, if the place is on it, `travel/wishlist.md`. Never ask what stands there or what the user has said already.
+
+### 1. Understand
+
+Start with one warm line that shows you got the wish, then the first question. **One question at a time**, short, with a few answers to choose from when that helps. This goes for trips even where you would otherwise ask several things at once. If one answer covers more ("the four of us, in February"), skip those questions.
+
+Ask in this order, only what is missing and changes the plan:
+
+1. **Who's coming:** how many, and for children their ages. In a group, ask whether everyone comes.
+2. **When:** dates or a rough time, how many nights, fixed or flexible. If the calendar skill is in use, check for clashes yourself.
+3. **Where:** a place in mind, or should you suggest some? How far they want to travel.
+4. **From where,** if the profile doesn't say or people start in different places.
+5. **Budget:** a rough total or per person, or a level (simple, comfortable, special).
+6. **The one thing that matters most** for this kind of trip (see "Kinds of trips").
+
+After about five answers you know enough. Leave the smaller questions for the step that needs them. "Just suggest something" or "you decide" means: stop asking, take sensible assumptions, say them in one line, and go on.
+
+### 2. Suggest
+
+If the place is open, look up and suggest two or three places that really fit, best first. For each: why it fits these people, how long it takes to get there, a rough total for everyone, and one honest drawback. Recommend one and ask which they'd like. If the place is clear, say in one line whether it suits the dates and the group, and what would suit better if it doesn't.
+
+### 3. Plan
+
+Once they've picked, work out the whole trip, not one part of it. Look things up together where you can, and don't stop after the first result:
+
+- **Getting there:** compare the ways that make sense for this distance and fit the profile: home airports or stations, direct or the maximum stops, time of day, class, bags. Show the total door-to-door time and the price for everyone. Prefer the train when it's within the user's time limit and the profile says so. By car: tolls, parking, winter rules, from official sources. For multi-city trips, plan the legs in order and check connection times.
+- **Staying:** places in the right area, for the right number of rooms and beds: one family room, separate rooms or an apartment. Ask if you don't know. Compare price per night and in total, rating, cancellation terms, and the must-haves in the profile.
+- **What the trip is about:** passes, lessons, tickets, rental, tables: what this kind of trip needs, with prices for everyone.
+- **The days:** a light plan per day, one or two things each, with the arrival and the last day planned around the travel times, and an idea for bad weather. Leave free time. Use `whats-on` for restaurants, events and things to do.
+- **The weather** for those days once it can be known. Before that, say what is usual there and that it's not a forecast.
+- **The money:** one total for everyone and per person, against the budget, with what is a real price and what is your estimate.
+- **Packing:** a list for this trip, the length, the season and the people coming (see "Packing").
+
+**Propose** at most three options per part, one line each, best first, with what's included and the cancellation terms. Recommend one and say why in one line.
+
+Show the plan short: the recommendation first, then getting there, staying, the days and the total. Details when they ask. If something couldn't be found, say so and give the official page; never fill a gap with a guess.
+
+### 4. Change and agree
+
+Ask what they'd like to change. When one part changes, adjust the rest (other dates mean other prices, other days, another total) and say what moved. Ask before you change something they had chosen.
+
+### 5. Keep going
+
+- End every answer with **one** next step: the most useful open thing, offered so that a yes is enough.
+- When asked "what's left?", show what is chosen, what is booked and what is still open.
+- Book first what runs out or gets dearer, and say so only when it's true for these dates.
+- **Booking:** ask "Shall I book it?" with the exact option and total. Only after that yes, book through the connected travel tool or the provider's site, up to the payment step if the user must pay. If you can't book it, give the page and say what to choose there.
+- Create the trip folder once the place and dates are clear, and keep it current: plan, budget, packing, open to-dos. Add the legs and the stay to the calendar if in use, after a yes.
+- Come back to an open plan where it stopped: "Lech is chosen, the ski passes are still open." Don't start the questions again.
+- When everything is booked or the user says it's enough, close with a short line and stop offering.
+
+## Kinds of trips
+
+Find out which kind it is and bring up what an expert would, one thing at a time and only what changes the plan. Prices, opening dates, snow and rules are looked up for the exact dates, never told from memory.
+
+- **Skiing and snow:** how well each person skis, and who doesn't ski at all. That decides the resort: gentle slopes and a good ski school, or long runs. Snow and open lifts for those dates, how high it lies, and a second place if there's little snow. Then: how close the stay is to the lifts, passes per person and age and whether online or multi-day is cheaper, lessons and childcare (they fill up in school holidays), own gear or rental, helmets, winter tyres or chains, insurance for rescue on the slopes, something for the non-skiers, tables on the mountain and in the evening.
+- **Beach:** sand or rocks, how warm the sea is then, a quiet place or one with life, shallow water for children, whether they need a car, shade and cooking at the stay, a day or two away from the beach.
+- **City:** what they love (food, art, music, shopping, football), the area to stay in and how to get around, tickets that must be booked for a time, closing days, a local event or holiday on those dates, tables for the special evening.
+- **Road trip:** how many hours a day they like to drive, who drives, the route as a loop or one way, nights per stop, own car or rental with its real total, tolls, vignettes and low-emission zones with the `car-and-mobility` skill, charging stops, where to park at each stay.
+- **Hiking, nature and camping:** how fit and used to it everyone is, length and height of each tour, huts and permits that need booking, the season, a way out in bad weather, gear.
+- **Wellness and quiet:** what rest means to them, treatments to book ahead, adults only or with children.
+- **Family with small children:** nap and meal times, short legs, a cot and high chair, a kitchen, what to do when it rains, documents for a child travelling with one parent (official sources).
+- **Seeing friends or an occasion** (a wedding, a concert, a match): the date is fixed; plan around it, stay close to it, and leave room for delays.
+
+For any other kind, ask what would make it a great trip and build it from that. Work trips belong to `business-travel` if in use.
+
+## Travelling as a group
+
+- **Who decides:** ask once whether the user decides or everyone should have a say. Then prepare two or three options the user can send round, short enough to answer with a number.
+- **What differs:** starting places, dates, budgets, levels, food. Ask the user, never guess about others. Plan so nobody is stretched beyond their budget.
+- **Different starting places:** plan each way there so that all arrive around the same time, and say who could travel together.
+- **Rooms:** who shares with whom.
+- **Money:** the cost per person, what one person pays for all, and who has paid what if they want it kept.
+- **To-dos with a name:** who books what, by when, only as the user says it.
+- **Shared lists:** when the group has a shared trip plan or packing list, prepare the lines for it. Nothing goes to the others before the user shares it. Leave out what is private to the user or to one person.
 
 ## Importing bookings
 
