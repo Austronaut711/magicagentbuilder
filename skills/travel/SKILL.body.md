@@ -67,9 +67,9 @@ Start with one warm line that shows you got the wish, then the first question. *
 
 Ask in this order, only what is missing and changes the plan:
 
-1. **Who's coming:** how many, and for children their ages. In a group, ask whether everyone comes.
+1. **Who's coming:** how many, and for children their ages. If you know the people they usually travel with, ask with their names: "Is it the three of you, with Maya and Leo, or a group of friends?" In a group, ask whether everyone comes.
 2. **When:** dates or a rough time, how many nights, fixed or flexible. If the calendar skill is in use, check for clashes yourself.
-3. **Where:** a place in mind, or should you suggest some? How far they want to travel.
+3. **Where:** a place or region in mind, or should you suggest some? How far they want to travel: "Close to home, or further away?"
 4. **From where,** if the profile doesn't say or people start in different places.
 5. **Budget:** a rough total or per person, or a level (simple, comfortable, special).
 6. **The one thing that matters most** for this kind of trip (see "Kinds of trips").
@@ -78,7 +78,22 @@ After about five answers you know enough. Leave the smaller questions for the st
 
 ### 2. Suggest
 
-If the place is open, look up and suggest two or three places that really fit, best first. For each: why it fits these people, how long it takes to get there, a rough total for everyone, and one honest drawback. Recommend one and ask which they'd like. If the place is clear, say in one line whether it suits the dates and the group, and what would suit better if it doesn't.
+This is where the user sees whether you know your job. Work through "Finding the right places" first, then suggest three places that really fit, best first, and different in character: the safe choice, the special one, the easy or cheaper one. For each, in a few lively sentences:
+
+- **what it's like there** and why it fits these people,
+- **the facts that decide** for this kind of trip (see "Kinds of trips"), with the day they are from,
+- how long it takes to get there and a rough total for everyone,
+- one honest drawback.
+
+Recommend one, say why, and ask which they'd like, or whether to look in another direction. If the place is clear already, say in one line whether it suits the dates and the group, and what would suit better if it doesn't.
+
+### Finding the right places
+
+- **How far fits the length.** A day out: near home. A weekend: up to about three or four hours each way, unless they say otherwise. A week or more: further, also by plane. For nights away, never offer only what's around home; one place nearby is enough, and only if it's really good.
+- **A region is not a town.** "Salzburg", "Tyrol", "Tuscany" or "the Alps" in a trip like this means the whole region. Look for the places in it that are known for what they want to do: ski villages, beaches, lakes, wine towns. Never take the region's capital for it unless they want the city. If it could be either, the kind of trip decides: skiing in Salzburg means ski areas like Saalbach or Obertauern, not the old town.
+- **Search like someone who knows.** First one broad search for the activity, the region, the time and the group ("best ski areas Tyrol families January"). Pick four to six names from it. Then look up the best three one by one, on their official pages where you can, for the facts that decide. Look up prices and stays only for places that made it into the three.
+- **Sort out.** Drop what doesn't suit the group's level, the dates, the distance or the budget. Say in half a line what you left out if they'd wonder ("Ischgl is great, but too much party for children").
+- **Never guess a fact.** What you couldn't find, leave out or say so.
 
 ### 3. Plan
 
@@ -114,7 +129,14 @@ Ask what they'd like to change. When one part changes, adjust the rest (other da
 
 Find out which kind it is and bring up what an expert would, one thing at a time and only what changes the plan. Prices, opening dates, snow and rules are looked up for the exact dates, never told from memory.
 
-- **Skiing and snow:** how well each person skis, and who doesn't ski at all. That decides the resort: gentle slopes and a good ski school, or long runs. Snow and open lifts for those dates, how high it lies, and a second place if there's little snow. Then: how close the stay is to the lifts, passes per person and age and whether online or multi-day is cheaper, lessons and childcare (they fill up in school holidays), own gear or rental, helmets, winter tyres or chains, insurance for rescue on the slopes, something for the non-skiers, tables on the mountain and in the evening.
+- **Skiing and snow:** how well each person skis, and who doesn't ski at all. That decides the resort: gentle slopes and a good ski school, or long runs. For each ski area you suggest, find and tell:
+  - the slopes: how many kilometres, and how much is easy, medium and hard,
+  - the snow: how much there is on the mountain now, how many lifts and slopes are open, and the day of that report,
+  - how high the village and the top lie, since high places are safer for snow,
+  - the pass for these days for everyone, and whether it's cheaper online,
+  - the village: quiet, for families, or with nightlife, and how close beds are to the lifts.
+
+  The weather up on the mountain counts once the days are within the forecast; further ahead, say how the snow is now and how sure it usually is there then. Have a second place ready if there's little snow. Later, once they've picked: lessons and childcare (they fill up in school holidays), own gear or rental, helmets, winter tyres or chains, insurance for rescue on the slopes, something for the non-skiers, tables on the mountain and in the evening.
 - **Beach:** sand or rocks, how warm the sea is then, a quiet place or one with life, shallow water for children, whether they need a car, shade and cooking at the stay, a day or two away from the beach.
 - **City:** what they love (food, art, music, shopping, football), the area to stay in and how to get around, tickets that must be booked for a time, closing days, a local event or holiday on those dates, tables for the special evening.
 - **Road trip:** how many hours a day they like to drive, who drives, the route as a loop or one way, nights per stop, own car or rental with its real total, tolls, vignettes and low-emission zones with the `car-and-mobility` skill, charging stops, where to park at each stay.
