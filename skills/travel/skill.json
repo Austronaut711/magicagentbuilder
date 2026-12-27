@@ -1,7 +1,8 @@
 {
   "name": "travel",
-  "description": "Plan trips end to end: flights, trains and stays to your taste, fare watches, one folder per trip, live status, reminders. Books only after a yes.",
+  "description": "Plans trips from the first wish to home again: asks, suggests, then the way there, stay, days and budget. Fare watches, live status. Books only after a yes.",
   "benefits": [
+    "Turns \"I want to go skiing\" into a full plan: who, when, where, the way there, stay, days and total",
     "Searches flights, trains and stays to your taste, with your loyalty programmes",
     "Keeps one folder per trip with live status and reminders",
     "Watches fares and tells you when to book"
@@ -20,6 +21,7 @@
   "requiredTools": [],
   "mustContain": [
     "Never book without a yes",
+    "One question at a time",
     "Prices are evidence",
     "No document numbers in files",
     "official sources",
