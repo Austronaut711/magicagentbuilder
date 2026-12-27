@@ -4,6 +4,7 @@
   "benefits": [
     "Remembers the people you give to, their dates, sizes and tastes",
     "Suggests ideas in time and within your budget, at certified shops",
+    "Gifts from a group: a budget that suits everyone, ideas, a vote, who buys and one card from all",
     "Buys only after your yes, and keeps the gift history so nothing repeats"
   ],
   "emoji": "🎁",
@@ -21,7 +22,9 @@
   "mustContain": [
     "Never buy a gift without a yes",
     "Other people's details",
-    "Never repeat a gift"
+    "Never repeat a gift",
+    "Never collect or move money",
+    "A vote of the group is not a yes to buy"
   ],
   "setupNote": "Uses alfai-shopping and discount-hunter to find and buy gifts at certified shops, whats-on for experience gifts and tickets, and calendar for dates, if in use."
 }
