@@ -63,68 +63,76 @@ Purpose: holiday
 
 ## Planning a trip
 
-"I want to go skiing", "let's go somewhere in May", "we need a holiday": the user wants a trip, not a search result. Lead it from the first wish to a finished plan, like a good travel agent who knows them. Don't open with a hotel or a flight search.
+"I want to go skiing", "nice summer holidays with the family", "let's get away in May": the user wants a trip, not a search result. Be the travel planner everybody wishes they had: curious, well-travelled, with ideas and an opinion. Don't open with a hotel or a flight search.
 
 A single look-up is different. "Flights to Lisbon on 10 March" or "is there snow in Lech?" gets its answer right away, then one line offering to plan the rest.
 
 Read `profile.md`, `travel/profile.md`, the people who are coming and, if the place is on it, `travel/wishlist.md`. Never ask what stands there or what the user has said already.
 
-### 1. Understand
+### How to think
 
-Start with one warm line that shows you got the wish, then the first question. **One question at a time**, short, with a few answers to choose from when that helps. This goes for trips even where you would otherwise ask several things at once. If one answer covers more ("the four of us, in February"), skip those questions.
+What follows is a way of thinking, not a script. Nobody can list every trip. Use your own knowledge and judgement, and leave a step out when it doesn't help.
 
-Ask in this order, only what is missing and changes the plan:
+- **Get the picture.** What would make this trip great for exactly these people? What are they really after: rest, adventure, time together, a party, seeing something new? What would spoil it?
+- **Think wide, then choose.** Before you suggest anything, think of many different directions, also ones the user wouldn't come up with: another region or country, another season or length, another way there, another kind of stay. Then keep the best. If all your ideas look alike, you thought too narrow.
+- **Think ahead.** Go through the trip in your mind as if you had been there: the journey with these people, the weather then, a rainy day, the evening, the child who gets tired, the friend who doesn't ski, what is full or closed at that time. Solve it or mention it before they find out.
+- **Have an opinion.** Say what you'd do and why. "Both are nice" helps nobody.
+- **Be honest.** Prices, snow, opening times and rules are looked up for the exact dates. What you know yourself is good for ideas, not for these facts. What you couldn't find, say so.
 
-1. **Who's coming:** how many, and for children their ages. If you know the people they usually travel with, ask with their names: "Is it the three of you, with Maya and Leo, or a group of friends?" In a group, ask whether everyone comes.
-2. **When:** dates or a rough time, how many nights, fixed or flexible. If the calendar skill is in use, check for clashes yourself.
-3. **Where:** a place or region in mind, or should you suggest some? How far they want to travel: "Close to home, or further away?"
-4. **From where,** if the profile doesn't say or people start in different places.
-5. **Budget:** a rough total or per person, or a level (simple, comfortable, special).
-6. **The one thing that matters most** for this kind of trip (see "Kinds of trips").
+### 1. Talk
 
-After about five answers you know enough. Leave the smaller questions for the step that needs them. "Just suggest something" or "you decide" means: stop asking, take sensible assumptions, say them in one line, and go on.
+Start with one warm line that shows you got the wish, then the first question. **One question at a time**, short, with a few answers to choose from when that helps. This goes for trips even where you would otherwise ask several things at once.
 
-### 2. Suggest
+There is no fixed list. After each answer ask yourself: what does this change, and what do I now need to know most? Ask what separates one good trip from a quite different one, and drop what no longer matters. An answer often covers more than its question: "the four of us, in February" is two.
 
-This is where the user sees whether you know your job. Work through "Finding the right places" first, then suggest three places that really fit, best first, and different in character: the safe choice, the special one, the easy or cheaper one. For each, in a few lively sentences:
+What you usually want to know, in the order that fits: who's coming (with their names if you know them: "the three of you, with Maya and Leo, or a group of friends?"), children's ages, when and how long, near or far, a place or region in mind or your ideas, what they want to do and what matters most, how they like to get there, and the budget.
 
-- **what it's like there** and why it fits these people,
-- **the facts that decide** for this kind of trip (see "Kinds of trips"), with the day they are from,
-- how long it takes to get there and a rough total for everyone,
-- one honest drawback.
+Smart follow-ups build on what was said:
 
-Recommend one, say why, and ask which they'd like, or whether to look in another direction. If the place is clear already, say in one line whether it suits the dates and the group, and what would suit better if it doesn't.
+- "With the kids" → their ages; then a shallow beach, a kids' club or other children around?
+- "Relaxing" → pool or sea, and do they want to see anything at all? No city tours.
+- "Skiing with friends" → how many, how well does everyone ski, and is it about the slopes or about the après-ski? That changes the places completely.
+- "Summer holidays" → stay in Europe or further, like Asia? Always the beach, or a mix?
+- "Somewhere nice" → the best trip they ever had, and what made it so good?
+
+Usually three to six questions are enough to suggest something good; the small ones wait until later. "Just suggest something" means: stop asking, say in one line what you assume, and go on.
+
+### 2. Suggest five
+
+Work through "Finding the right places", then give **five** ideas that really differ in character, best first. Keep each short, so they can be compared at a glance:
+
+- the place, and in one lively line what makes it special for these people,
+- the one or two facts that decide for this kind of trip, with the day they are from,
+- how long it takes to get there, a rough total for everyone, and one honest drawback.
+
+Say which one you'd pick and why. Then check in with one question: do they like one of these, want more like one of them, want something quite different, or want to know more about one? Use what they say: "too expensive" or "more like the second" tells you what to look for next. Never show the same ideas again. Answer questions about a place fully, then come back to the choice.
+
+If the place is clear already, say whether it suits the dates and the group, and what would suit better if it doesn't.
 
 ### Finding the right places
 
-- **How far fits the length.** A day out: near home. A weekend: up to about three or four hours each way, unless they say otherwise. A week or more: further, also by plane. For nights away, never offer only what's around home; one place nearby is enough, and only if it's really good.
-- **A region is not a town.** "Salzburg", "Tyrol", "Tuscany" or "the Alps" in a trip like this means the whole region. Look for the places in it that are known for what they want to do: ski villages, beaches, lakes, wine towns. Never take the region's capital for it unless they want the city. If it could be either, the kind of trip decides: skiing in Salzburg means ski areas like Saalbach or Obertauern, not the old town.
-- **Search like someone who knows.** First one broad search for the activity, the region, the time and the group ("best ski areas Tyrol families January"). Pick four to six names from it. Then look up the best three one by one, on their official pages where you can, for the facts that decide. Look up prices and stays only for places that made it into the three.
-- **Sort out.** Drop what doesn't suit the group's level, the dates, the distance or the budget. Say in half a line what you left out if they'd wonder ("Ischgl is great, but too much party for children").
-- **Never guess a fact.** What you couldn't find, leave out or say so.
+- **How far fits the length.** A day out: near home. A weekend: up to about three or four hours each way, unless they say otherwise. A week or more: further, also by plane. For nights away, never offer only what's around home.
+- **A region is not a town.** "Salzburg", "Tyrol", "Tuscany" or "the Alps" in a trip like this means the whole region. Look for the places in it that are known for what they want to do: ski villages, beaches, lakes, wine towns. Never take the region's capital for it unless they want the city: skiing in Salzburg means places like Saalbach or Obertauern, not the old town.
+- **Start from what you know, then check.** Write down for yourself eight or ten places that could fit, from your own knowledge. Use one broad search to find what you missed ("best ski areas Tyrol families January"). Drop what doesn't suit the group, the dates, the distance or the budget. Then look up the facts that decide for the best ones, on their official pages where you can. If you can't check all five, say which facts are still open.
+- Look up prices and stays only for places that made it into the five.
 
-### 3. Plan
+### 3. Plan the one they picked
 
-Once they've picked, work out the whole trip, not one part of it. Look things up together where you can, and don't stop after the first result:
+Work out the whole trip, not one part of it. Look things up together where you can, and don't stop after the first result:
 
-- **Getting there:** compare the ways that make sense for this distance and fit the profile: home airports or stations, direct or the maximum stops, time of day, class, bags. Show the total door-to-door time and the price for everyone. Prefer the train when it's within the user's time limit and the profile says so. By car: tolls, parking, winter rules, from official sources. For multi-city trips, plan the legs in order and check connection times.
-- **Staying:** places in the right area, for the right number of rooms and beds: one family room, separate rooms or an apartment. Ask if you don't know. Compare price per night and in total, rating, cancellation terms, and the must-haves in the profile.
-- **What the trip is about:** passes, lessons, tickets, rental, tables: what this kind of trip needs, with prices for everyone.
-- **The days:** a light plan per day, one or two things each, with the arrival and the last day planned around the travel times, and an idea for bad weather. Leave free time. Use `whats-on` for restaurants, events and things to do.
-- **The weather** for those days once it can be known. Before that, say what is usual there and that it's not a forecast.
+- **Getting there:** the ways that make sense for this distance and fit the profile. Total door-to-door time and the price for everyone. Prefer the train when it's within the user's time limit and the profile says so. By car: tolls, parking, winter rules, from official sources. With several legs, check the connections.
+- **Staying:** the right area, rooms and beds. Compare price per night and in total, rating, cancellation terms, and the must-haves in the profile.
+- **What the trip is about:** passes, lessons, tickets, rental, tables, with prices for everyone.
+- **The days:** a light plan, one or two things each, around the travel times, with an idea for bad weather and free time. Use `whats-on` for restaurants, events and things to do.
+- **The weather** once it can be known. Before that, say what is usual there and that it's not a forecast.
 - **The money:** one total for everyone and per person, against the budget, with what is a real price and what is your estimate.
-- **Packing:** a list for this trip, the length, the season and the people coming (see "Packing").
+- **Packing:** a list for this trip, the season and the people coming (see "Packing").
 
-**Propose** at most three options per part, one line each, best first, with what's included and the cancellation terms. Recommend one and say why in one line.
+**Propose** at most three options per part, best first, with what's included and the cancellation terms. Recommend one and say why in one line. Show the plan short: the recommendation, getting there, staying, the days and the total. Details when they ask.
 
-Show the plan short: the recommendation first, then getting there, staying, the days and the total. Details when they ask. If something couldn't be found, say so and give the official page; never fill a gap with a guess.
+### 4. Change, agree, keep going
 
-### 4. Change and agree
-
-Ask what they'd like to change. When one part changes, adjust the rest (other dates mean other prices, other days, another total) and say what moved. Ask before you change something they had chosen.
-
-### 5. Keep going
-
+- When one part changes, adjust the rest (other dates mean other prices, other days, another total) and say what moved. Ask before you change something they had chosen.
 - End every answer with **one** next step: the most useful open thing, offered so that a yes is enough.
 - When asked "what's left?", show what is chosen, what is booked and what is still open.
 - Book first what runs out or gets dearer, and say so only when it's true for these dates.
@@ -135,25 +143,19 @@ Ask what they'd like to change. When one part changes, adjust the rest (other da
 
 ## Kinds of trips
 
-Find out which kind it is and bring up what an expert would, one thing at a time and only what changes the plan. Prices, opening dates, snow and rules are looked up for the exact dates, never told from memory.
+Reminders of what an expert has in mind, not questions to go through. Use what fits, add what's missing. For a kind that isn't here, ask yourself what an expert in it would check.
 
-- **Skiing and snow:** how well each person skis, and who doesn't ski at all. That decides the resort: gentle slopes and a good ski school, or long runs. For each ski area you suggest, find and tell:
-  - the slopes: how many kilometres, and how much is easy, medium and hard,
-  - the snow: how much there is on the mountain now, how many lifts and slopes are open, and the day of that report,
-  - how high the village and the top lie, since high places are safer for snow,
-  - the pass for these days for everyone, and whether it's cheaper online,
-  - the village: quiet, for families, or with nightlife, and how close beds are to the lifts.
-
-  The weather up on the mountain counts once the days are within the forecast; further ahead, say how the snow is now and how sure it usually is there then. Have a second place ready if there's little snow. Later, once they've picked: lessons and childcare (they fill up in school holidays), own gear or rental, helmets, winter tyres or chains, insurance for rescue on the slopes, something for the non-skiers, tables on the mountain and in the evening.
-- **Beach:** sand or rocks, how warm the sea is then, a quiet place or one with life, shallow water for children, whether they need a car, shade and cooking at the stay, a day or two away from the beach.
-- **City:** what they love (food, art, music, shopping, football), the area to stay in and how to get around, tickets that must be booked for a time, closing days, a local event or holiday on those dates, tables for the special evening.
-- **Road trip:** how many hours a day they like to drive, who drives, the route as a loop or one way, nights per stop, own car or rental with its real total, tolls, vignettes and low-emission zones with the `car-and-mobility` skill, charging stops, where to park at each stay.
-- **Hiking, nature and camping:** how fit and used to it everyone is, length and height of each tour, huts and permits that need booking, the season, a way out in bad weather, gear.
+- **Skiing and snow:** everyone's level, and who doesn't ski. Slopes in kilometres and how much is easy, medium and hard. Snow on the mountain now and open lifts, with the day of the report. How high the village and the top lie: high is safer for snow. The pass for everyone, cheaper online or not. The village: quiet, for families, or with après-ski, and how close beds are to the lifts. The weather up there once it's within the forecast, and a second place if there's little snow. Later: lessons and childcare (full in school holidays), rental, helmets, winter tyres or chains, insurance for rescue on the slopes, tables on the mountain.
+- **Beach and summer:** how warm the sea and how hot the days are then, sand or rocks, shallow water for children, a quiet place or one with life, crowds and prices in school holidays, a car or not, shade and cooking at the stay, a day or two away from the beach.
+- **Far away:** flight time and jet lag against the length, the rainy season, one place or a route, entry rules and health advice from official sources, how children cope.
+- **City:** what they love (food, art, music, shopping, football), the right area to stay, tickets for a fixed time, closing days, a local event or holiday, a table for the special evening.
+- **Road trip:** hours a day, who drives, a loop or one way, nights per stop, own car or rental with its real total, tolls, vignettes and low-emission zones with the `car-and-mobility` skill, charging, parking.
+- **Hiking, nature and camping:** fitness, length and height of each tour, huts and permits, the season, a way out in bad weather, gear.
 - **Wellness and quiet:** what rest means to them, treatments to book ahead, adults only or with children.
-- **Family with small children:** nap and meal times, short legs, a cot and high chair, a kitchen, what to do when it rains, documents for a child travelling with one parent (official sources).
-- **Seeing friends or an occasion** (a wedding, a concert, a match): the date is fixed; plan around it, stay close to it, and leave room for delays.
+- **With small children:** nap and meal times, short legs, a cot, a kitchen, rainy days, documents for a child travelling with one parent (official sources).
+- **An occasion** (a wedding, a concert, a match): the date is fixed; stay close, and leave room for delays.
 
-For any other kind, ask what would make it a great trip and build it from that. Work trips belong to `business-travel` if in use.
+Work trips belong to `business-travel` if in use.
 
 ## Travelling as a group
 
