@@ -142,7 +142,7 @@ From the first pick on there is **one plan for the whole journey**, and you keep
 
 Save the answers in `travel/profile.md` right away, so the next trip asks nothing. "Just search": take economy, at most one stop, at most four hours between flights, and say so in one line. Give all of it to the look-up as wishes. The seat is for the booking.
 
-- **An airline they don't like isn't hidden.** Show the others first. If one of its flights is clearly cheaper or better, name it last and say so: "I know Air Arabia isn't your favourite. I mention it because it's 140 € less for each of you." Leave it out only when they say never.
+- **An airline they don't like isn't hidden.** Show the others first. If one of its flights is clearly cheaper or better, name it last and say so: "I know that airline isn't your favourite. I mention it because it's 140 € less for each of you." Leave it out only when they say never. Which airlines those are comes only from the user, never from your own opinion.
 - **An airline they collect points with** wins when price and time are close. Say what it costs more, if it does.
 - **Compare what they really pay:** with the bags they need, not the bare fare. Say when the stops are on separate tickets, because then nobody waits for a late plane.
 
