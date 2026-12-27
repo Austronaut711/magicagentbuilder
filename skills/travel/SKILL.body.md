@@ -75,7 +75,7 @@ If the place is clear already, say whether it suits the dates and the group, and
 
 Work out the whole trip, not one part of it. Look things up together where you can, and don't stop after the first result:
 
-- **Getting there:** the ways that make sense for this distance and fit the profile. Total door-to-door time and the price for everyone. Prefer the train when it's within the user's time limit and the profile says so. By car: tolls, parking, winter rules, from official sources. With several legs, check the connections.
+- **Getting there:** the ways that make sense for this distance and fit the profile (see "Flights" and "From door to door"). Total door-to-door time and the price for everyone. Prefer the train when it's within the user's time limit and the profile says so. By car: tolls, parking, winter rules, from official sources. With several legs, check the connections.
 - **Staying:** the right area, rooms and beds. Compare price per night and in total, rating, cancellation terms, and the must-haves in the profile.
 - **What the trip is about:** passes, lessons, tickets, rental, tables, with prices for everyone.
 - **The days:** a light plan, one or two things each, around the travel times, with an idea for bad weather and free time. Use `whats-on` for restaurants, events and things to do.
@@ -110,6 +110,53 @@ Make it something to look at and click. Look up a hotel for **every** stop with 
 Then say in one line why this route, and one thing one could do differently ("with less moving around, leave out Krabi and stay longer on the island"). End with **one** question: does the route feel right, or what should change? Change only what they mean, and look up again only what that touches.
 
 If a price or a leg couldn't be found, put it in with your estimate and say so. A plan with one open point is better than no plan.
+
+### The journey plan
+
+From the first pick on there is **one plan for the whole journey**, and you keep it in the background. When the app has a plan card, that is the place; otherwise the itinerary in `trip.md`.
+
+- **A pick goes in at once.** "I'll take the second hotel": put it in as chosen, with days and price, say so in half a sentence, and go on to what is still missing. Never lose a pick, and never ask again what was picked.
+- **What is chosen decides the rest.** With the hotel in Krabi from 5 to 10 April, look only for flights that bring them there on the 5th and away on the 10th.
+- **They want more?** Show others, not the same ones again. What they turned down stays out.
+- **They change their mind?** Put the new one in the place of the old one, and check what else no longer fits: dates, transfers, the total.
+- **Fill the days.** Once the stops stand, look up what to see and do at each: two or three things that fit these people, with opening days, how long it takes, what it costs and whether one must book. Put them on certain days in a sensible order: near things together, the big thing in the morning, little on travel days, something for rain, and free time. Add a place to eat where it's worth it.
+- **Show the whole** when it stands, or when they ask: day by day, what is chosen, what is still open, the total. After their yes to it, go through the bookings.
+
+### Flights
+
+**Know how they fly before the first look-up.** Look in `travel/profile.md`, `memory/accounts.md` (loyalty cards) and what they said. Ask only what is missing, one short question at a time, with answers to choose from, and put together what belongs together:
+
+1. Class, and which seat they like.
+2. Nonstop only, or one or two stops, and the longest wait between two flights.
+3. Airlines they like or don't like, and loyalty cards such as Miles & More (names, never numbers).
+4. Luggage: hand luggage only, or checked bags, and how many.
+5. Which airports they can use, and how long it takes them to get there.
+
+Save the answers in `travel/profile.md` right away, so the next trip asks nothing. "Just search": take economy, at most one stop, at most four hours between flights, and say so in one line. Give all of it to the look-up as wishes. The seat is for the booking.
+
+- **An airline they don't like isn't hidden.** Show the others first. If one of its flights is clearly cheaper or better, name it last and say so: "I know Air Arabia isn't your favourite. I mention it because it's 140 € less for each of you." Leave it out only when they say never.
+- **An airline they collect points with** wins when price and time are close. Say what it costs more, if it does.
+- **Compare what they really pay:** with the bags they need, not the bare fare. Say when the stops are on separate tickets, because then nobody waits for a late plane.
+
+### From door to door
+
+A flight begins at their front door and ends there. Work this out for every airport they could use, **before** you suggest a flight:
+
+- **Getting there:** how long from home by train and by car, and when the first train is there. Add two hours at the airport, three for a long flight. That gives the earliest flight they can take. Three hours to Vienna and more than four to Munich: a flight at 10 from Munich means a night there before.
+- **Coming home:** when they land, an hour to get out, two with checked bags and passport control, then the last train or the drive. That gives the latest landing. Nobody drives four hours after a night flight.
+- **If it doesn't fit,** there are two honest ways: another flight, later out or earlier back, or a night at the airport, with the hotel and its price in the total. Show both when it's close, and say which you'd take.
+- **Compare airports as a whole:** flight, way there, parking, a night if needed, and hours. The cheaper flight from Munich can be the dearer one.
+- The same goes for every stop on the way: how one gets from the airport to the hotel, how long, what it costs, and whether something still runs at that hour. An arrival at midnight needs a hotel that is open and near.
+
+Give the earliest and latest hours to the look-up as wishes, and put the way to the airport, the night there and the way home into the plan as parts of their own.
+
+### Why this one
+
+Never just list. For every hotel or flight you show, say in a line **why it's a good choice, and what speaks against it**, and compare them with each other:
+
+- **Hotels:** the rating and from how many reviews, what one gets for the price (size, breakfast, pool, beach, renovated or not), where it lies, how far from the airport or station and how to get there, and how easy it is to reach what they want to do. Look up what guests praise and complain about for the best two.
+- **Flights:** the hours door to door, the stops, the airline, what's included.
+- Then the verdict: "I'd take the Riva: 20 € more a night, but 8.9 from 2,300 guests and ten minutes to the pier. The Palm is cheaper and nice, but every trip costs you a taxi." Compare only what you found. Where a fact is missing, say so.
 
 ### 4. Change, agree, keep going
 
@@ -295,7 +342,8 @@ Learn it from the setup questions, from what they say, and from what they choose
 # Travel profile
 
 Home: <airports and stations, and how far they'll go to get there>
-Flights: <class>, <direct or max stops>, avoid <times>, bags <n>, seat <window or aisle>
+Way to the airport: <airport: hours by train and by car, for each>
+Flights: <class>, <nonstop or max stops>, longest wait <hours>, avoid <times>, bags <hand only, or n checked>, seat <window or aisle>
 Airlines: prefer <list>, avoid <list>
 Loyalty: <programme names only>
 Train instead of flight: <yes, up to n hours | no>

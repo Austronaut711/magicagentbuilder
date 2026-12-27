@@ -45,8 +45,20 @@
     },
     {
       "key": "travel.class",
-      "ask": "Which class do you fly or take the train in?",
+      "ask": "How do you like to fly: which class, nonstop or with a stop, hand luggage or checked bags?",
       "when": "the first flight or train",
+      "save": "travel/profile.md"
+    },
+    {
+      "key": "travel.airlines",
+      "ask": "Airlines you like to fly with, and ones you'd rather not?",
+      "when": "the first flight",
+      "save": "travel/profile.md"
+    },
+    {
+      "key": "travel.airports",
+      "ask": "Which airports can you use, and how long does it take you to get there?",
+      "when": "the first flight",
       "save": "travel/profile.md"
     },
     {

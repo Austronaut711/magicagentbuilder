@@ -2,6 +2,17 @@
   {
     "date": "2026-12-27",
     "what": [
+      "Keeps one plan for the whole journey: what you pick goes in at once, and the rest is looked up to fit",
+      "Plans every day with things to see and do, not only flights and hotels",
+      "Asks once how you fly: class, stops, airlines, loyalty cards, luggage and seat, and remembers it",
+      "Still shows an airline you don't like when it's clearly cheaper or better, and says why",
+      "Plans from door to door: the way to the airport, a night there if needed, and getting home",
+      "Says why a hotel or flight is a good choice, and what speaks against it"
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "what": [
       "Looks things up by itself and comes back with a recommendation, instead of asking before each look-up",
       "A tour with several stops: asks how you like to travel, then shows two or three different routes to choose from",
       "Works out the route you pick: flights, the way between the stops, a hotel for each, what to do and the total",
