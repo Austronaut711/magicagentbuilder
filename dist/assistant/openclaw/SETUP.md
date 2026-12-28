@@ -39,6 +39,7 @@ openclaw skills install ./skills/alfai-shopping --agent assistant
 openclaw skills install ./skills/discount-hunter --agent assistant
 openclaw skills install ./skills/home-search --agent assistant
 openclaw skills install ./skills/travel --agent assistant
+openclaw skills install ./skills/flights --agent assistant
 openclaw skills install ./skills/business-travel --agent assistant
 openclaw skills install ./skills/bookings --agent assistant
 openclaw skills install ./skills/whats-on --agent assistant
@@ -74,6 +75,7 @@ Each skill should be listed under "Ready and visible to model". Then run `opencl
 - **discount-hunter:** Uses the same Aildo plugin and agent key as alfai-shopping (see https://github.com/Austronaut711/magicagentbuilder/blob/main/docs/alfai-plugin.md), plus a web search or browser tool if your framework has one. Reads the shopping profile for region, shops and values.
 - **home-search:** Uses a web search or browser tool to read listing portals, and the inbox and calendar skills (if in use) to send inquiries and book viewings after the user's yes.
 - **travel:** Uses a travel booking tool if connected (for example Otto Travel in OpenClaw), otherwise a web search or browser tool; plus the inbox and calendar skills if in use.
+- **flights:** Uses the app's flight look-up or a travel tool if connected, otherwise a web search or browser tool. Comes with the travel skill, and works alone too.
 - **business-travel:** Works on top of the travel skill. Uses the calendar and inbox skills for meetings, approvals and receipts, and an expense or travel tool if connected.
 - **bookings:** Books through the Aildo plugin where a place or platform is connected, and uses a places tool (for example Google Places) and a maps or routes tool if connected, otherwise web search or a browser. Uses the calendar, inbox, what's-on and memory skills if in use.
 - **whats-on:** Uses a maps or places tool if connected, otherwise a web search or browser tool. Works best in a chat app that can share the user's location, such as Telegram or WhatsApp.

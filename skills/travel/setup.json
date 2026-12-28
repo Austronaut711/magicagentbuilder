@@ -50,6 +50,18 @@
       "save": "travel/profile.md"
     },
     {
+      "key": "travel.first",
+      "ask": "What comes first for you: the cheapest flight, the quickest, or the best mix of both?",
+      "when": "the first flight",
+      "save": "travel/profile.md"
+    },
+    {
+      "key": "travel.hours",
+      "ask": "Any hours you'd rather not fly? Early mornings, nights, or landing late?",
+      "when": "the first flight",
+      "save": "travel/profile.md"
+    },
+    {
       "key": "travel.airlines",
       "ask": "Airlines you like to fly with, and ones you'd rather not?",
       "when": "the first flight",

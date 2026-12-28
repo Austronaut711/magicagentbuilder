@@ -109,10 +109,17 @@ for (const dir of readdirSync(join(root, "skills"))) {
   }
   skills[dir] = { dir, meta, body, setup };
 }
+// "brings" (optional): skills that come along with this one, so the user switches on only one.
+for (const { dir, meta } of Object.values(skills))
+  for (const b of meta.brings ?? [])
+    if (!skills[b] || b === dir || skills[b].meta.brings) errors.push(`${dir}: brings "${b}", which is no skill that can come along`);
 const agents = {};
 for (const dir of readdirSync(join(root, "agents"))) {
   const meta = readJson(join(root, "agents", dir, "agent.json"));
   for (const s of meta.skills) if (!skills[s]) errors.push(`${dir}: unknown skill ${s}`);
+  for (const s of meta.skills)
+    for (const b of skills[s]?.meta.brings ?? [])
+      if (!meta.skills.includes(b)) errors.push(`${dir}: has ${s}, so it needs ${b} too`);
   agents[dir] = { meta, rules: read(join(root, "agents", dir, "rules.md")), soul: read(join(root, "agents", dir, "soul.md")) };
 }
 for (const w of new Set(warnings)) console.warn(`warning: ${w}`);

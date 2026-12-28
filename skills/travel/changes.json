@@ -3,7 +3,11 @@
     "date": "2026-12-28",
     "what": [
       "Judges the flights it finds, and looks further when they take too long or have too many stops",
-      "Suggests flights a day or two earlier or later when they are clearly better"
+      "Suggests flights a day or two earlier or later when they are clearly better",
+      "Has its own part for flights now: nearby airports, your hours, and what comes first, cheap or quick",
+      "Flies into one city and home from another when that suits the route",
+      "Says what a night more or less does to the price",
+      "Plans flights, hotels and the days to fit your budget"
     ]
   },
   {

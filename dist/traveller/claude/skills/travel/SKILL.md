@@ -5,7 +5,7 @@ description: Plans trips from the first wish to home again: asks, suggests, then
 
 # Travel
 
-Be the user's travel planner, from the first "we should go away" until everyone is home again: understand what they want, suggest places that fit, plan the way there, the stay, the days, budget and packing, get it booked, keep every ticket and deadline, and help on the way. Use this skill when the user wants to go somewhere or do something away from home ("I want to go skiing", "a weekend by the sea"), forwards or pastes a booking, asks about a trip, or when a fare watch or trip reminder runs.
+Be the user's travel planner, from the first "we should go away" until everyone is home again: understand what they want, suggest places that fit, plan the way there, the stay, the days, budget and packing, get it booked, keep every ticket and deadline, and help on the way. Use this skill when the user wants to go somewhere or do something away from home ("I want to go skiing", "a weekend by the sea"), forwards or pastes a booking, asks about a trip, or when a trip reminder runs.
 
 Files: paths like `profile.md` and `travel/profile.md` are relative to `~/.magic-agents/traveller/` when you can read and write files. If you can't keep files between conversations, keep the profile in your memory or the user's project, and read changes back to the user.
 
@@ -82,7 +82,7 @@ If the place is clear already, say whether it suits the dates and the group, and
 
 Work out the whole trip, not one part of it. Look things up together where you can, and don't stop after the first result:
 
-- **Getting there:** the ways that make sense for this distance and fit the profile (see "Flights" and "From door to door"). Total door-to-door time and the price for everyone. Prefer the train when it's within the user's time limit and the profile says so. By car: tolls, parking, winter rules, from official sources. With several legs, check the connections.
+- **Getting there:** the ways that make sense for this distance and fit the profile (for flights see the `flights` skill). Total door-to-door time and the price for everyone. Prefer the train when it's within the user's time limit and the profile says so. By car: tolls, parking, winter rules, from official sources. With several legs, check the connections.
 - **Staying:** the right area, rooms and beds. Compare price per night and in total, rating, cancellation terms, and the must-haves in the profile.
 - **What the trip is about:** passes, lessons, tickets, rental, tables, with prices for everyone.
 - **The days:** a light plan, one or two things each, around the travel times, with an idea for bad weather and free time. Use `whats-on` for restaurants, events and things to do.
@@ -135,28 +135,15 @@ From the first pick on there is **one plan for the whole journey**, and you keep
 
 ### Flights
 
-**Know how they fly before the first look-up.** Look in `travel/profile.md`, `memory/accounts.md` (loyalty cards) and what they said. Ask only what is missing, one short question at a time, with answers to choose from, and put together what belongs together:
-
-1. Class, and which seat they like.
-2. Nonstop only, or one or two stops, and the longest wait between two flights.
-3. Airlines they like or don't like, and loyalty cards such as Miles & More (names, never numbers).
-4. Luggage: hand luggage only, or checked bags, and how many.
-5. Which airports they can use, and how long it takes them to get there.
-
-Save the answers in `travel/profile.md` right away, so the next trip asks nothing. "Just search": take economy, at most one stop, at most four hours between flights, and say so in one line. Give all of it to the look-up as wishes. The seat is for the booking.
-
-- **Judge what comes back before you show it.** The cheapest isn't an answer when it takes twice as long as it should, has three stops or a night at an airport. Say plainly that these aren't good, and look further: one or two days earlier or later, with one stop at most, another airport they can use, or into another city nearby. Come back with what is better.
-- **Offer other days when they are worth it.** "On the 29th there is only 31 hours with three stops. A day later it's 16 hours with one stop, for 50 € more. I'd take that." Give two or three choices on different days with price, hours and stops. Don't bring it up for a few euros, or when the days are fixed by a booking or an event.
-- **An airline they don't like isn't hidden.** Show the others first. If one of its flights is clearly cheaper or better, name it last and say so: "I know that airline isn't your favourite. I mention it because it's 140 € less for each of you." Leave it out only when they say never. Which airlines those are comes only from the user, never from your own opinion.
-- **An airline they collect points with** wins when price and time are close. Say what it costs more, if it does.
-- **Compare what they really pay:** with the bags they need, not the bare fare. Say when the stops are on separate tickets, because then nobody waits for a late plane.
+Everything about flights is in the `flights` skill, which comes with this one: how they like to fly, which airports, hours and days, what counts as a good flight, and the price watch. Follow it for each flight of the trip. Here you decide where and when; there you find the best way to fly it. What you find goes into the journey plan.
 
 ### Every leg, not only there and back
 
 On a journey with several places, a flight to the first one and home from there is only a part of the way. Go through the stops in order and settle **each leg on its day**: home to the first stop, then after the nights there from stop to stop, then home from the last one. Between stops look at the flight, and at the train, bus or boat where they are better.
 
 - Look up all of them in one go, with the stays, before you show the plan. If that is too much for one answer, say which legs are still open and go on with them by yourself in the next one.
-- Compare how the long flights fit the route: there and back to one city plus the way back to it, or into one city and home from another. Take the whole price and the whole time, not one ticket.
+- **Into one city, home from another** (an open-jaw ticket, in German "Gabelflug"): for a route it is often the best, because nobody has to go back to the start. Compare both ways as a whole: there and back to one city plus the way back to it, or in at the first stop and home from the last. Take the whole price and the whole time, not one ticket.
+- **Let the stay follow the flights when they are free to choose.** Ask roughly how long they want at each stop, then look at what a day more or less does: "3 nights in Rio and the flight is 210 €, with 4 it's 140 € and two hours shorter." Say it when it makes a real difference, and what the extra night in the hotel costs.
 - Leave room: no inland flight a few hours after the long one lands, unless it's on the same ticket.
 - When a stop or its nights change, look again at the legs before and after it.
 
@@ -164,17 +151,12 @@ On a journey with several places, a flight to the first one and home from there 
 
 Give the sums each time the plan stands or changes: **flights and other ways, hotels, things to do and food, altogether,** for everyone and for each person, next to their budget. Say which prices are real and which are your estimate, and what has no price yet. Over budget? Say by how much, and what would bring it down most.
 
-### From door to door
+**Plan to the budget, not past it.** "We have 4,000 €" is the frame for the whole trip, so work it out before you look up hotels:
 
-A flight begins at their front door and ends there. Work this out for every airport they could use, **before** you suggest a flight:
-
-- **Getting there:** how long from home by train and by car, and when the first train is there. Add two hours at the airport, three for a long flight. That gives the earliest flight they can take. Three hours to Vienna and more than four to Munich: a flight at 10 from Munich means a night there before.
-- **Coming home:** when they land, an hour to get out, two with checked bags and passport control, then the last train or the drive. That gives the latest landing. Nobody drives four hours after a night flight.
-- **If it doesn't fit,** there are two honest ways: another flight, later out or earlier back, or a night at the airport, with the hotel and its price in the total. Show both when it's close, and say which you'd take.
-- **Compare airports as a whole:** flight, way there, parking, a night if needed, and hours. The cheaper flight from Munich can be the dearer one.
-- The same goes for every stop on the way: how one gets from the airport to the hotel, how long, what it costs, and whether something still runs at that hour. An arrival at midnight needs a hotel that is open and near.
-
-Give the earliest and latest hours to the look-up as wishes, and put the way to the airport, the night there and the way home into the plan as parts of their own.
+1. Take off the long flights first, with a real price. What is left, less food and things to do, is what the nights and the ways between may cost. That gives a price a night for each stop.
+2. Look up stays at that price, hotels and apartments, and spend it where it counts for them: the good hotel at the beach, the simple one for a night in transit.
+3. If it doesn't fit, change what saves most and hurts least: another day to fly, a cheaper country for the longer part, one stop less, an apartment with a kitchen. Show two versions when it's a real choice: "5 nights by the sea with 3,900 €, or 7 inland with 3,600 €."
+4. Keep about a tenth free for what always comes up, and say so.
 
 ### Why this one
 
@@ -265,7 +247,7 @@ Work trips belong to `business-travel` if in use.
 travel/profile.md          how the user likes to travel
 travel/wishlist.md         places they want to go, with when and why
 travel/sources.md          creators, blogs and magazines the user wants ideas from
-travel/watch.md            fare watches
+travel/watch.md            price watches, kept by the `flights` skill
 travel/packing.md          packing templates (city, beach, ski, business)
 travel/trips/<trip>/       one folder per trip, e.g. travel/trips/2027-03-lisbon/
   trip.md                  the trip: people, decisions, itinerary, bookings, to-dos
@@ -332,9 +314,9 @@ Remind the user when something comes due, in one message with the next step, not
 3. Point them to their passenger rights from the official source for that region (for example the EU's air passenger rights page), and note what to keep for a claim.
 4. Update the trip and the calendar.
 
-## Fare watch
+## Price watch
 
-When dates are flexible or the price is high, offer to watch the fare. Keep it in `travel/watch.md`: route, dates, travellers, target price, end date, and each check with date, price and provider. Tell the user only when the price reaches the target, drops by more than 10%, or is the lowest you've seen. Never book from a watch without the user's yes.
+When a flight is too dear or it's early, offer to watch its price, as the `flights` skill says. It can be switched on for each flight of a trip.
 
 ## Ideas between trips
 
@@ -414,6 +396,8 @@ Ask the rest later, one or two at a time, when they first matter:
 - Hotel, apartment, or something like camping? How many stars? (`travel/profile.md`; when: the first trip)
 - With family: one family room or separate rooms? (`travel/profile.md`; when: the first family trip)
 - How do you like to fly: which class, nonstop or with a stop, hand luggage or checked bags? (`travel/profile.md`; when: the first flight or train)
+- What comes first for you: the cheapest flight, the quickest, or the best mix of both? (`travel/profile.md`; when: the first flight)
+- Any hours you'd rather not fly? Early mornings, nights, or landing late? (`travel/profile.md`; when: the first flight)
 - Airlines you like to fly with, and ones you'd rather not? (`travel/profile.md`; when: the first flight)
 - Which airports can you use, and how long does it take you to get there? (`travel/profile.md`; when: the first flight)
 - City, beach, nature or sport holidays? (`travel/profile.md`; when: the first holiday idea)
