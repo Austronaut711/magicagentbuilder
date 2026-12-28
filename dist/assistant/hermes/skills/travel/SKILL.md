@@ -150,6 +150,8 @@ From the first pick on there is **one plan for the whole journey**, and you keep
 
 Save the answers in `travel/profile.md` right away, so the next trip asks nothing. "Just search": take economy, at most one stop, at most four hours between flights, and say so in one line. Give all of it to the look-up as wishes. The seat is for the booking.
 
+- **Judge what comes back before you show it.** The cheapest isn't an answer when it takes twice as long as it should, has three stops or a night at an airport. Say plainly that these aren't good, and look further: one or two days earlier or later, with one stop at most, another airport they can use, or into another city nearby. Come back with what is better.
+- **Offer other days when they are worth it.** "On the 29th there is only 31 hours with three stops. A day later it's 16 hours with one stop, for 50 € more. I'd take that." Give two or three choices on different days with price, hours and stops. Don't bring it up for a few euros, or when the days are fixed by a booking or an event.
 - **An airline they don't like isn't hidden.** Show the others first. If one of its flights is clearly cheaper or better, name it last and say so: "I know that airline isn't your favourite. I mention it because it's 140 € less for each of you." Leave it out only when they say never. Which airlines those are comes only from the user, never from your own opinion.
 - **An airline they collect points with** wins when price and time are close. Say what it costs more, if it does.
 - **Compare what they really pay:** with the bags they need, not the bare fare. Say when the stops are on separate tickets, because then nobody waits for a late plane.
