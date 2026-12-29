@@ -2,8 +2,8 @@
   {
     "date": "2026-12-29",
     "what": [
-      "Change any part of a trip. It checks the hotel you picked first, moves what comes after, and suggests another way when a day is too dear or too long",
-      "Knows what to do when somebody joins or drops out, a flight is moved, or the group can't agree on a hotel",
+      "Change any part of a trip by just saying so: \"two nights more here\", \"show me others\". It checks the hotel you picked first and moves what comes after",
+      "Suggests another way when a day is too dear or too long, and knows what to do when people join or drop out, or a flight is moved",
       "Plans every night: the first one starts when the flight lands, and no night is without a bed",
       "Picks hotels in the right quarter from the start, asks once how you like to stay, and names its best pick first",
       "Asks which room you want, with or without breakfast, and whether you want to cancel for free, with what each costs, and shows what is booked and what is open",
