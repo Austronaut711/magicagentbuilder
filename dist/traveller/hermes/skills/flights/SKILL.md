@@ -37,6 +37,7 @@ Save lasting answers in `travel/profile.md` right away, so the next flight asks 
 
 ## Search
 
+- **Where from and how many are asked once.** Then every look-up has the same starting town and everyone who travels, children too. Say the price for all and for each: "2,970 € for the three of you, 990 € each". Not sure for how many a price from before was? Look it up again, never guess.
 - **All the days and airports in one go,** then come back with the result. Never "shall I also look at…?". A flight tool may bring a second source a little later: say what you have, and take the better one in when it comes.
 - **Nearby airports count.** Many cities have several: London, New York with Newark, Paris, Milan, Rome, Tokyo, Dubai. Name the city, not one airport, so all are looked at. And look at the next city when it's within reach: Bratislava or Munich for Vienna, Abu Dhabi for Dubai, Girona for Barcelona. The same at the destination. Say which airport it is, because Stansted isn't Heathrow.
 - **A day or two around** when the days aren't fixed. A booking, a wedding or a school day fixes them.

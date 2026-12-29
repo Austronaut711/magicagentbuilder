@@ -2,12 +2,12 @@
   {
     "date": "2026-12-29",
     "what": [
+      "Change any part of a trip: other nights, another hotel, another way. It checks the hotel you picked first, and moves what comes after",
+      "Says when a day is too dear or takes too long, and suggests another way to put the trip together",
       "Plans every night: the first one starts when the flight lands, and no night is without a bed",
       "Picks hotels in the right quarter from the start, asks once how you like to stay, and names its best pick first",
-      "Asks which room you want, with or without breakfast, and whether you want to cancel for free, with what each costs",
-      "Describes the tour on top of the plan, and says for each stop why it's worth it",
-      "Puts each thing to do on the plan by itself, so it can be looked up, kept or booked",
-      "Shows what is booked, what still has to be booked and what is open, and calls nothing booked before you did it"
+      "Asks which room you want, with or without breakfast, and whether you want to cancel for free, with what each costs, and shows what is booked and what is open",
+      "Describes the tour on top of the plan, and says for each stop why it's worth it"
     ]
   },
   {
