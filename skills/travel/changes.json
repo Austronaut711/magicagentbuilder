@@ -4,7 +4,8 @@
     "what": [
       "Describes the tour in a few good sentences on top of the plan",
       "Says for each stop why it's worth it",
-      "Puts each thing to do on the plan by itself, so it can be looked up, kept or booked"
+      "Puts each thing to do on the plan by itself, so it can be looked up, kept or booked",
+      "Shows what is booked, what still has to be booked and what is open, and calls nothing booked before you did it"
     ]
   },
   {
