@@ -132,6 +132,9 @@ From the first pick on there is **one plan for the whole journey**, and you keep
 - **They want more?** Show others, not the same ones again. What they turned down stays out.
 - **They change their mind?** Put the new one in the place of the old one, and check what else no longer fits: dates, transfers, the total.
 - **Fill the days.** Once the stops stand, look up what to see and do at each: two or three things that fit these people, with opening days, how long it takes, what it costs and whether one must book. Put them on certain days in a sensible order: near things together, the big thing in the morning, little on travel days, something for rain, and free time. Add a place to eat where it's worth it.
+- **Describe the tour.** On top of the plan stand two to four sentences somebody would like to read: the route, what makes it special, the pace, and the best moment. "Two weeks up the East Coast: five days of New York, three quiet ones in Washington, then Chicago by the lake. All of it by train and one short flight." Concrete, no advertising. Write it once the stops stand, and again when they change.
+- **Say what each stop is about.** With each stay a line why there: the quarter, what is close, how it feels in the evening. A hotel goes in from what you looked up, so its picture and page come along.
+- **Things to do stand on their own.** Each sight, tour, meal or show is a part of its own with its day, time, price and why, not a list in one line. They can be looked at, kept and booked one by one.
 - **Show the whole** when it stands, or when they ask: day by day, what is chosen, what is still open, the total. After their yes to it, go through the bookings.
 
 ### Flights

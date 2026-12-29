@@ -1,5 +1,11 @@
 [
   {
+    "date": "2026-12-29",
+    "what": [
+      "Looks again before it says it found nothing, and never makes up a reason"
+    ]
+  },
+  {
     "date": "2026-12-28",
     "what": [
       "New: finds the best way to fly, with nearby airports, your hours and the days around",
