@@ -44,6 +44,12 @@
       "save": "travel/profile.md"
     },
     {
+      "key": "travel.terms",
+      "ask": "In a hotel, do you usually want breakfast, and to be able to cancel for free even if it costs a bit more?",
+      "when": "the first hotel",
+      "save": "travel/profile.md"
+    },
+    {
       "key": "travel.class",
       "ask": "How do you like to fly: which class, nonstop or with a stop, hand luggage or checked bags?",
       "when": "the first flight or train",
