@@ -21,6 +21,7 @@ openclaw agents set-identity --agent traveller --from-identity --workspace ~/.op
 
 ```bash
 openclaw skills install ./skills/travel --agent traveller
+openclaw skills install ./skills/flights --agent traveller
 openclaw skills install ./skills/business-travel --agent traveller
 openclaw skills install ./skills/whats-on --agent traveller
 openclaw skills install ./skills/bookings --agent traveller
@@ -36,6 +37,7 @@ Each skill should be listed under "Ready and visible to model". Then run `opencl
 ## What each skill needs
 
 - **travel:** Uses a travel booking tool if connected (for example Otto Travel in OpenClaw), otherwise a web search or browser tool; plus the inbox and calendar skills if in use.
+- **flights:** Uses the app's flight look-up or a travel tool if connected, otherwise a web search or browser tool. Comes with the travel skill, and works alone too.
 - **business-travel:** Works on top of the travel skill. Uses the calendar and inbox skills for meetings, approvals and receipts, and an expense or travel tool if connected.
 - **whats-on:** Uses a maps or places tool if connected, otherwise a web search or browser tool. Works best in a chat app that can share the user's location, such as Telegram or WhatsApp.
 - **bookings:** Books through the Aildo plugin where a place or platform is connected, and uses a places tool (for example Google Places) and a maps or routes tool if connected, otherwise web search or a browser. Uses the calendar, inbox, what's-on and memory skills if in use.

@@ -1,0 +1,53 @@
+{
+  "explain": {
+    "does": "I find the best way for you to fly, and I can watch a price for you.",
+    "needs": "Where you fly from, the hours you like, and what comes first: cheap, quick or the best mix.",
+    "alone": "I search, compare and watch prices by myself. I book only after your yes, and I never pay."
+  },
+  "start": [
+    {
+      "key": "you.travel-from",
+      "ask": "Where do you usually start your trips from? Your home airport or station, or several.",
+      "save": "profile.md",
+      "why": "So I search from the right place every time."
+    },
+    {
+      "key": "travel.first",
+      "ask": "What comes first for you: the cheapest flight, the quickest, or the best mix of both?",
+      "save": "travel/profile.md",
+      "why": "So the flight you want is on top."
+    },
+    {
+      "key": "travel.hours",
+      "ask": "Any hours you'd rather not fly? Early mornings, nights, or landing late?",
+      "save": "travel/profile.md",
+      "why": "So I leave out flights you'd never take."
+    },
+    {
+      "key": "travel.loyalty",
+      "ask": "Any loyalty cards, like Miles & More or a hotel chain? Names only, never numbers.",
+      "save": "memory/accounts.md",
+      "why": "So you collect points and get your status perks. Names only, never numbers."
+    }
+  ],
+  "later": [
+    {
+      "key": "travel.class",
+      "ask": "How do you like to fly: which class, nonstop or with a stop, hand luggage or checked bags?",
+      "when": "the first flight or train",
+      "save": "travel/profile.md"
+    },
+    {
+      "key": "travel.airlines",
+      "ask": "Airlines you like to fly with, and ones you'd rather not?",
+      "when": "the first flight",
+      "save": "travel/profile.md"
+    },
+    {
+      "key": "travel.airports",
+      "ask": "Which airports can you use, and how long does it take you to get there?",
+      "when": "the first flight",
+      "save": "travel/profile.md"
+    }
+  ]
+}

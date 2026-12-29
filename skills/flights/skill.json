@@ -1,0 +1,32 @@
+{
+  "name": "flights",
+  "description": "Finds the best way to fly: the right airports, hours and days, cheapest, quickest or best mix first. Price watch and help with delays. Books only after a yes.",
+  "benefits": [
+    "Shows two or three good flights, not a hundred, with the one to take and why",
+    "Looks at nearby airports and the days around, and says what a day more or less saves",
+    "Knows your hours, bags and airlines, and counts the real price",
+    "Watches a price and tells you when it moves"
+  ],
+  "emoji": "🛫",
+  "tags": [
+    "flights",
+    "travel",
+    "airports",
+    "assistant"
+  ],
+  "category": "travel",
+  "dataDir": "travel",
+  "files": [],
+  "mcpServers": {},
+  "requiredTools": [],
+  "mustContain": [
+    "Never book without a yes",
+    "Never show a bad flight as a good one",
+    "Nearby airports count",
+    "No document numbers in files",
+    "Only after a yes",
+    "hidden city",
+    "From door to door"
+  ],
+  "setupNote": "Uses the app's flight look-up or a travel tool if connected, otherwise a web search or browser tool. Comes with the travel skill, and works alone too."
+}

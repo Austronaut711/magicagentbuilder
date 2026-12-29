@@ -16,6 +16,9 @@
   ],
   "category": "travel",
   "dataDir": "travel",
+  "brings": [
+    "flights"
+  ],
   "files": [],
   "mcpServers": {},
   "requiredTools": [],
