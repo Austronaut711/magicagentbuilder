@@ -38,6 +38,12 @@
       "save": "travel/profile.md"
     },
     {
+      "key": "travel.where",
+      "ask": "Where do you like to stay: right in the middle, in a quiet quarter close by, or outside with more space?",
+      "when": "the first hotel",
+      "save": "travel/profile.md"
+    },
+    {
       "key": "travel.rooms",
       "ask": "With family: one family room or separate rooms?",
       "when": "the first family trip",
