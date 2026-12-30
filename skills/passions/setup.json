@@ -1,0 +1,65 @@
+{
+  "explain": {
+    "does": "I learn what you love and help you live it: picks that fit your taste, news about what you follow, and plans like tickets, a weekend trip or a tasting.",
+    "needs": "What you're into, a few favourites, and how far you'd go for something you love.",
+    "alone": "I look, pick and remind by myself. I buy, book or share nothing without your yes."
+  },
+  "intro": "I can help you a lot with what you love: books, films, music, your team, food, the outdoors and more. I find picks that fit you, tell you when something comes up, and plan it with you. Want me to explain more first, or shall we start?",
+  "start": [
+    {
+      "key": "passions.what",
+      "ask": "What are you into? Pick a few: books, films and series, music, a team you follow, cooking or wine, hiking, games, art, or anything else.",
+      "save": "passions/profile.md",
+      "why": "So I only follow what you actually love."
+    },
+    {
+      "key": "passions.favourites",
+      "ask": "For each one, a few favourites? An author, a film, a band, a team, a wine region.",
+      "save": "passions/profile.md",
+      "why": "So my first picks already fit, and I know what to watch for."
+    },
+    {
+      "key": "passions.reach",
+      "ask": "How far would you go for something you love? Near home, a few hours away, or anywhere for your real favourites?",
+      "save": "passions/profile.md",
+      "why": "So I tell you about a concert in London only if you'd go."
+    }
+  ],
+  "later": [
+    {
+      "key": "passions.budget",
+      "ask": "What would you spend on a passion, roughly? A ticket, a book, a bottle, a trip.",
+      "when": "the first pick with a price",
+      "save": "passions/profile.md",
+      "why": "So picks and plans stay in your budget."
+    },
+    {
+      "key": "passions.get",
+      "ask": "Where do you like to get things: buy, stream, or borrow from the library? Any shops or services you use?",
+      "when": "the first pick to get",
+      "save": "passions/profile.md",
+      "why": "So I show where you'd actually get it."
+    },
+    {
+      "key": "passions.with",
+      "ask": "Who do you share it with? A partner, friends, a club, or alone.",
+      "when": "the first event or plan",
+      "save": "passions/profile.md",
+      "why": "So I can plan for two, or suggest it in a Hive."
+    },
+    {
+      "key": "passions.often",
+      "ask": "How often should I bring picks on my own? Weekly, only for real favourites, or only when you ask?",
+      "when": "after the first few picks",
+      "save": "passions/profile.md",
+      "why": "So it feels like a friend, not a feed."
+    },
+    {
+      "key": "passions.sources",
+      "ask": "Should I learn from apps you use, like Spotify, Goodreads or Strava, or from past orders in your mail? Only what you connect.",
+      "when": "after a week of picks",
+      "save": "passions/profile.md",
+      "why": "So I know your taste without asking so much."
+    }
+  ]
+}
