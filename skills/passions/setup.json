@@ -1,22 +1,22 @@
 {
   "explain": {
     "does": "I learn what you love and help you live it: picks that fit your taste, news about what you follow, and plans like tickets, a weekend trip or a tasting.",
-    "needs": "What you're into, a few favourites, and how far you'd go for something you love.",
+    "needs": "What you're into, as broad as you like, and how far you'd go for it. Favourites can come later.",
     "alone": "I look, pick and remind by myself. I buy, book or share nothing without your yes."
   },
   "intro": "I can help you a lot with what you love: books, films, music, your team, food, the outdoors and more. I find picks that fit you, tell you when something comes up, and plan it with you. Want me to explain more first, or shall we start?",
   "start": [
     {
       "key": "passions.what",
-      "ask": "What are you into? Pick a few: books, films and series, music, a team you follow, cooking or wine, hiking, games, art, or anything else.",
+      "ask": "What are you into? Name as many as you like, broad is fine: history, wine, jazz, the NBA, photography, tech, anything.",
       "save": "passions/profile.md",
-      "why": "So I only follow what you actually love."
+      "why": "So I follow everything you love, and start bringing ideas right away."
     },
     {
       "key": "passions.favourites",
-      "ask": "For each one, a few favourites? An author, a film, a band, a team, a wine region.",
+      "ask": "Want to be more specific for any of them, like a team, an artist or a wine region? The more specific, the better I can find things and plan for you. We can also do it later.",
       "save": "passions/profile.md",
-      "why": "So my first picks already fit, and I know what to watch for."
+      "why": "So my picks get sharper. Broad is fine to start."
     },
     {
       "key": "passions.reach",

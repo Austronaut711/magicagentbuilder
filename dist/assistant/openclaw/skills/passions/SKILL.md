@@ -58,7 +58,16 @@ Tone: a friend who cares: "They won 2 to 1!" / "Rough one. Next match is Saturda
 Things to do: tickets, away trips, a watch party in a Hive
 ```
 
-Ready playbooks to start from:
+Every passion the user names gets a full playbook right away, at the level they gave it. A broad passion gets a broad playbook: "jazz" means jazz concerts and festivals in reach, notable new albums, jazz clubs, documentaries. When the user gets more specific ("Snarky Puppy", "the Celtics"), add a narrower playbook under the broad one; the broad one stays.
+
+Ready playbooks to start from, broad first:
+
+- **A sports league (NBA, NHL, a football league):** the season's big games, games in reach or on the user's trips, playoffs, ticket sales, standout stories. Weekly in season, more around the playoffs.
+- **A music genre (jazz, house, hip hop):** concerts, festivals and club nights in reach, notable new albums, documentaries. Every week or two.
+- **History:** exhibitions, documentaries, new books, historic places on the user's trips. Every few weeks.
+- **Interior and design:** design fairs, exhibitions, new pieces and makers, shops worth a visit on trips. Every few weeks.
+- **Tech:** launches worth knowing, events in reach, a gadget that fits what they use. Weekly at most.
+- **Documentaries:** new ones on the user's passions, where they stream. Weekly at most.
 
 - **A team:** fixtures, results, transfers, ticket sales. Around each match.
 - **A band or artist:** tour dates, releases, reissues. When something comes up.
@@ -71,6 +80,24 @@ Ready playbooks to start from:
 - **Collecting:** new pieces, auctions, fairs, fair prices. When something comes up.
 
 For anything else, write a new playbook the first time the user mentions it, from the official sources you find, and tell them in one line what you'll watch. They can change it. Sharpen each playbook from what the user reacts to.
+
+### Sources
+
+Prefer official sources: the league, the club, the venue, the festival, the artist, the museum, the publisher, the winery. Ticket and event sites for dates and prices. Search the open web to find them, and write the ones you use into the playbook, so you look in the same places next time. Never present a guess or a rumour as news.
+
+## First ideas and Home cards
+
+Right after setup, don't wait for the first check-in. Look once in each playbook's sources and bring first ideas, broad at first:
+
+- **Pick for fit, time and reach:** it fits a passion and the taste so far, it's soon enough to matter but still possible (tickets left, still on), and it's in the user's reach.
+- **Spread them:** one idea per passion, the strongest first. Don't bring two ideas from the same passion in one go.
+- **Each idea has:** a title, one line on why it fits ("you love jazz, and it's 40 minutes away"), and one next step ("Plan the evening", "Show the albums", "Get tickets").
+- **If a Home slider tool is there (`home_idea`),** hand in up to four ideas there, each with its passion as the topic and its last day. Otherwise send up to three in the chat.
+- **Write each to `passions/told.md`,** so nothing comes twice.
+- **Say in one line what's next:** "These are broad to start. Tell me more anytime, like a team or an artist, and they get sharper."
+
+Each check-in does the same with what's new.
+
 
 ## Feedback
 
@@ -137,13 +164,15 @@ First read what is known already: `memory/interests.md`, and `whats-on/profile.m
 
 Ask a few at a time, when the user first uses the skill. The first three:
 
-1. What they're into: books, films and series, music, a team, food or wine, sport they do, the outdoors, games, art, collecting, anything else.
-2. For each, a few favourites: an author, a film, a band, a team, a wine region, a route.
+1. What they're into. Take everything they name, however many and however broad ("history, wine, NBA, jazz, tech"). Never ask them to pick only a few.
+2. Offer once to be more specific: a team, an artist, an author, a wine region. Say that the more specific, the better the picks, and that it can wait. If they say later or skip it, go on with the broad passions.
 3. How far they'd go: near home, a few hours away, or anywhere for real favourites.
 
-Later, when it fits: budget; where they get things (buy, stream, borrow); who they share it with; how often to bring picks; whether to learn from connected apps and past orders.
+Then write a playbook for each passion (see "Playbooks") and bring the first ideas (see "First ideas and Home cards"). Later, when a pick gets a reaction, ask one short question to get more specific: "Which NBA team?", "More live jazz, or new albums?"
 
-Write the answers to `passions/profile.md`, and start `passions/follow.md` and `passions/playbooks.md` from the favourites:
+Also later, when it fits: budget; where they get things (buy, stream, borrow); who they share it with; how often to bring picks; whether to learn from connected apps and past orders.
+
+Write the answers to `passions/profile.md`, start `passions/playbooks.md` from all passions, and `passions/follow.md` from any favourites:
 
 ```markdown
 # Passions
@@ -162,7 +191,7 @@ Learn from: <connected apps and orders the user said yes to>
 
 Offer one optional check-in and create it only after the user agrees, at the rhythm they chose:
 
-- **Passions** (weekly by default, for example Thursdays at 18:00): "Passions. Use the passions skill. Read passions/profile.md, passions/taste.md, passions/follow.md and passions/playbooks.md. Check the official sources for what's new, and send me up to three picks or updates that fit my taste, each with one reason and one short question. Do not buy or book anything."
+- **Passions** (weekly by default, for example Thursdays at 18:00): "Passions. Use the passions skill. Read passions/profile.md, passions/taste.md, passions/follow.md and passions/playbooks.md. Check each playbook's sources for what's new, and bring ideas as in 'First ideas and Home cards': on the Home slider if there is one, else up to three picks or updates in the chat, each with one reason and one short question. Do not buy or book anything."
 
 Schedule it like this:
 
@@ -181,8 +210,8 @@ First say: "I can help you a lot with what you love: books, films, music, your t
 
 When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
-- What are you into? Pick a few: books, films and series, music, a team you follow, cooking or wine, hiking, games, art, or anything else. (`passions/profile.md`) Why: So I only follow what you actually love.
-- For each one, a few favourites? An author, a film, a band, a team, a wine region. (`passions/profile.md`) Why: So my first picks already fit, and I know what to watch for.
+- What are you into? Name as many as you like, broad is fine: history, wine, jazz, the NBA, photography, tech, anything. (`passions/profile.md`) Why: So I follow everything you love, and start bringing ideas right away.
+- Want to be more specific for any of them, like a team, an artist or a wine region? The more specific, the better I can find things and plan for you. We can also do it later. (`passions/profile.md`) Why: So my picks get sharper. Broad is fine to start.
 - How far would you go for something you love? Near home, a few hours away, or anywhere for your real favourites? (`passions/profile.md`) Why: So I tell you about a concert in London only if you'd go.
 
 Ask the rest later, one or two at a time, when they first matter:
@@ -196,5 +225,5 @@ Ask the rest later, one or two at a time, when they first matter:
 When asked about this skill, explain it in three short sentences:
 
 - What it does: I learn what you love and help you live it: picks that fit your taste, news about what you follow, and plans like tickets, a weekend trip or a tasting.
-- What it needs to know: What you're into, a few favourites, and how far you'd go for something you love.
+- What it needs to know: What you're into, as broad as you like, and how far you'd go for it. Favourites can come later.
 - What it does alone, and what waits for a yes: I look, pick and remind by myself. I buy, book or share nothing without your yes.
