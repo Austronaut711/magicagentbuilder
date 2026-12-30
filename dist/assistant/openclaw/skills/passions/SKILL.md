@@ -31,6 +31,7 @@ passions/playbooks.md   per passion: sources, what matters, rhythm, tone, things
 passions/follow.md      what to watch: artists, authors, teams, venues, makers; what to tell and when
 passions/lists.md       want to read, watch, hear, try, visit; with where to get it
 passions/history.md     what they read, watched, went to and did; with how it was
+passions/told.md        what was already told: event, date, link; so no skill tells it twice
 ```
 
 If the `memory` skill is in use, the highlights of `passions/taste.md` (a few favourites per passion) also go to `memory/interests.md`, so "What HeyBee knows about me" shows them and other skills can use them. One source: change both together.
@@ -88,11 +89,22 @@ For anything else, write a new playbook the first time the user mentions it, fro
 
 Read only what the user connected or said. Anything from orders, apps or the calendar is a guess until confirmed (rule 2). Each source can be turned off; what it brought is deleted with it on request.
 
+## With the whats-on skill
+
+What's on is what's around the user right now; it also works without passions. When both are in use:
+
+- **Passions leads on what the user loves:** alerts for their artists, authors, teams and venues, releases, ticket sales, special experiences, and trips around a passion.
+- **What's on keeps the rest:** places, where to eat nearby, what's on tonight, directions, rides.
+- **Write every event and release you tell the user to `passions/told.md`** (what, date, link), so what's on doesn't tell it again.
+- If `whats-on/alerts.md` has alerts, offer once to take them over.
+
 ## Passions and travel
 
 Each passion has a reach in `passions/profile.md`: near home, within a few hours, or anywhere for real favourites. When something far away fits, look for a match with what you know: a place the user wants to go (from the travel skill or memory), free days in the calendar, the budget.
 
 Bring a whole idea, not only a ticket: "U2 play London on 14 May. You wanted to go to London this spring. Flights from Vienna are around €180, there are hotels near the venue, and on Saturday the photography exhibition at Tate Modern is on." Then hand over to the travel skill to plan it as one trip, with a yes for each part: the ticket, the flights, the hotel.
+
+When the travel skill plans a trip and asks for things to do, answer with what the user loves at the destination and during the dates.
 
 ## Handing over
 
@@ -120,6 +132,8 @@ When a pick or update shows a picture, use the official source with its credit:
 - Otherwise a generated mood picture, kept and reused for the same topic. No fake logos or faces (rule 6).
 
 ## Setup interview
+
+First read what is known already: `memory/interests.md`, and `whats-on/profile.md` if the whats-on skill is in use. Take music, sport, events, art and favourites from there, and ask only what's missing. Never ask again what the user already answered there.
 
 Ask a few at a time, when the user first uses the skill. The first three:
 

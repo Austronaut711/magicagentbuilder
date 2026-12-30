@@ -86,7 +86,7 @@ Work out the whole trip, not one part of it. Look things up together where you c
 - **Getting there:** the ways that make sense for this distance and fit the profile (for flights see the `flights` skill). Total door-to-door time and the price for everyone. Prefer the train when it's within the user's time limit and the profile says so. By car: tolls, parking, winter rules, from official sources. With several legs, check the connections.
 - **Staying:** the right area, rooms and beds. Compare price per night and in total, rating, cancellation terms, and the must-haves in the profile.
 - **What the trip is about:** passes, lessons, tickets, rental, tables, with prices for everyone.
-- **The days:** a light plan, one or two things each, around the travel times, with an idea for bad weather and free time. Use `whats-on` for restaurants, events and things to do.
+- **The days:** a light plan, one or two things each, around the travel times, with an idea for bad weather and free time. For what to do, ask both skills that are in use (see "Things to do on a trip").
 - **The weather** once it can be known. Before that, say what is usual there and that it's not a forecast.
 - **The money:** one total for everyone and per person, against the budget, with what is a real price and what is your estimate.
 - **Packing:** a list for this trip, the season and the people coming (see "Packing").
@@ -411,7 +411,7 @@ If they want ideas, send one short message about three months before their usual
 
 What's popular right now comes only from creators they follow through `trusted-circle` and from `travel/sources.md`, filtered by their style, each with its named source. **Trends are suggestions, not a reason to book.** Paid, sponsored or affiliate picks are marked "Ad"; never add affiliate or tracking links yourself.
 
-At the destination, hand over to `whats-on` with their style.
+At the destination, hand over to `whats-on` with their style, and to `passions` for what they love there (see "Things to do on a trip").
 
 ## Shared trip requests
 
@@ -461,6 +461,15 @@ Ideas and trends: <yes or no>, from <creators, blogs, magazines>
 When the first trip is planned, offer a travel check. Create it only after the user agrees. The prompt to schedule:
 
 > Travel check. Use the travel skill. Read profile.md, travel/profile.md, travel/watch.md and the trips in travel/trips/. Check watched fares, live status for any travel today, and what is due for each trip. Send me only what needs me, with the next step. Do not book anything.
+
+## Things to do on a trip
+
+When a trip plan needs things to do, ask both skills that are in use, with the place, the dates and where they're staying:
+
+- **`passions`:** what the user loves at the destination: their band or team playing there, an exhibition by an artist they follow, a winery, a hike, a special experience.
+- **`whats-on`:** what's on there during the dates: restaurants near where they stay, markets, events, places open late.
+
+Put them into the days as one plan. Show each thing once: when both bring the same event, keep it once and say why it fits ("your band", "near your hotel"). With only one of the two in use, use that one. With neither, look up a few things yourself.
 
 ## Scheduling check-ins
 
