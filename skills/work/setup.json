@@ -1,0 +1,97 @@
+{
+  "explain": {
+    "does": "I help you with your workday: tasks from mail, chat and meetings, meeting prep and notes, promises you made and answers you're waiting for, focus time in your calendar, a short work brief and a weekly review.",
+    "needs": "Your role, where your tasks live, which team tools you use, and your working hours. Only what the areas you pick need.",
+    "alone": "I sort, plan and remind by myself. I send, post, accept or change nothing in your tools without your yes."
+  },
+  "intro": "I can help you a lot with your workday: your tasks, meeting prep, follow-ups you promised, and focus time in your calendar. Want me to explain more first, or shall we start?",
+  "areas": [
+    "tasks",
+    "meetings",
+    "follow-ups",
+    "focus"
+  ],
+  "start": [
+    {
+      "key": "work.role",
+      "ask": "What do you do, and where? Your role, your team and your company.",
+      "save": "work/profile.md",
+      "why": "So tasks, meetings and drafts fit your job."
+    },
+    {
+      "key": "work.areas",
+      "ask": "What would help you most? Staying on top of tasks, getting through meetings, keeping promises, or protecting time to focus.",
+      "save": "work/profile.md",
+      "why": "So we start where it helps most, and set up only that."
+    },
+    {
+      "key": "work.team-tools",
+      "ask": "Which tools does your team use? Microsoft 365 with Outlook and Teams, Google Workspace, Slack, or mostly email.",
+      "save": "work/tools.md",
+      "why": "So I read and draft in the places your work happens."
+    },
+    {
+      "key": "work.tasks-where",
+      "ask": "Where do your tasks live today? A tool like Asana, ClickUp, Notion or Todoist, Microsoft To Do or Planner, Google Tasks, email, or just your head.",
+      "area": "tasks",
+      "save": "work/tools.md",
+      "why": "So I keep your tasks where you already look, not in a second list."
+    },
+    {
+      "key": "calendar.work-hours",
+      "ask": "What are your usual work hours?",
+      "save": "calendar/profile.md",
+      "why": "So I plan inside your workday and keep evenings free."
+    },
+    {
+      "key": "work.focus",
+      "ask": "When do you focus best, and how long a block helps? For example two hours in the morning.",
+      "area": "focus",
+      "save": "work/profile.md",
+      "why": "So I can keep that time free in your calendar."
+    },
+    {
+      "key": "work.meetings",
+      "ask": "Which meetings repeat every week, and which do you need to prepare for?",
+      "area": "meetings",
+      "save": "work/meetings.md",
+      "why": "So prep notes are ready before they start."
+    },
+    {
+      "key": "work.promises",
+      "ask": "Should I look through your sent mail and chats for things you promised, and remind you before they're due?",
+      "area": "follow-ups",
+      "save": "work/profile.md",
+      "why": "So nothing you promised slips."
+    }
+  ],
+  "later": [
+    {
+      "key": "work.people",
+      "ask": "Who do you work with most? Your manager and the colleagues who come up often.",
+      "when": "the first meeting prep or follow-up with a person",
+      "save": "work/people.md",
+      "why": "So I know who's who and what you have open with them."
+    },
+    {
+      "key": "work.projects",
+      "ask": "What are you working on right now? The main projects, with any dates that matter.",
+      "when": "the first task that belongs to a project",
+      "save": "work/projects.md",
+      "why": "So tasks and notes land in the right project."
+    },
+    {
+      "key": "work.brief",
+      "ask": "Want a short work brief on workdays? At what time?",
+      "when": "after the first week",
+      "save": "work/profile.md",
+      "why": "So your day starts with what matters."
+    },
+    {
+      "key": "work.review",
+      "ask": "Should I go through the week with you on Fridays: what's done, what's open, what's next week?",
+      "when": "after the first week",
+      "save": "work/profile.md"
+    }
+  ]
+}

@@ -4,7 +4,7 @@
 
 # 🧭 Assistant for OpenClaw
 
-A personal assistant with skills for your day, inbox, calendar, family, travel, car and mobility, bookings, what's on, event planning, shopping, style, deals, gifts, returns, your trusted circle of friends, home search, savings, insurance, a personal digest, studying, running a restaurant, health and fitness coaching, learning goals and finding your next chapter. It drafts and proposes; you approve anything that sends, books, buys or deletes.
+A personal assistant with skills for your day, inbox, calendar, family, travel, car and mobility, bookings, what's on, event planning, shopping, style, deals, gifts, returns, your trusted circle of friends, home search, savings, insurance, a personal digest, studying, your workday, running a restaurant, health and fitness coaching, learning goals and finding your next chapter. It drafts and proposes; you approve anything that sends, books, buys or deletes.
 
 Tested with OpenClaw 2026.12.10. Run these from this folder.
 
@@ -55,6 +55,7 @@ openclaw skills install ./skills/digest --agent assistant
 openclaw skills install ./skills/study --agent assistant
 openclaw skills install ./skills/health-coach --agent assistant
 openclaw skills install ./skills/fitness-coach --agent assistant
+openclaw skills install ./skills/work --agent assistant
 openclaw skills install ./skills/restaurant --agent assistant
 openclaw skills install ./skills/growth --agent assistant
 openclaw skills install ./skills/next-chapter --agent assistant
@@ -91,6 +92,7 @@ Each skill should be listed under "Ready and visible to model". Then run `opencl
 - **study:** Uses the calendar skill for lectures and study blocks, and the daily brief for today's block and cards. A portal calendar export link (Moodle, Canvas and others) brings deadlines in by itself. Lecture transcripts need a speech-to-text tool.
 - **health-coach:** Uses the calendar skill for activity sessions, the companion's cooking ideas and alfai-shopping for meals and groceries, and bookings for check-ups and classes. Apple Health, Google Health Connect or a watch can add daily totals, read-only and only if the user connects them.
 - **fitness-coach:** Uses the calendar skill for sessions, the companion's cooking ideas and alfai-shopping for meals, groceries and kit, and bookings or whats-on for gyms, classes and races. Strava, Garmin, Apple Health or Google Health Connect can add sessions, read-only and only if the user connects them.
+- **work:** Uses the calendar and inbox skills. Works with Microsoft 365 (Outlook, Teams, OneDrive, To Do, Planner), Google Workspace (Gmail, Calendar, Drive, Docs, Chat, Tasks), a task tool (Asana, ClickUp, Notion, Todoist) and Slack, if connected. Without a task tool it keeps tasks itself.
 - **restaurant:** Uses the calendar skill for tasks, events and reminders, and the inbox for supplier invoices and event requests. A booking system (TheFork, OpenTable, Resy, Quandoo) and the till make it better if connected. Receipts come in as photos or PDFs.
 - **growth:** Uses a web search or browser tool. Hands books to alfai-shopping, classes to whats-on and bookings, and reading to digest, if in use.
 - **next-chapter:** No tools needed to start. Uses growth for learning, calendar for steps, savings-coach for money questions, and a web search tool for official business sources, if in use.
