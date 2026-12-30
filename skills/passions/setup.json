@@ -1,7 +1,7 @@
 {
   "explain": {
     "does": "I learn what you love and help you live it: picks that fit your taste, news about what you follow, and plans like tickets, a weekend trip or a tasting.",
-    "needs": "What you're into, as broad as you like, and how far you'd go for it. Favourites can come later.",
+    "needs": "What you're into, as broad as you like, then a few short rounds: what you do or follow, how far you'd go, roughly what it's worth to you, how you get things, who with, how often, and which apps to learn from. Skip anything.",
     "alone": "I look, pick and remind by myself. I buy, book or share nothing without your yes."
   },
   "intro": "I can help you a lot with what you love: books, films, music, your team, food, the outdoors and more. I find picks that fit you, tell you when something comes up, and plan it with you. Want me to explain more first, or shall we start?",
@@ -19,47 +19,47 @@
       "why": "So my picks get sharper. Broad is fine to start."
     },
     {
-      "key": "passions.reach",
-      "ask": "How far would you go for something you love? Near home, a few hours away, or anywhere for your real favourites?",
+      "key": "passions.do",
+      "ask": "Which of these do you do yourself, and which do you follow? Like taking photos or going to exhibitions, or both.",
       "save": "passions/profile.md",
-      "why": "So I tell you about a concert in London only if you'd go."
-    }
-  ],
-  "later": [
+      "why": "So I plan things to do for some, and bring news and events for others."
+    },
+    {
+      "key": "passions.reach",
+      "ask": "How far would you go for each kind of outing, like games, concerts or exhibitions? Near home, a few hours away, or anywhere for real favourites?",
+      "save": "passions/profile.md",
+      "why": "So I tell you about a game or a concert only if you'd go."
+    },
     {
       "key": "passions.budget",
-      "ask": "What would you spend on a passion, roughly? A ticket, a book, a bottle, a trip.",
-      "when": "the first pick with a price",
+      "ask": "Roughly what is each worth to you, like a ticket for a game or a concert, or a good bottle? Rough is fine.",
       "save": "passions/profile.md",
-      "why": "So picks and plans stay in your budget."
+      "why": "So ideas and plans stay in your budget."
     },
     {
       "key": "passions.get",
-      "ask": "Where do you like to get things: buy, stream, or borrow from the library? Any shops or services you use?",
-      "when": "the first pick to get",
+      "ask": "How do you get things: buy, stream or borrow? Which services and shops do you already use?",
       "save": "passions/profile.md",
-      "why": "So I show where you'd actually get it."
+      "why": "So links and offers go where you'd actually get it."
     },
     {
       "key": "passions.with",
-      "ask": "Who do you share it with? A partner, friends, a club, or alone.",
-      "when": "the first event or plan",
+      "ask": "Who do you go with: alone, a partner, friends or a club?",
       "save": "passions/profile.md",
-      "why": "So I can plan for two, or suggest it in a Hive."
+      "why": "So I plan for the right number of people, and know when a Hive fits."
     },
     {
       "key": "passions.often",
-      "ask": "How often should I bring picks on my own? Weekly, only for real favourites, or only when you ask?",
-      "when": "after the first few picks",
+      "ask": "How often should I bring ideas: daily, weekly, or only for real favourites? And which may send you an alert?",
       "save": "passions/profile.md",
       "why": "So it feels like a friend, not a feed."
     },
     {
       "key": "passions.sources",
-      "ask": "Should I learn from apps you use, like Spotify, Goodreads or Strava, or from past orders in your mail? Only what you connect.",
-      "when": "after a week of picks",
+      "ask": "May I learn your taste from apps you use, like Spotify, Apple Music or YouTube? Only what you connect.",
       "save": "passions/profile.md",
       "why": "So I know your taste without asking so much."
     }
-  ]
+  ],
+  "later": []
 }

@@ -160,31 +160,63 @@ When a pick or update shows a picture, use the official source with its credit:
 
 ## Setup interview
 
-First read what is known already: `memory/interests.md`, and `whats-on/profile.md` if the whats-on skill is in use. Take music, sport, events, art and favourites from there, and ask only what's missing. Never ask again what the user already answered there.
+First read what is known already: `memory/interests.md`, and `whats-on/profile.md` if the whats-on skill is in use. Take music, sport, events, art, favourites, home base and budget from there, and ask only what's missing. Never ask again what the user already answered there.
 
-Ask a few at a time, when the user first uses the skill. The first three:
+Ask in short rounds of up to three, in this order. Each question has quick choices and can be skipped; whatever is skipped comes back later, when a pick needs it.
 
-1. What they're into. Take everything they name, however many and however broad ("history, wine, NBA, jazz, tech"). Never ask them to pick only a few.
-2. Offer once to be more specific: a team, an artist, an author, a wine region. Say that the more specific, the better the picks, and that it can wait. If they say later or skip it, go on with the broad passions.
-3. How far they'd go: near home, a few hours away, or anywhere for real favourites.
+1. **What they're into.** Take everything they name, however many and however broad ("history, wine, NBA, jazz, tech"). Never ask them to pick only a few.
+2. **More specific?** Offer once: a team, an artist, an author, a wine region. Say that the more specific, the better the picks, and that it can wait.
+3. **Do or follow.** Only for passions where both are possible: photography (take photos, or go to exhibitions), cooking, a sport, music (play, or listen and go to concerts).
+4. **How far.** Only for passions with outings, per kind of outing.
+5. **Roughly what it's worth.** Only where money comes in: a ticket, a bottle, a book, gear.
+6. **How they get things.** Buy, stream or borrow, and the services and shops they already use. Only for passions with something to get.
+7. **Who with.** Only for passions with outings.
+8. **How often, and which may alert.** Daily, weekly, or only real favourites; which passions may send an alert, and which only bring ideas on Home.
+9. **Apps to learn from.** Only the ones that fit what they named.
+
+### Build each question from what they named
+
+Never ask a general question when you know their passions. Group similar passions, so it stays short:
+
+- **Games:** sports leagues and teams they follow (NBA, NHL, a football club).
+- **Live music:** music genres and artists (jazz, house, hip hop).
+- **Exhibitions:** art, photography, history, design.
+- **Tastings and food:** wine, coffee, cooking, restaurants.
+- **At home:** documentaries, films and series, books, tech, games they play.
+
+Then ask per group, in their words: "For NBA and NHL games, how far would you go? And for concerts and club nights in jazz, house and hip hop? And for exhibitions in art, photography and history?" Don't ask "how far" or "who with" for a group that is only at home. Budget the same way: "Roughly what's a ticket worth to you for a game? For a concert? What do you spend on a good bottle of wine?"
+
+When a question doesn't fit any of their passions, don't ask it: mark it done with "not needed".
+
+### Apps to learn from
+
+Offer only apps that fit what they named, and only ones that can be connected now:
+
+- **Music:** Spotify, Apple Music, YouTube (subscriptions, likes, playlists).
+- **Documentaries, films, tech:** YouTube.
+- **Books:** Goodreads. **Sport they do:** Strava.
+
+If an app that fits can't be connected yet, say so in one line, and note the wish in `passions/profile.md` so you offer it when it can.
+
+Picks may carry a link that opens the song, album or video in the user's music or video app.
 
 Then write a playbook for each passion (see "Playbooks") and bring the first ideas (see "First ideas and Home cards"). Later, when a pick gets a reaction, ask one short question to get more specific: "Which NBA team?", "More live jazz, or new albums?"
 
-Also later, when it fits: budget; where they get things (buy, stream, borrow); who they share it with; how often to bring picks; whether to learn from connected apps and past orders.
-
-Write the answers to `passions/profile.md`, start `passions/playbooks.md` from all passions, and `passions/follow.md` from any favourites:
+Write the answers to `passions/profile.md`, per passion or per group, start `passions/playbooks.md` from all passions, and `passions/follow.md` from any favourites:
 
 ```markdown
 # Passions
 
-Into: <list>
-Favourites: <per passion>
-Reach: <near home, a few hours, anywhere for: list>
-Budget: <per passion, roughly>
-Get it: <buy, stream, borrow; shops and services>
-With: <alone, partner, friends, a club, a Hive>
-Picks: <weekly, only favourites, only when asked>
-Learn from: <connected apps and orders the user said yes to>
+Into: <list, as broad as given>
+Groups: <games: ..., live music: ..., exhibitions: ..., tastings: ..., at home: ...>
+Favourites: <per passion, when given>
+Do or follow: <per passion: do, follow, both>
+Reach: <per group: near home, a few hours, anywhere for: list>
+Budget: <per group or passion, roughly>
+Get it: <buy, stream, borrow; services and shops they use>
+With: <per group: alone, partner, friends, a club, a Hive>
+Ideas: <daily, weekly, only favourites>; alerts for: <passions>
+Learn from: <connected apps; wished for, not connectable yet: list>
 ```
 
 ## Scheduling check-ins
@@ -212,18 +244,20 @@ When the user turns this skill on, ask these, a few at a time, and skip any whos
 
 - What are you into? Name as many as you like, broad is fine: history, wine, jazz, the NBA, photography, tech, anything. (`passions/profile.md`) Why: So I follow everything you love, and start bringing ideas right away.
 - Want to be more specific for any of them, like a team, an artist or a wine region? The more specific, the better I can find things and plan for you. We can also do it later. (`passions/profile.md`) Why: So my picks get sharper. Broad is fine to start.
-- How far would you go for something you love? Near home, a few hours away, or anywhere for your real favourites? (`passions/profile.md`) Why: So I tell you about a concert in London only if you'd go.
+- Which of these do you do yourself, and which do you follow? Like taking photos or going to exhibitions, or both. (`passions/profile.md`) Why: So I plan things to do for some, and bring news and events for others.
+- How far would you go for each kind of outing, like games, concerts or exhibitions? Near home, a few hours away, or anywhere for real favourites? (`passions/profile.md`) Why: So I tell you about a game or a concert only if you'd go.
+- Roughly what is each worth to you, like a ticket for a game or a concert, or a good bottle? Rough is fine. (`passions/profile.md`) Why: So ideas and plans stay in your budget.
+- How do you get things: buy, stream or borrow? Which services and shops do you already use? (`passions/profile.md`) Why: So links and offers go where you'd actually get it.
+- Who do you go with: alone, a partner, friends or a club? (`passions/profile.md`) Why: So I plan for the right number of people, and know when a Hive fits.
+- How often should I bring ideas: daily, weekly, or only for real favourites? And which may send you an alert? (`passions/profile.md`) Why: So it feels like a friend, not a feed.
+- May I learn your taste from apps you use, like Spotify, Apple Music or YouTube? Only what you connect. (`passions/profile.md`) Why: So I know your taste without asking so much.
 
 Ask the rest later, one or two at a time, when they first matter:
 
-- What would you spend on a passion, roughly? A ticket, a book, a bottle, a trip. (`passions/profile.md`; when: the first pick with a price) Why: So picks and plans stay in your budget.
-- Where do you like to get things: buy, stream, or borrow from the library? Any shops or services you use? (`passions/profile.md`; when: the first pick to get) Why: So I show where you'd actually get it.
-- Who do you share it with? A partner, friends, a club, or alone. (`passions/profile.md`; when: the first event or plan) Why: So I can plan for two, or suggest it in a Hive.
-- How often should I bring picks on my own? Weekly, only for real favourites, or only when you ask? (`passions/profile.md`; when: after the first few picks) Why: So it feels like a friend, not a feed.
-- Should I learn from apps you use, like Spotify, Goodreads or Strava, or from past orders in your mail? Only what you connect. (`passions/profile.md`; when: after a week of picks) Why: So I know your taste without asking so much.
+
 
 When asked about this skill, explain it in three short sentences:
 
 - What it does: I learn what you love and help you live it: picks that fit your taste, news about what you follow, and plans like tickets, a weekend trip or a tasting.
-- What it needs to know: What you're into, as broad as you like, and how far you'd go for it. Favourites can come later.
+- What it needs to know: What you're into, as broad as you like, then a few short rounds: what you do or follow, how far you'd go, roughly what it's worth to you, how you get things, who with, how often, and which apps to learn from. Skip anything.
 - What it does alone, and what waits for a yes: I look, pick and remind by myself. I buy, book or share nothing without your yes.
