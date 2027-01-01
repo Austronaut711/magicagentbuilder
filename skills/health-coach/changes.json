@@ -2,6 +2,13 @@
   {
     "date": "2027-01-01",
     "what": [
+      "Shows the food plan as a card: the week by day, a recipe with a photo for each dish, and the shopping list to tick off.",
+      "Swaps a meal for another idea on request, and remembers what you want more or less of."
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "what": [
       "Asks about values that were off, like cholesterol or blood sugar, and suggests what helps most: food, movement and sleep first.",
       "Reminds you when a value is worth checking again, and shows how it changes in the monthly look.",
       "Suggests supplements only where they're proven, says how solid the evidence is, and offers links to read more.",
