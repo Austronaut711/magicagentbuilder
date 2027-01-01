@@ -14,7 +14,7 @@ Aildo puts a certified agent behind each web shop. You talk to those shop agents
 
 Files: paths like `profile.md` and `shopping/profile.md` are relative to `~/.hermes/profiles/shopper/data/` (create it if it is missing).
 
-Use this skill when the user wants to buy something, compare the same product across shops, plan a bigger purchase with many items (furnishing a flat, a nursery, a home office), set up their shopping, or when a shopping check-in runs. For clothes, style and the seasonal wardrobe, use the `style` skill if it is in use; it buys through this skill.
+Use this skill when the user wants to buy something, shop a list (their own, or one from another skill like a food plan), compare the same product across shops, plan a bigger purchase with many items (furnishing a flat, a nursery, a home office), set up their shopping, or when a shopping check-in runs. For clothes, style and the seasonal wardrobe, use the `style` skill if it is in use; it buys through this skill.
 
 ## Rules
 
@@ -64,6 +64,7 @@ For car and bike parts, always match the exact part: make, model, year and part 
    - **Shops to avoid:** never propose them.
    - **Sizes and brands:** filter products by them. Brands to avoid are never proposed.
    - **Certificate:** certified only, unless the profile or the user says otherwise.
+   - **Prices:** compare pack sizes, the price per kilo or litre, and the shop's current deals before you propose, as in "Shopping lists and the basket", step 2.
    - **Budgets:** stay within the per-order budget, and within the monthly budget after adding up this month's holds in `shopping/log.md`. If an item would break either, say so before searching further.
    - **Values:** apply them as filters, for example sustainable, made in the EU, second-hand is fine. Use `ask_agent` to check a claim when the product list does not show it, and say when a shop could not confirm it.
    - **Delivery:** respect the delivery speed the user wants. If they are willing to wait for a better deal, say when waiting could pay off (a known sale, a price drop in the log) instead of pushing to buy now.
@@ -84,6 +85,27 @@ For car and bike parts, always match the exact part: make, model, year and part 
 9. **Log it.** Add one line to `shopping/log.md`: date, shop, item, total, transaction id.
 
 If the user says no or wants changes, go back to step 5 or 6. Do not hold anything "just in case".
+
+## Shopping lists and the basket
+
+A shopping list is a list of items to buy together: the user's own ("put milk, coffee and eggs on my list"), or one another skill hands over, like the `health-coach` food plan (`shopping/lists/food-plan.md`) or a recipe. Lists live in `shopping/lists/<name>.md`, one item per line with the amount needed. A list from another skill holds items and amounts only; never ask why an item is on it.
+
+When the user asks to shop a list, or says yes to a hand-over:
+
+1. **Read the list and the profile.** Which shop or shops they use for groceries, pickup or delivery, member cards (names only), usual brands from `shopping/log.md`. If the grocery shop is unknown, ask once: "Where do you usually buy groceries?"
+2. **Find the best buy for every item.** Never take the first product a search shows. For each item:
+   - **Every pack size.** Search the shop for the item in several ways: the item alone, with other sizes ("coffee beans 1 kg", "coffee beans 500 g"), and as a multipack. Compare the **price per kilo, litre or piece**, which shops in the EU must show next to the price. Pick the cheapest per unit that fits what is needed and keeps: a 1 kg bag of coffee beans, yes; 2 kg of fresh spinach for one person, no.
+   - **The shop's deals this week.** Look at the shop's offers page or leaflet for the item: price cuts, multi-buy ("2 for 1", "3 for 2"), member or app prices for a card the user has, and coupons. A deal counts only if it is valid now and the user can use it.
+   - **Their brand first.** Start with the brand they usually buy. If the shop's own brand or another brand is clearly cheaper per unit, show it as an alternative with the saving; never swap a brand silently, and never swap where they said they care ("only this coffee").
+   - **Say what you couldn't see.** If a size, a price or the offers page couldn't be read, say so next to the item. Call something "the best price" only after comparing the sizes and the week's deals.
+3. **Fill the basket.** Write `shopping/basket.md`: per item the pick (brand, size), how many, the unit price, the price, the deal used, and a link to the product. Add the total, the delivery or pickup fee, the minimum order, and what the deals saved.
+4. **Show it in one message,** as a short table, with the total on top and the two or three biggest savings named: "Coffee: the 1 kg bag is €3.20 cheaper per kilo than two 500 g bags, and this week it's 20% off." If a second shop the user uses would be clearly cheaper for the whole basket (after delivery), say so in one line.
+5. **Buy only with a yes.** Ask: "Shall I order this basket?" The yes covers this basket, this shop and this total; any change asks again.
+   - At a shop with an agent (from `find_shops`): request quotes for the basket and reserve after the yes, as in "How to buy" (rule 1).
+   - At a shop without one, you can't fill its cart: send the basket with a link per item, in the order of the shop's aisles, so the user adds them in a few taps, and say so plainly beforehand. Never imply the order is placed.
+6. **Log it.** One line in `shopping/log.md` per order: date, shop, number of items, total, what was saved. Keep the basket until the user says it's done; then tick the list.
+
+A routine list (the weekly shop) can be kept and reused: ask before each week, and update amounts from what they say they still have.
 
 ## Setup interview
 
@@ -216,6 +238,7 @@ When the user turns this skill on, ask these, a few at a time, and skip any whos
 
 Ask the rest later, one or two at a time, when they first matter:
 
+- Where do you buy groceries? The supermarkets you use, and whether you order for delivery or pickup, or shop in person. (`shopping/profile.md`; when: the first time groceries or a shopping list come up) Why: So a list gets the best prices at the shops you actually use.
 - Want to link a shop account, so I can see your points, orders and member prices? You sign in on the shop's own page; I never see your password. (`shopping/profile.md`; when: the first purchase at a shop where they have an account)
 
 When asked about this skill, explain it in three short sentences:

@@ -1,5 +1,14 @@
 [
   {
+    "date": "2027-01-01",
+    "what": [
+      "Asks like a real coach at the start: your goal and why, your body basics, a normal day, food, sleep, stress and your home.",
+      "Food plans are now a full week: a table of every meal, a recipe for each dish, and amounts for the people you cook for.",
+      "Ends every food plan with a shopping list, added up for the week and grouped like a supermarket.",
+      "Hands the list to Shopping on your yes, with the items only: never your goal or health details."
+    ]
+  },
+  {
     "date": "2026-12-24",
     "what": [
       "Asks its first setup questions one by one, each with why it asks."
