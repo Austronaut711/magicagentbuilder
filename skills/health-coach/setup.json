@@ -1,42 +1,73 @@
 {
   "explain": {
     "does": "I help you eat, move and sleep better toward your goal, with plans, quick logging and a weekly look at the trend.",
-    "needs": "Your goal, where you stand, anything I must take into account, and how you'd like to log.",
+    "needs": "Your goal, a few basics about your body and your normal day, what you eat and like, anything I must take into account, and how you'd like to log.",
     "alone": "I plan and track by myself. I never replace your doctor, and your health details never go to shops."
   },
   "start": [
     {
       "key": "health.goal",
-      "ask": "What's your goal? Feeling fitter, eating better, sleeping more, or losing or gaining weight.",
+      "ask": "What do you want to reach with your health, and why does it matter to you? A date too, if you have one.",
       "save": "health/profile.md",
       "why": "So everything works toward it."
     },
     {
-      "key": "health.now",
-      "ask": "Where do you stand now? Roughly how you eat, move and sleep.",
+      "key": "health.yes",
+      "ask": "To coach you I keep your health details in a separate health folder that only this skill reads. It never goes to shops or other people, and you can delete it any time. OK?",
       "save": "health/profile.md",
-      "why": "So the plan starts realistically."
+      "why": "Nothing about your health is kept without your yes."
+    },
+    {
+      "key": "health.body",
+      "ask": "A few basics for the estimates: your age, height and weight, and whether I should estimate as a man or a woman. Skip any you'd rather not say.",
+      "save": "health/profile.md",
+      "why": "So calorie and activity numbers fit you."
+    },
+    {
+      "key": "health.day",
+      "ask": "What does a normal day look like? When you get up and go to bed, when and what you eat and drink, and how you move.",
+      "save": "health/profile.md",
+      "why": "So the plan starts from your real day."
+    },
+    {
+      "key": "health.food",
+      "ask": "What do you like to eat and what not? Any allergies or intolerances, a diet you follow, and how much time you have to cook?",
+      "save": "health/profile.md",
+      "why": "So every meal is one you'll actually eat."
     },
     {
       "key": "health.care",
-      "ask": "Anything I must take into account, like a condition, allergies or medication your doctor knows about?",
+      "ask": "Anything I must take into account, like a condition or medication your doctor knows about?",
       "save": "health/profile.md",
       "why": "So nothing I suggest goes against it."
+    },
+    {
+      "key": "health.habits",
+      "ask": "How are sleep and stress for you right now? And alcohol or smoking, if either is part of your week?",
+      "save": "health/profile.md",
+      "why": "They often move energy and weight more than food does."
+    },
+    {
+      "key": "health.home",
+      "ask": "Who do you cook for, where do you buy your food, and roughly what do you spend on food a week?",
+      "save": "health/profile.md",
+      "why": "So portions, recipes and the shopping list fit your home and budget."
     },
     {
       "key": "health.log",
       "ask": "How would you like to log? A quick word after meals, a photo, or a weekly check-in.",
       "save": "health/profile.md",
       "why": "So logging takes seconds."
-    },
-    {
-      "key": "health.offers",
-      "ask": "Would you like offers that fit your goal, like healthy food, a gym membership or a device? Which kinds?",
-      "save": "health/profile.md",
-      "why": "So you only hear about what helps. Shops never learn why."
     }
   ],
   "later": [
+    {
+      "key": "health.offers",
+      "ask": "Would you like offers that fit your goal, like healthy food, a gym membership or a device? Which kinds?",
+      "when": "after the first week",
+      "save": "health/profile.md",
+      "why": "So you only hear about what helps. Shops never learn why."
+    },
     {
       "key": "health.devices",
       "ask": "Do you use a watch, scale or app I should read from?",

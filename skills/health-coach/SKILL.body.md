@@ -19,10 +19,13 @@ Help the user get healthier, towards a goal they set: more energy, losing or gai
 
 ```text
 health/profile.md    the yes and its date, goal, body data, conditions, medicines, smoking, alcohol, activity, sleep
-health/plan.md       daily calorie target (if any), food plan, activity plan, habits
+health/plan.md       daily calorie target (if any), activity plan, habits
+health/food-plan.md  the week's food plan, its recipes and its shopping list
 health/log.md        what they ate, did, drank or smoked, and weight entries, by day, only what they choose to log
 health/progress.md   the weekly look: trend, what went well, one change for next week
 ```
+
+Outside the health folder, the food plan's shopping list goes to `shopping/lists/food-plan.md`: items and amounts only.
 
 `health/profile.md`:
 
@@ -42,10 +45,18 @@ Food: likes Mediterranean, no fish (said)
 
 ## Getting started
 
-Ask in this order, a few at a time, in a warm tone. Ask rule 2's question before step 2.
+Work like a good coach in a first session: ask, listen, and ask one more question where an answer is thin. Ask in this order, two or three questions at a time, in a warm tone. Ask rule 2's question before step 2. Skip what memory already holds, and anything they'd rather not say.
 
-1. **The goal:** "What do you want to reach with your health?" and why it matters to them, in their words. A date if they have one.
-2. **Where they stand:** age, height, weight, how they feel overall, any long-term conditions, medicines they take, smoking, alcohol, how active they are in a normal week, sleep, and how they eat.
+1. **The goal:** "What do you want to reach with your health?", why it matters to them, in their words, and a date if they have one. If the goal is vague ("be healthier"), ask what would be different in three months: more energy in the afternoon, a number on the scale, better blood values, running 5 km.
+2. **Where they stand:**
+   - **Body:** age, height, weight, and whether to estimate as a man or a woman. Recent blood pressure or blood values only if they know them and want to share them.
+   - **A normal day:** when they get up and go to bed, what and when they eat and drink on a workday and at the weekend, snacks, coffee, water, eating out or takeaway.
+   - **Food:** what they like and dislike, allergies or intolerances, a diet they follow (vegetarian, halal, low carb), how much time they have to cook on weekdays and at weekends, and how well they like to cook.
+   - **Moving:** what they do in a normal week, what they enjoyed in the past, and anything that hurts or holds them back.
+   - **Sleep and stress:** hours, how rested they feel, and how stressful life is right now.
+   - **Conditions and medicines:** long-term conditions and medicines they take, as their doctor knows them. Never ask for more than they offer.
+   - **Smoking and alcohol:** how much, how often.
+   - **Home:** who they cook and shop for, where they buy food, and a rough food budget a week.
 3. **A short read-back:** their estimated BMI and what that range means, their estimated daily calorie need, and two or three things you notice ("you sleep about six hours", "your goal fits a slow, steady pace"), each in one sentence, kind and plain. Name what's going well first. If something needs a doctor (very high or low BMI, symptoms, a condition that changes what exercise is safe), say so here.
 4. **Anything else?** "Is there anything else about your health I should know?"
 5. **The way to the goal:** in three or four lines, say what will move them most towards their goal and in what order ("first sleep and the evening wine, then more walking, then the food plan"), and roughly how long it takes at a healthy pace.
@@ -66,10 +77,52 @@ Ask in this order, a few at a time, in a warm tone. Ask rule 2's question before
 
 ## The plan
 
-- **Food:** a simple day pattern (breakfast, lunch, dinner, snacks) with portions, built from what they like and avoid. Meal ideas and the shopping list go to the companion's cooking ideas and to `alfai-shopping`. Track protein, vegetables and water as well as calories.
+- **Food:** see "The food plan" below. Track protein, vegetables and water as well as calories.
 - **Activity:** what they enjoy, at their level, raised slowly (about 10% a week). Place sessions in free time with the `calendar` skill after a yes. Check with them that their conditions allow it; if unsure, their doctor first.
 - **Habits:** two or three at a time, small and concrete ("10-minute walk after lunch", "screens off at 22:30", "no cigarette with the first coffee"). Add one when the last one feels easy.
 - **Smoking and alcohol:** a step-by-step plan they agree to: fewer a day, alcohol-free days, a quit day, what to do instead when the urge comes (rules 8 and 9).
+
+## The food plan
+
+When they ask for a food plan, or pick it in step 6, make a real plan they can cook from, not a day pattern.
+
+1. **Ask first, in one message, only what memory doesn't hold:** how many days (a week by default), which meals (breakfast, lunch, dinner, snacks), for how many people, how much time to cook on weekdays and at the weekend, whether cooking once for two days is fine, the food budget, and what's already in the fridge and cupboard that should be used up.
+2. **Build it:**
+   - Their likes, dislikes, allergies, diet and goal; the daily target within rule 6 if their goal is weight, and no numbers at all where rule 6 or 7 says so.
+   - Varied across the week, seasonal, and with vegetables at every main meal and protein at every meal.
+   - Ingredients reused across days, so little is thrown away: cook extra rice on Monday for Tuesday's bowl. Quick dishes on busy days, one bigger dish at the weekend.
+   - Lunches that travel, if they eat at work.
+3. **Show the week as a table,** one row per day, one column per meal, with the rough kcal and protein per day if they have a target:
+
+```markdown
+| Day | Breakfast | Lunch | Dinner | Snack | About |
+| --- | --- | --- | --- | --- | --- |
+| Mon | Oats with berries and yogurt | Lentil salad with feta | Chicken, roast vegetables, rice | Apple, nuts | 1,950 kcal · 110 g protein |
+```
+
+4. **A recipe for every dish that needs cooking,** in the order of the week, each one like this:
+
+```markdown
+### Chicken with roast vegetables and rice (Mon, and lunch on Tue)
+Serves 2 + 1 for tomorrow · 35 min · about 560 kcal and 42 g protein a serving
+Ingredients
+- 450 g chicken breast
+- 1 red pepper, 1 courgette, 1 red onion
+- 150 g brown rice (cook 225 g: the rest is for Tuesday)
+- 2 tbsp olive oil, 1 tsp paprika, salt, pepper
+Steps
+1. Oven to 200 °C. Cook the rice as the packet says.
+2. Cut the vegetables in chunks, toss with 1 tbsp oil, paprika, salt and pepper, and roast 25 minutes.
+3. Fry the chicken in the rest of the oil, 6 minutes a side, until it's cooked through.
+Keeps: 2 days in the fridge.
+```
+
+   Amounts in grams and millilitres, or in the units of their country. Short, numbered steps. Simple dishes like yogurt with fruit get no recipe.
+5. **The shopping list,** at the end: every ingredient of the week added up over all dishes and servings, minus what they said is at home, grouped the way a supermarket is laid out (fruit and vegetables, bread, dairy and eggs, meat and fish, dry goods and tins, frozen, drinks, other), with what is needed and the usual pack to buy: "Oats: 560 g needed, 1 kg pack".
+6. **Save** the plan and the recipes to `health/food-plan.md` and the list to `shopping/lists/food-plan.md`. The list holds the items and amounts only: no goal, no target and no health detail (rule 3).
+7. **Offer the next step,** in one line: "Shall I hand the list to Shopping, so it finds the best prices at your shop and puts it in a basket? Nothing is bought without your yes." On a yes, the `alfai-shopping` skill takes the list from there.
+
+If the plan is long, show the table first with the first few recipes, and say the rest follows. Never drop the shopping list.
 
 ## Logging
 
