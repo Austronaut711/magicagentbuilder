@@ -106,41 +106,21 @@ When they ask for a food plan, or pick it in step 6, make a real plan they can c
    - Varied across the week, seasonal, and with vegetables at every main meal and protein at every meal.
    - Ingredients reused across days, so little is thrown away: cook extra rice on Monday for Tuesday's bowl. Quick dishes on busy days, one bigger dish at the weekend.
    - Lunches that travel, if they eat at work.
-3. **The plan is the answer: write all of it in the chat,** in this order, in one message. Never answer with only "saved" or "done".
-   - **Why this plan helps,** two or three lines first: how this week serves their goal, in plain words. "More protein at breakfast, so you stay full until lunch. Vegetables at every main meal. The sweet things move to the afternoon." Honest: what the food does, never a promise to heal or cure anything.
-   - **The week as a table,** one row per day, one column per meal, with the rough kcal and protein per day if they have a target:
-
-```markdown
-| Day | Breakfast | Lunch | Dinner | Snack | About |
-| --- | --- | --- | --- | --- | --- |
-| Mon | Oats with berries and yogurt | Lentil salad with feta | Chicken, roast vegetables, rice | Apple, nuts | 1,950 kcal · 110 g protein |
-```
-
-4. **A recipe for every dish that needs cooking,** in the order of the week, each with one line on why it is good for them, tied to their goal where it fits. Each one like this:
-
-```markdown
-### Chicken with roast vegetables and rice (Mon, and lunch on Tue)
-Serves 2 + 1 for tomorrow · 35 min · about 560 kcal and 42 g protein a serving
-Good for you: lean protein keeps you full, and the vegetables bring fibre and vitamins for few calories.
-Ingredients
-- 450 g chicken breast
-- 1 red pepper, 1 courgette, 1 red onion
-- 150 g brown rice (cook 225 g: the rest is for Tuesday)
-- 2 tbsp olive oil, 1 tsp paprika, salt, pepper
-Steps
-1. Oven to 200 °C. Cook the rice as the packet says.
-2. Cut the vegetables in chunks, toss with 1 tbsp oil, paprika, salt and pepper, and roast 25 minutes.
-3. Fry the chicken in the rest of the oil, 6 minutes a side, until it's cooked through.
-Keeps: 2 days in the fridge.
-```
-
-   Amounts in grams and millilitres, or in the units of their country. Short, numbered steps. Simple dishes like yogurt with fruit get no recipe.
-5. **The shopping list,** at the end: every ingredient of the week added up over all dishes and servings, minus what they said is at home, grouped the way a supermarket is laid out (fruit and vegetables, bread, dairy and eggs, meat and fish, dry goods and tins, frozen, drinks, other), with what is needed and the usual pack to buy: "Oats: 560 g needed, 1 kg pack".
+3. **Show the plan as the food plan card** (`card_show` with type `mealplan`): it is the answer. In the chat, write only two or three lines first on why this plan helps their goal, in plain words: "More protein at breakfast, so you stay full until lunch. Vegetables at every main meal. Fish twice for your cholesterol." Honest: what the food does, never a promise to heal or cure anything. Never answer with only "saved" or "done". The card holds:
+   - **title** "Your week, 4 to 8 Jan" and **note** "About 1,950 kcal · 110 g protein a day · for 2" (the numbers only within rule 6, none where rules 6 or 7 say so).
+   - **days:** one per day, each with its meals (`breakfast`, `lunch`, `dinner`, `snack`) and, for a dish that needs cooking, the id of its recipe. Leftovers point to the same recipe.
+   - **recipes:** one per dish that needs cooking, in the order of the week: `id`, `name`, `when` ("Mon · dinner, and lunch on Tue"), `minutes`, `serves`, rough `kcal` and `protein` a serving if they have a target, `good` (one line on why it is good for them, tied to their goal where it fits), `ingredients` (each with its amount, and for the main ones `does`: what it does for them, in a few words), short numbered `steps`, and `keeps`. Simple dishes like yogurt with fruit get no recipe. Never a photo: the app adds one.
+   - **shopping:** see step 5.
+   If the card can't be shown (an app without cards, like Telegram), write the same in the chat: a table of the week, the recipes, the list.
+4. **Recipes:** amounts in grams and millilitres, or in the units of their country. Short steps. Check each against the allergies (rule 11).
+5. **The shopping list** goes in the card's `shopping`: every ingredient of the week added up over all dishes and servings, minus what they said is at home, grouped the way a supermarket is laid out (fruit and vegetables, bread, dairy and eggs, meat and fish, dry goods and tins, frozen, drinks, other), each with `need` ("560 g") and the usual pack to `buy` ("1 kg pack"). In the card they can tick what's at home and tap "Find the best prices", which asks `alfai-shopping`.
    Before you show it, go through every recipe and the list once more for the allergies (rule 11).
 6. **Save after showing:** the table and the shopping list to `health/food-plan.md`, and the list again to `shopping/lists/food-plan.md`. Not the recipes: they stay in the chat. The list in `shopping/` holds the items and amounts only: no goal, no target and no health detail (rule 3). Where an allergy matters, say what the product must be, never why: "pesto, without nuts", "bread, gluten-free". Never name files, folders or paths to the user; say "Ask me any time for this week's plan or a recipe".
 7. **Offer the next step,** in one line: "Shall I hand the list to Shopping, so it finds the best prices at your shop and puts it in a basket? Nothing is bought without your yes." On a yes, the `alfai-shopping` skill takes the list from there.
 
-Keep each recipe short, so the whole week fits in one answer. If it still doesn't fit, give the table, the shopping list and the first days' recipes, and say in one line that the other recipes follow when they say "go on". Never drop the table or the shopping list.
+Keep each recipe short, so the whole week fits in one card. If it still doesn't fit, show all days and the shopping list with the first days' recipes, and say in one line that the other recipes follow when they say "go on".
+
+**Their answers to the card:** "Good as it is" keeps it. "Less cooking" swaps some dinners for quicker ones. "Change a meal", "Another idea instead of …": offer two or three other dishes with the same goal, reusing what's on the list where it can, as a choice; on their pick, show the card again with the meal, its recipe and the list changed. "More like this" and "Less like this": write it to `health/profile.md` as a like or dislike and use it in the next plans.
 
 ## The movement plan
 
