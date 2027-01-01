@@ -1,0 +1,65 @@
+{
+  "explain": {
+    "does": "I learn what you love and help you live it: picks that fit your taste, news about what you follow, and plans like tickets, a weekend trip or a tasting.",
+    "needs": "What you're into, as broad as you like, then a few short rounds: what you do or follow, how far you'd go, roughly what it's worth to you, how you get things, who with, how often, and which apps to learn from. Skip anything.",
+    "alone": "I look, pick and remind by myself. I buy, book or share nothing without your yes."
+  },
+  "intro": "I can help you a lot with what you love: books, films, music, your team, food, the outdoors and more. I find picks that fit you, tell you when something comes up, and plan it with you. Want me to explain more first, or shall we start?",
+  "start": [
+    {
+      "key": "passions.what",
+      "ask": "What are you into? Name as many as you like, broad is fine: history, wine, jazz, the NBA, photography, tech, anything.",
+      "save": "passions/profile.md",
+      "why": "So I follow everything you love, and start bringing ideas right away."
+    },
+    {
+      "key": "passions.favourites",
+      "ask": "Want to be more specific for any of them, like a team, an artist or a wine region? The more specific, the better I can find things and plan for you. We can also do it later.",
+      "save": "passions/profile.md",
+      "why": "So my picks get sharper. Broad is fine to start."
+    },
+    {
+      "key": "passions.do",
+      "ask": "Which of these do you do yourself, and which do you follow? Like taking photos or going to exhibitions, or both.",
+      "save": "passions/profile.md",
+      "why": "So I plan things to do for some, and bring news and events for others."
+    },
+    {
+      "key": "passions.reach",
+      "ask": "How far would you go for each kind of outing, like games, concerts or exhibitions? Near home, a few hours away, or anywhere for real favourites?",
+      "save": "passions/profile.md",
+      "why": "So I tell you about a game or a concert only if you'd go."
+    },
+    {
+      "key": "passions.budget",
+      "ask": "Roughly what is each worth to you, like a ticket for a game or a concert, or a good bottle? Rough is fine.",
+      "save": "passions/profile.md",
+      "why": "So ideas and plans stay in your budget."
+    },
+    {
+      "key": "passions.get",
+      "ask": "How do you get things: buy, stream or borrow? Which services and shops do you already use?",
+      "save": "passions/profile.md",
+      "why": "So links and offers go where you'd actually get it."
+    },
+    {
+      "key": "passions.with",
+      "ask": "Who do you go with: alone, a partner, friends or a club?",
+      "save": "passions/profile.md",
+      "why": "So I plan for the right number of people, and know when a Hive fits."
+    },
+    {
+      "key": "passions.often",
+      "ask": "How often should I bring ideas: daily, weekly, or only for real favourites? And which may send you an alert?",
+      "save": "passions/profile.md",
+      "why": "So it feels like a friend, not a feed."
+    },
+    {
+      "key": "passions.sources",
+      "ask": "May I learn your taste from apps you use, like Spotify, Apple Music or YouTube? Only what you connect.",
+      "save": "passions/profile.md",
+      "why": "So I know your taste without asking so much."
+    }
+  ],
+  "later": []
+}

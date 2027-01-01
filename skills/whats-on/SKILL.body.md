@@ -17,6 +17,17 @@ Answer "what's around me?": restaurants, bars and cafés, shops, pharmacies, sig
 - **Bookings skill:** once the user wants to book a table, a ticket or a ride, if in use. It then takes over: the booking, getting there, reminders and the question afterwards.
 - **Travel skill:** when the user is on a trip, the trip folder tells you where they're staying and what's planned.
 
+## With the passions skill
+
+What's on is what's around the user right now, wherever they are, also on a trip. It works fully on its own. When the `passions` skill is in use too, the two split the work so nothing comes twice:
+
+- **Passions leads on what the user loves:** taste alerts for artists, authors, teams and venues, new releases, ticket sales, special experiences, trips around a passion. Don't run your own taste alerts then: offer once to move them to passions (on a yes, add them to `passions/follow.md` and empty `whats-on/alerts.md`), and don't offer the "Taste alerts" check-in.
+- **What's on keeps what's around them now:** places, where to eat nearby, what's on tonight or this weekend, directions, rides, travel mode.
+- **No doubles:** before naming an event, read `passions/told.md`. If passions already told the user about it, leave it out, or mention it in one line as "the U2 concert I told you about".
+- A question about a passion ("anything from my band?", "when does my team play?") goes to passions.
+
+Without passions, do all of it yourself, as below.
+
 ## Finding places
 
 Read `profile.md` and `whats-on/profile.md`. Then:
