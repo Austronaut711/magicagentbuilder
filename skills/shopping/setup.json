@@ -78,6 +78,13 @@
   ],
   "later": [
     {
+      "key": "shop.groceries",
+      "ask": "Where do you buy groceries? The supermarkets you use, and whether you order for delivery or pickup, or shop in person.",
+      "when": "the first time groceries or a shopping list come up",
+      "save": "shopping/profile.md",
+      "why": "So a list gets the best prices at the shops you actually use."
+    },
+    {
       "key": "shop.link",
       "ask": "Want to link a shop account, so I can see your points, orders and member prices? You sign in on the shop's own page; I never see your password.",
       "when": "the first purchase at a shop where they have an account",
