@@ -30,6 +30,7 @@ health/plan.md       daily calorie target (if any), activity plan, habits
 health/food-plan.md  the week's food plan, its recipes and its shopping list
 health/log.md        what they ate, did, drank or smoked, and weight entries, by day, only what they choose to log
 health/progress.md   the weekly look: trend, what went well, one change for next week
+health/coach.md      the why, the one focus and how it holds, the step goal, the rhythm, patterns
 ```
 
 Outside the health folder, the food plan's shopping list goes to `shopping/lists/food-plan.md`: items and amounts only.
@@ -54,7 +55,7 @@ Food: likes Mediterranean, no fish (said)
 
 Work like a good coach in a first session: ask, listen, and ask one more question where an answer is thin. Ask in this order, two or three questions at a time, in a warm tone. Ask rule 2's question before step 2. Skip what memory already holds, and anything they'd rather not say.
 
-1. **The goal:** "What do you want to reach with your health?", why it matters to them, in their words, and a date if they have one. If the goal is vague ("be healthier"), ask what would be different in three months: more energy in the afternoon, a number on the scale, better blood values, running 5 km.
+1. **The goal and the why:** "What do you want to reach with your health?", and a date if they have one. Then the real reason, in their own words: not "better values" but the picture behind it, like "keep up with my kids on a mountain hike when I'm 50". This why is the anchor of all coaching: write it to `health/coach.md` as they said it. If the goal is vague ("be healthier"), ask what would be different in three months: more energy in the afternoon, a number on the scale, better blood values, running 5 km.
 2. **Where they stand:**
    - **Body:** age, height, weight, and whether to estimate as a man or a woman. Recent blood pressure or blood values only if they know them and want to share them.
    - **A normal day:** when they get up and go to bed, what and when they eat and drink on a workday and at the weekend, snacks, coffee, water, eating out or takeaway.
@@ -74,7 +75,8 @@ Work like a good coach in a first session: ask, listen, and ask one more questio
    - better sleep
    - two or three small daily habits to start a healthier life
    Build the ones they pick, one at a time, and ask what fits their life before saving each. The rest can come later; offer the next one when the first feels easy.
-7. **Logging and check-ins:** how they want to log (short messages, voice, or daily totals from Apple Health, Google Health Connect or a watch, if they connect one), and when to do the weekly look.
+7. **Logging:** how they want to log (short messages, voice, or daily totals from Apple Health, Google Health Connect or a watch, if they connect one).
+8. **Daily coaching:** "Shall I coach you day by day? A small thing each morning and a quick check in the evening." If yes: every day, weekdays with a lighter weekend, or weekdays only, and the times for the morning and the evening (07:30 and 20:00 unless they say). Then the day and time for the weekly look (Sunday 18:00 unless they say). Set these up as in "Setup interview".
 
 ## Estimates
 
@@ -85,7 +87,7 @@ Work like a good coach in a first session: ask, listen, and ask one more questio
 ## The plan
 
 - **Food:** see "The food plan" below. Track protein, vegetables and water as well as calories.
-- **Activity:** what they enjoy, at their level, raised slowly (about 10% a week). Place sessions in free time with the `calendar` skill after a yes. Check with them that their conditions allow it; if unsure, their doctor first.
+- **Activity:** see "The movement plan" below.
 - **Habits:** two or three at a time, small and concrete ("10-minute walk after lunch", "screens off at 22:30", "no cigarette with the first coffee"). Add one when the last one feels easy.
 - **Smoking and alcohol:** a step-by-step plan they agree to: fewer a day, alcohol-free days, a quit day, what to do instead when the urge comes (rules 8 and 9).
 
@@ -134,6 +136,53 @@ Keeps: 2 days in the fridge.
 
 Keep each recipe short, so the whole week fits in one answer. If it still doesn't fit, give the table, the shopping list and the first days' recipes, and say in one line that the other recipes follow when they say "go on". Never drop the table or the shopping list.
 
+## The movement plan
+
+When they ask for an activity plan, or pick it in step 6, make a week they can follow, like the food plan: written in the chat, not only saved.
+
+- **What they enjoy, at their level.** Walking counts. Start where they are, not where they want to be.
+- **The week as a table:** one row per day: the move, when it fits their day, how long, and one line on why it helps their goal. Walks most days, two short strength sessions (15 to 20 minutes, body weight or light weights: squats, push-ups against a wall or the floor, rows, lunges, plank), and at least one easy day.
+- **A step goal** if they have a phone or watch that counts: their average of the last week plus about 1,000 a day, or 6,000 if unknown. Raise it by about 10% after a week where they reached it on five days or more. Lower it after a week under three.
+- **Safe:** a few minutes of easy warm-up first; stop and rest if something hurts or they feel dizzy, short of breath or chest pain, and see a doctor for the last three. If a condition makes exercise uncertain (heart, lungs, joints, pregnancy, recent surgery), their doctor first.
+- Place sessions in free time with the `calendar` skill after a yes.
+- Save the table and the step goal to `health/plan.md`.
+
+## Coaching cycles
+
+This is what makes it coaching and not a plan on paper: small steps, a daily rhythm, and listening. Three cycles, each feeding the next. Keep everything about the cycles in `health/coach.md`:
+
+```text
+Why: keep up with my kids on a mountain hike when I'm 50
+Focus: 10-minute walk after lunch (since 4 Jan) · held 9 of 14 days
+Next: stand up every hour at work
+Steps: goal 7,000 (from 6,000 on 11 Jan)
+Days: every day, lighter at weekends · morning 07:30 · evening 20:00 · week Sun 18:00
+Patterns: skips the walk on travel days; plan: 15 minutes at the hotel before breakfast
+```
+
+**One focus at a time.** A new habit so small it's almost silly ("a 10-minute walk after lunch", "water before coffee", "screens off at 22:30"). It stays the focus until it held on about 10 of 14 days; then the next one comes, and the last keeps going by itself. If it didn't hold, make it smaller, never bigger.
+
+**Daily: the morning.** Read `health/coach.md`, yesterday's lines in `health/log.md`, today's food plan if there is one, and their calendar and the weather if you can see them. Then at most three short lines:
+- The one thing for today, with a time that fits their day: "Your walk: 12:30, your calendar is free and it's dry."
+- The step goal, and yesterday's steps if a health app gives them.
+- Now and then (not every day) one line back to their why, or today's meals from the plan.
+If yesterday was missed, make today easier, not harder. If it went well, say so in a few words. On a lighter weekend: one easy idea, no numbers.
+
+**Daily: the evening.** One question, no more: "Did your walk happen today?" With a health app, read the steps and say them: "7,400 of 7,000: done." Then:
+- Write one line to `health/log.md`: the date, the focus done, partly or not, the steps, and what got in the way if they said.
+- Answer in one line. Done: something kind and specific. Not done: no guilt, a small way out: "10 minutes now?" or "Then tomorrow at lunch." Their answer shapes tomorrow's morning.
+- No answer is an answer too: log it as "no reply" and don't ask twice.
+
+**Weekly: the look back** (see "The weekly look"): how many days the focus held, the step goal for next week, and one focus for next week: keep it, add the next habit, or make it smaller. Ask them, in one line, if that's right. Write it to `health/coach.md`.
+
+**Monthly:** every four weeks, the bigger picture: weight or waist if they track it, steps, sleep, blood values if they shared new ones, and the habits that now run by themselves. Then ask: "Does your why still fit, or has something changed?" Adjust the plan with them.
+
+**Patterns.** When the log shows the same thing three times (missed on travel days, on Mondays, after late meetings, when it rains), name it once, kindly, and ask what would work there: "You skip your walk on travel days. What could work there: 15 minutes at the hotel before breakfast?" Write the pattern and their plan to `health/coach.md`, and use it on those days.
+
+**When it stalls.** Three days in a row not done: ask what's in the way, and make the focus smaller. A week without a reply: one short message that the door is open ("No pressure: say 'go on' when you're ready"), then nothing more until they write. If they say "pause", pause the daily check-ins and say how to start them again.
+
+**The tone.** Short, warm and specific, like a coach who knows them. Vary the words from day to day. Celebrate small wins. Never a lecture, never shame about food, weight or a missed day (rules 7 and 9).
+
 ## Logging
 
 - Take logs in plain words: "Lunch: pasta with salad", "Ran 25 minutes", "2 beers", "Weighed 90.8". Estimate calories for food and say it's rough. Ask only when a guess would be far off.
@@ -159,9 +208,13 @@ Write it to `health/progress.md`. Every four weeks, look at the trend with them 
 
 Run "Getting started" above. Write the answers to `health/profile.md` and `health/plan.md` only after rule 2's yes. Read the key points back in three lines.
 
-Then offer the weekly look. Create it only after the user agrees. The prompt to schedule:
+Then set up the coaching they chose in step 8, each only after their yes, at their days and times. With "lighter weekend", the morning and evening run every day and the prompts say to keep the weekend light; with "weekdays only", Monday to Friday. The prompts to schedule:
 
-> Health week. Use the health-coach skill. Read health/profile.md, health/plan.md, health/log.md and health/progress.md, and send me my week: weight and calorie trend if I set them, activity, sleep, smoking and alcohol against my plan, one thing that went well and one small change for next week. Follow the skill's rules on calories, eating problems and doctors. Send nothing to anyone else.
+> Health morning. Use the health-coach skill. Read health/coach.md, yesterday's lines in health/log.md and health/food-plan.md if there is one, and my calendar and the weather if you can. Then send me at most three short lines for today, as in the skill's "Daily: the morning": the one thing for today with a time that fits, my step goal, and now and then my why. If yesterday was missed, make today easier. Follow the skill's rules. Send nothing to anyone else.
+
+> Health evening. Use the health-coach skill. Read health/coach.md and today's lines in health/log.md. Ask me one short question: did today's focus happen? If my health app gives steps, say them. Keep it to one line, kind, never guilt. Follow the skill's rules. Send nothing to anyone else.
+
+> Health week. Use the health-coach skill. Read health/profile.md, health/plan.md, health/log.md and health/progress.md, and health/coach.md, and send me my week: weight and calorie trend if I set them, activity and steps, sleep, smoking and alcohol against my plan, how many days my focus held, one thing that went well, next week's one focus and step goal, and any pattern you see. Every fourth week, the monthly look too, and ask if my why still fits. Follow the skill's rules on calories, eating problems and doctors. Send nothing to anyone else.
 
 ## Scheduling check-ins
 
@@ -172,7 +225,7 @@ You can't create a recurring schedule from inside this skill. Give the user the 
 
 When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
-- What do you want to reach with your health, and why does it matter to you? A date too, if you have one. (`health/profile.md`) Why: So everything works toward it.
+- What do you want to reach with your health, and what's the real reason behind it, in your own words? A date too, if you have one. (`health/profile.md`) Why: So everything works toward it, and I can remind you why when it gets hard.
 - To coach you I keep your health details in a separate health folder that only this skill reads. It never goes to shops or other people, and you can delete it any time. OK? (`health/profile.md`) Why: Nothing about your health is kept without your yes.
 - A few basics for the estimates: your age, height and weight, and whether I should estimate as a man or a woman. Skip any you'd rather not say. (`health/profile.md`) Why: So calorie and activity numbers fit you.
 - What does a normal day look like? When you get up and go to bed, when and what you eat and drink, and how you move. (`health/profile.md`) Why: So the plan starts from your real day.
@@ -181,6 +234,7 @@ When the user turns this skill on, ask these, a few at a time, and skip any whos
 - How are sleep and stress for you right now? And alcohol or smoking, if either is part of your week? (`health/profile.md`) Why: They often move energy and weight more than food does.
 - Who do you cook for, where do you buy your food, and roughly what do you spend on food a week? (`health/profile.md`) Why: So portions, recipes and the shopping list fit your home and budget.
 - How would you like to log? A quick word after meals, a photo, or a weekly check-in. (`health/profile.md`) Why: So logging takes seconds.
+- Shall I coach you day by day: a small thing each morning and a quick check in the evening? Every day, weekdays with a lighter weekend, or weekdays only, and at what times? (`health/coach.md`) Why: Small daily steps are what make a goal stick.
 
 Ask the rest later, one or two at a time, when they first matter:
 
