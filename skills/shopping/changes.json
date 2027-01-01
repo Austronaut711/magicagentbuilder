@@ -4,7 +4,8 @@
     "what": [
       "Shops a list: your own, or one from the Health coach's food plan, and puts the best picks in a basket.",
       "Compares every pack size, the price per kilo and the shop's deals this week, and starts with your usual brand.",
-      "Shows the basket with the total and what the deals saved, and orders only after your yes."
+      "Shows the basket with the total and what the deals saved, and orders only after your yes.",
+      "Always shows the basket in the chat, with the total and the savings."
     ]
   },
   {
