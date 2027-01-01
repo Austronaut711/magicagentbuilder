@@ -37,9 +37,9 @@
     },
     {
       "key": "health.care",
-      "ask": "Anything I must take into account, like a condition or medication your doctor knows about?",
+      "ask": "Anything I must take into account: a condition, medicines, or values that were off at your last check-up, like blood pressure, cholesterol, blood sugar, vitamin D or iron?",
       "save": "health/profile.md",
-      "why": "So nothing I suggest goes against it."
+      "why": "So nothing I suggest goes against it, and I can help improve what was off."
     },
     {
       "key": "health.habits",
@@ -49,9 +49,9 @@
     },
     {
       "key": "health.home",
-      "ask": "Who do you cook for, where do you buy your food, and roughly what do you spend on food a week?",
+      "ask": "Who do you cook for, and does anyone at your table have an allergy or intolerance? Where do you buy your food, and roughly what do you spend on food a week?",
       "save": "health/profile.md",
-      "why": "So portions, recipes and the shopping list fit your home and budget."
+      "why": "So portions, recipes and the shopping list fit your home, your budget and everyone's allergies."
     },
     {
       "key": "health.log",
