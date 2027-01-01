@@ -2,6 +2,16 @@
   {
     "date": "2027-01-01",
     "what": [
+      "Asks about values that were off, like cholesterol or blood sugar, and suggests what helps most: food, movement and sleep first.",
+      "Reminds you when a value is worth checking again, and shows how it changes in the monthly look.",
+      "Suggests supplements only where they're proven, says how solid the evidence is, and offers links to read more.",
+      "Checks every supplement against your medicines and allergies, and says when to ask your doctor first.",
+      "Allergies are a hard rule now: never in a recipe, a list or a supplement, hidden sources included, for everyone at your table."
+    ]
+  },
+  {
+    "date": "2027-01-01",
+    "what": [
       "Coaches you day by day, if you like: one small thing each morning, a short check in the evening, and your answer shapes the next day.",
       "One habit at a time, so small it's easy. It moves on when it holds, and gets smaller when it doesn't.",
       "A movement plan for the week, with a step goal that grows with you.",
