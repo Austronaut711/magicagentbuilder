@@ -7,9 +7,9 @@
   "start": [
     {
       "key": "health.goal",
-      "ask": "What do you want to reach with your health, and why does it matter to you? A date too, if you have one.",
+      "ask": "What do you want to reach with your health, and what's the real reason behind it, in your own words? A date too, if you have one.",
       "save": "health/profile.md",
-      "why": "So everything works toward it."
+      "why": "So everything works toward it, and I can remind you why when it gets hard."
     },
     {
       "key": "health.yes",
@@ -58,6 +58,12 @@
       "ask": "How would you like to log? A quick word after meals, a photo, or a weekly check-in.",
       "save": "health/profile.md",
       "why": "So logging takes seconds."
+    },
+    {
+      "key": "health.coaching",
+      "ask": "Shall I coach you day by day: a small thing each morning and a quick check in the evening? Every day, weekdays with a lighter weekend, or weekdays only, and at what times?",
+      "save": "health/coach.md",
+      "why": "Small daily steps are what make a goal stick."
     }
   ],
   "later": [
