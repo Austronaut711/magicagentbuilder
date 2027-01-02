@@ -18,21 +18,35 @@
       "save": "fitness/profile.md",
       "why": "So I never plan anything that hurts.",
       "safety": true,
-      "label": "Injuries and limits"
+      "label": "Injuries and limits",
+      "also": [
+        "Injuries",
+        "Limits",
+        "Conditions",
+        "Medicines"
+      ]
     },
     {
       "key": "fitness.level",
       "ask": "Where are you now? Just starting, doing sport now and then, training regularly, or training for something specific.",
       "save": "fitness/profile.md",
       "why": "So the plan starts at your level.",
-      "label": "Level"
+      "label": "Level",
+      "also": [
+        "Experience"
+      ]
     },
     {
       "key": "fitness.days",
       "ask": "How many days a week can you train, and when?",
       "save": "fitness/profile.md",
       "why": "So sessions fit your week and calendar.",
-      "label": "Time"
+      "label": "Time",
+      "also": [
+        "Days",
+        "Schedule",
+        "Training days"
+      ]
     },
     {
       "key": "fitness.now",
@@ -48,14 +62,22 @@
       "ask": "What equipment or gym do you have access to?",
       "when": "the first plan",
       "save": "fitness/profile.md",
-      "label": "Kit"
+      "label": "Kit",
+      "also": [
+        "Equipment",
+        "Gym"
+      ]
     },
     {
       "key": "fitness.food",
       "ask": "Should I help with sports nutrition and check supplements you take?",
       "when": "after the first weeks",
       "save": "fitness/profile.md",
-      "label": "Food"
+      "label": "Food",
+      "also": [
+        "Supplements",
+        "Nutrition"
+      ]
     },
     {
       "key": "fitness.devices",
