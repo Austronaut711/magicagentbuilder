@@ -7,30 +7,35 @@
   "start": [
     {
       "key": "chapter.what",
+      "label": "Next chapter",
       "ask": "What would your next chapter be? Or, if you don't know yet, what would you like to be different?",
       "save": "nextchapter/compass.md",
       "why": "Your own words are the start; there's no wrong answer."
     },
     {
       "key": "chapter.now",
+      "label": "Where I am",
       "ask": "Where are you now, and how do you feel about it? Happy and wanting more, or unhappy and wanting a change?",
       "save": "nextchapter/compass.md",
       "why": "So the steps fit where you really are."
     },
     {
       "key": "chapter.matters",
+      "label": "What matters",
       "ask": "What matters most to you right now? Time, money, security, meaning, people.",
       "save": "nextchapter/compass.md",
       "why": "So the options fit your life."
     },
     {
       "key": "chapter.when",
+      "label": "How soon",
       "ask": "How soon? Something to change quickly, a longer-term plan, or just thinking it through for now?",
       "save": "nextchapter/compass.md",
       "why": "So I go at your pace."
     },
     {
       "key": "chapter.checkins",
+      "label": "Check-ins",
       "ask": "How often would you like me to check in on this?",
       "save": "nextchapter/compass.md",
       "why": "So it stays with you, without pressure."
@@ -39,12 +44,14 @@
   "later": [
     {
       "key": "chapter.skills",
+      "label": "Strengths",
       "ask": "What are you good at, and what have you done so far?",
       "when": "the first options",
       "save": "nextchapter/compass.md"
     },
     {
       "key": "chapter.tried",
+      "label": "Tried",
       "ask": "What have you already tried, and what's holding you back?",
       "when": "the first plan",
       "save": "nextchapter/compass.md"

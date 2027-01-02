@@ -25,13 +25,14 @@ companion/weekly.md        short weekly reviews: wins, what's next, one thing fo
 
 ```markdown
 # Companion
-Morning: yes, 07:30 on weekdays, inside the daily brief
-Evening: Tue and Thu, 21:00, two questions max
-Weekly review: Sunday 18:00
-Rhythm check-ins: as set in memory/routines.md
-Reach-out nudges: yes, at most one a week (people I haven't seen in 6+ weeks)
+Bee name: HeyBee (said)
 Style: direct, a bit of humour, no pep talk (said)
+Check-ins: morning 07:30 on weekdays, inside the daily brief; evening Tue and Thu 21:00, two questions max; weekly review Sunday 18:00; a reach-out nudge at most once a week (said)
+
+Rhythm check-ins: as set in memory/routines.md
 ```
+One line for each answer, starting with its label. When something changes, replace that line; never add a second one. When something isn't known yet, leave its line out: it shows what's still missing. More detail can follow below the labelled lines.
+
 
 `companion/commitments.md`:
 

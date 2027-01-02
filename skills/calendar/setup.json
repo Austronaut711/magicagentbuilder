@@ -7,6 +7,7 @@
   "start": [
     {
       "key": "calendar.source",
+      "label": "Calendar",
       "ask": "Should I connect your calendar, or keep my own for you? (Skip this if one is already connected.)",
       "save": "calendar/profile.md",
       "why": "So I can find free times and spot clashes in your real calendar."
@@ -15,18 +16,21 @@
   "later": [
     {
       "key": "calendar.work-hours",
+      "label": "Work hours",
       "ask": "What are your usual work hours?",
       "when": "the first time you plan a meeting",
       "save": "calendar/profile.md"
     },
     {
       "key": "calendar.keep-free",
+      "label": "Keep free",
       "ask": "Is there time I should always keep free, like lunch or sport?",
       "when": "the first clash or busy week",
       "save": "calendar/profile.md"
     },
     {
       "key": "calendar.lead-time",
+      "label": "Reminders",
       "ask": "How early should I remind you before an appointment?",
       "when": "the first reminder",
       "save": "calendar/profile.md"

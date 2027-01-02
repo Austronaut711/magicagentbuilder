@@ -23,6 +23,13 @@ growth/log.md        check-ins and what changed
 
 ```markdown
 # Goals
+Goal: learn Spanish to B1 by summer 2027; read 12 books in 2027 (said)
+Time: about 3 hours a week, mostly commute days (said)
+How I learn: audio on the commute, a class once a week (said)
+Languages: English, some Spanish (said)
+Budget: up to €40 a month for classes and books (said)
+Check-ins: every two weeks, Sunday (said)
+
 ## Learn Spanish
 Why: a month in Andalusia in 2028 (said)
 Level: A2, can order and chat a little (said, 2026-12)
@@ -34,6 +41,8 @@ By: B1 by summer 2027
 Progress: 0 of 12
 Likes: sci-fi, design, biographies · Not for me: self-help listicles (said)
 ```
+
+One line for each answer, starting with its label. When something changes, replace that line; never add a second one. When something isn't known yet, leave its line out: it shows what's still missing. More detail can follow below the labelled lines.
 
 `growth/library.md`:
 

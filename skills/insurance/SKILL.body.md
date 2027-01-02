@@ -22,6 +22,15 @@ insurance/log.md      quotes compared and changes made, with dates
 
 ```markdown
 # Cover
+Kinds: home contents, car, travel through the card, health, phone; no liability (said)
+Documents: home contents and car shown as PDFs; health kept without details (said)
+Renewals: compare six weeks before, and remind before the notice date (said)
+Covered: me and my partner, the car, the flat (said)
+Offers: yes, checked against my policies first (said)
+Bills: yes, from my mail (said)
+Changes: moving in autumn 2027 (said)
+
+## Policies
 - Home contents: Fidelidade · €18/month · excess €150 · renews 2027-01-01 · notice 30 days · covers bikes at home up to €1,000
 - Car: Allianz, comprehensive · €640/year · excess €300 · renews 2027-06-01 · see mobility/vehicles.md
 - Travel: via the credit card (Visa Gold) · trips up to 60 days · only if the trip is paid with the card (said)
@@ -29,6 +38,8 @@ insurance/log.md      quotes compared and changes made, with dates
 - Health: Médis · renews 2027-03 · (no details kept)
 - Phone: AppleCare · until 2025-10 (see memory/home.md)
 ```
+
+One line for each answer, starting with its label. When something changes, replace that line; never add a second one. When something isn't known yet, leave its line out: it shows what's still missing. More detail can follow below the labelled lines.
 
 ## What it does
 

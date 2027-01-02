@@ -7,18 +7,21 @@
   "start": [
     {
       "key": "bookings.dining",
+      "label": "Going out",
       "ask": "How many of you usually go, and at what time do you like to eat?",
       "save": "bookings/profile.md",
       "why": "So I don't have to ask each time."
     },
     {
       "key": "bookings.places",
+      "label": "Favourite places",
       "ask": "Do you have favourite restaurants or places you book often?",
       "save": "bookings/profile.md",
       "why": "So I can offer them first."
     },
     {
       "key": "bookings.food",
+      "label": "Food and price",
       "ask": "Any cuisines you love, a price level you like, or food you avoid?",
       "save": "bookings/profile.md",
       "why": "So I only suggest places that fit."
@@ -27,6 +30,7 @@
   "later": [
     {
       "key": "you.getting-around",
+      "label": "Getting around",
       "ask": "How do you usually get around: car, public transport, taxi or ride app, bike, or a mix?",
       "when": "the first ride or the first time I work out when to leave",
       "save": "profile.md",
@@ -34,6 +38,7 @@
     },
     {
       "key": "bookings.ride-app",
+      "label": "Ride app",
       "ask": "Which ride app or taxi do you use, if any?",
       "when": "the first ride",
       "only": "they use taxis or ride apps",
@@ -41,30 +46,35 @@
     },
     {
       "key": "bookings.providers",
+      "label": "Regular places",
       "ask": "Who are your regular places for appointments: hairdresser, doctor, dentist, others?",
       "when": "the first appointment",
       "save": "memory/services.md"
     },
     {
       "key": "bookings.rhythm",
+      "label": "On a rhythm",
       "ask": "Anything you book on a rhythm, like a haircut every six weeks?",
       "when": "the first appointment",
       "save": "bookings/profile.md"
     },
     {
       "key": "bookings.times",
+      "label": "Good times",
       "ask": "Which times suit you for appointments?",
       "when": "the first appointment",
       "save": "bookings/profile.md"
     },
     {
       "key": "bookings.home-help",
+      "label": "Help at home",
       "ask": "Anyone who helps at home or with the family, like a cleaner, babysitter or vet?",
       "when": "the first booking of that kind",
       "save": "memory/services.md"
     },
     {
       "key": "bookings.tickets",
+      "label": "Tickets",
       "ask": "For tickets: where do you like to sit, and what do you usually spend?",
       "when": "the first tickets",
       "save": "bookings/profile.md"

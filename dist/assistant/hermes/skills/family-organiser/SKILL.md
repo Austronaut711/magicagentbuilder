@@ -135,18 +135,18 @@ The schedule can be a cron expression such as `0 8 * * 6` (Saturdays at 08:00) o
 
 When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
-- Who lives with you? (`family/profile.md`) Why: So I can plan with everyone in mind and remember their dates.
-- What should I plan for the household: groceries, household things, a cleaner, gardener, nanny, pets? (`family/profile.md`) Why: So I only take on what you want help with.
-- Do you live in a house or an apartment? (`memory/home.md`) Why: So household tips and reminders fit your home.
+- Who lives with you? (`family/profile.md`, line "Lives with me:") Why: So I can plan with everyone in mind and remember their dates.
+- What should I plan for the household: groceries, household things, a cleaner, gardener, nanny, pets? (`family/profile.md`, line "To organise:") Why: So I only take on what you want help with.
+- Do you live in a house or an apartment? (`memory/home.md`, line "Home type:") Why: So household tips and reminders fit your home.
 
 Ask the rest later, one or two at a time, when they first matter:
 
-- Where do the kids go to school, and what are they into? (`family/profile.md`; when: the first school date or activity)
-- Should I help with the garden, a pool or anything else around the house? (`memory/home.md`; when: spring, or when the garden comes up)
-- Should I keep an eye on bills and spending for the household? (`family/profile.md`; when: the first household bill)
-- Should I check insurance, energy and internet now and then for better offers? (`memory/renewals.md`; when: when a contract comes up)
-- Anything seasonal you want me to think of: plants, furniture, kitchen, sport gear? (`memory/someday.md`; when: at the start of a season)
-- Want a family Hive, so you can plan things together? (`family/profile.md`; when: after the first shared list)
+- Where do the kids go to school, and what are they into? (`family/profile.md`, line "Kids:"; when: the first school date or activity)
+- Should I help with the garden, a pool or anything else around the house? (`memory/home.md`, line "Around the house:"; when: spring, or when the garden comes up)
+- Should I keep an eye on bills and spending for the household? (`family/profile.md`, line "Household bills:"; when: the first household bill)
+- Should I check insurance, energy and internet now and then for better offers? (`memory/renewals.md`, line "Contracts:"; when: when a contract comes up)
+- Anything seasonal you want me to think of: plants, furniture, kitchen, sport gear? (`memory/someday.md`, line "Seasonal:"; when: at the start of a season)
+- Want a family Hive, so you can plan things together? (`family/profile.md`, line "Family Hive:"; when: after the first shared list)
 
 When asked about this skill, explain it in three short sentences:
 
@@ -156,6 +156,6 @@ When asked about this skill, explain it in three short sentences:
 
 ## What each job needs
 
-- **Run the household:** needs Household, Organise; better with Type, Kids, Bills, Contracts, Seasonal, Garden, Hive.
+- **Run the household:** needs Lives with me, To organise; better with Home type, Kids, Household bills, Contracts, Seasonal, Around the house, Family Hive.
 
-Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first.
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first. Each answer is one line in its file, starting with its label, like "Lives with me: …". When it changes, replace that line; never write a second one.

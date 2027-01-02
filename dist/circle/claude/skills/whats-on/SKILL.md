@@ -190,15 +190,15 @@ You can't create a recurring schedule from inside this skill. Give the user the 
 
 When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
-- What do you like going to: concerts, theatre, ballet, sport, exhibitions, parties? (`whats-on/profile.md`) Why: So I suggest only things you'd actually go to.
-- What music do you like? Any favourite bands or musicians? (`memory/interests.md`) Why: So I can tell you when an artist you like plays nearby.
-- Any sport or team you follow? (`memory/interests.md`) Why: So I can tell you about the matches you care about.
+- What do you like going to: concerts, theatre, ballet, sport, exhibitions, parties? (`whats-on/profile.md`, line "Goes to:") Why: So I suggest only things you'd actually go to.
+- What music do you like? Any favourite bands or musicians? (`memory/interests.md`, line "Music:") Why: So I can tell you when an artist you like plays nearby.
+- Any sport or team you follow? (`memory/interests.md`, line "Sport:") Why: So I can tell you about the matches you care about.
 
 Ask the rest later, one or two at a time, when they first matter:
 
-- Are you into art or culture? What kind? (`memory/interests.md`; when: the first exhibition or cultural event)
-- How far would you go for a good event? (`whats-on/profile.md`; when: the first event that's further away)
-- How often should I suggest things on my own? (`whats-on/profile.md`; when: after the first few suggestions)
+- Are you into art or culture? What kind? (`memory/interests.md`, line "Art and culture:"; when: the first exhibition or cultural event)
+- How far would you go for a good event? (`whats-on/profile.md`, line "How far:"; when: the first event that's further away)
+- How often should I suggest things on my own? (`whats-on/profile.md`, line "Suggestions:"; when: after the first few suggestions)
 
 When asked about this skill, explain it in three short sentences:
 
@@ -208,6 +208,6 @@ When asked about this skill, explain it in three short sentences:
 
 ## What each job needs
 
-- **Ideas for going out:** needs Kinds; better with Music, Sport, Art, Distance, Often.
+- **Ideas for going out:** needs Goes to; better with Music, Sport, Art and culture, How far, Suggestions.
 
-Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first.
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first. Each answer is one line in its file, starting with its label, like "Goes to: …". When it changes, replace that line; never write a second one.

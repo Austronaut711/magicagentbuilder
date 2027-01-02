@@ -15,18 +15,21 @@
   "start": [
     {
       "key": "events.role",
+      "label": "Role",
       "ask": "First: is this for private events, like birthdays, dinners or a wedding, or for work: your company, clients, or a club? And do you plan events often, or now and then?",
       "save": "events/profile.md",
       "why": "So I keep it simple for a party now and then, and set up clients, rules and templates if you plan often."
     },
     {
       "key": "events.kinds",
+      "label": "Kinds",
       "ask": "What kinds of events do you plan, and roughly how often? Like monthly team events, a few weddings a year, or birthdays and dinners.",
       "save": "events/profile.md",
       "why": "So I build a template for each kind and plan the next one faster."
     },
     {
       "key": "events.sizes",
+      "label": "Sizes",
       "ask": "How big are they usually, and are some public or with tickets?",
       "save": "events/profile.md",
       "why": "So each event gets only the parts its size needs.",
@@ -34,6 +37,7 @@
     },
     {
       "key": "events.budget",
+      "label": "Budget",
       "ask": "How do you handle money: a budget per event, a yearly budget, or prices you quote to clients?",
       "save": "events/profile.md",
       "why": "So I keep the right numbers and warn you in time.",
@@ -41,6 +45,7 @@
     },
     {
       "key": "events.clients",
+      "label": "Clients",
       "ask": "Who are your clients, and how do you send them quotes and invoices?",
       "save": "events/clients.md",
       "area": "events for clients",
@@ -48,18 +53,21 @@
     },
     {
       "key": "events.team",
+      "label": "Team",
       "ask": "Who plans with you, and who decides? A partner, colleagues, a team, volunteers?",
       "save": "events/profile.md",
       "why": "So I can share tasks and keep the right people in the loop."
     },
     {
       "key": "events.invite",
+      "label": "Invites",
       "ask": "How do you usually invite people: a message, an email, a card, or a page they sign up on? Any regular guest lists, like the team or the family?",
       "save": "events/profile.md",
       "why": "So invites go the way your guests expect, to the right list."
     },
     {
       "key": "events.suppliers",
+      "label": "Suppliers",
       "ask": "Which venues, caterers, DJs, photographers or hire companies do you work with regularly?",
       "save": "events/suppliers.md",
       "why": "So I ask them first and keep their terms in one place.",
@@ -67,6 +75,7 @@
     },
     {
       "key": "events.company",
+      "label": "Company rules",
       "ask": "Which company or team, and what are the rules for venues, costs and approvals?",
       "save": "events/work.md",
       "area": "company events",
@@ -74,6 +83,7 @@
     },
     {
       "key": "events.club",
+      "label": "Club rules",
       "ask": "Which club, school or group, and who has to agree to spending?",
       "save": "events/community.md",
       "area": "community and clubs",
@@ -83,42 +93,49 @@
   "later": [
     {
       "key": "events.recurring",
+      "label": "Recurring",
       "ask": "Are some events every year or every month, like a summer party or a club night? I can plan the next one from the last.",
       "when": "after the first event is done",
       "save": "events/profile.md"
     },
     {
       "key": "events.brand",
+      "label": "Look",
       "ask": "Do your events have a look: a logo, colours, a style for invites and flyers?",
       "when": "the first invite or flyer",
       "save": "events/profile.md"
     },
     {
       "key": "events.acts",
+      "label": "Acts",
       "ask": "Any DJs, bands, hosts or photographers you like to book?",
       "when": "the first time we look for music or a photographer",
       "save": "events/suppliers.md"
     },
     {
       "key": "events.helpers",
+      "label": "Helpers",
       "ask": "For bigger events: do you work with volunteers, paid staff, or both? Any agency or regulars you use?",
       "when": "the first event that needs helpers",
       "save": "events/profile.md"
     },
     {
       "key": "events.hire",
+      "label": "Equipment",
       "ask": "Do you have equipment of your own, like speakers, tables or a tent, or a hire company you like?",
       "when": "the first hire list",
       "save": "events/suppliers.md"
     },
     {
       "key": "events.stay",
+      "label": "Guest hotels",
       "ask": "When guests come from far away, do you usually arrange hotels for them, and who pays?",
       "when": "the first event with guests from far away",
       "save": "events/profile.md"
     },
     {
       "key": "events.food",
+      "label": "Guest food and allergies",
       "ask": "Do you usually ask guests about allergies and what they don't eat, and should I add that to the invite?",
       "when": "the first invite with food",
       "save": "events/profile.md",
@@ -126,12 +143,14 @@
     },
     {
       "key": "events.thanks",
+      "label": "Thank-yous",
       "ask": "After an event, should I draft thank-you notes, and collect photos from guests?",
       "when": "the day after the first event",
       "save": "events/profile.md"
     },
     {
       "key": "events.review",
+      "label": "Lessons",
       "ask": "What went well and what would you change next time?",
       "when": "a few days after an event",
       "save": "events/lessons.md"

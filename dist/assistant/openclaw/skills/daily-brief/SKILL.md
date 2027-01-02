@@ -90,12 +90,12 @@ Examples: `0 8 * * 6` is Saturdays at 08:00, `0 9 1 * *` is the 1st of each mont
 
 When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
-- When does your day start, and when should I bring your morning brief? Which days? (`brief/profile.md`) Why: So your brief comes when it's useful, not too early.
-- When should I be quiet, unless you ask me? (`brief/profile.md`) Why: So I never disturb you when you don't want it.
+- When does your day start, and when should I bring your morning brief? Which days? (`brief/profile.md`, line "Morning brief:") Why: So your brief comes when it's useful, not too early.
+- When should I be quiet, unless you ask me? (`brief/profile.md`, line "Quiet hours:") Why: So I never disturb you when you don't want it.
 
 Ask the rest later, one or two at a time, when they first matter:
 
-- Anything you want more or less of in the brief: weather, mail, news, deals? (`brief/profile.md`; when: after the third brief)
+- Anything you want more or less of in the brief: weather, mail, news, deals? (`brief/profile.md`, line "Brief contents:"; when: after the third brief)
 
 When asked about this skill, explain it in three short sentences:
 
@@ -105,6 +105,6 @@ When asked about this skill, explain it in three short sentences:
 
 ## What each job needs
 
-- **Morning brief:** needs Brief; better with Quiet, Contents.
+- **Morning brief:** needs Morning brief; better with Quiet hours, Brief contents.
 
-Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first.
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first. Each answer is one line in its file, starting with its label, like "Morning brief: …". When it changes, replace that line; never write a second one.

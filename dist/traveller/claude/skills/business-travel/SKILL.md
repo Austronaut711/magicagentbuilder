@@ -114,16 +114,16 @@ First say: "I can do a lot for your work trips: plan them around your meetings, 
 
 When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
-- Where do you usually start your trips from? Your home airport or station, or several. (`profile.md`) Why: So I search from the right place every time.
-- Does your company have a travel policy or an approval step for trips? (`travel/policy.md`) Why: So I only book what's allowed, and ask for approval in time.
-- How do you hand in expenses: a tool, a report, or to someone? (`travel/policy.md`) Why: So receipts end up in the right place, ready to hand in.
-- Any airline, hotel or rental programmes you collect with? Names only, never numbers. (`memory/accounts.md`) Why: So you keep your status and points.
+- Where do you usually start your trips from? Your home airport or station, or several. (`profile.md`, line "Travel from:") Why: So I search from the right place every time.
+- Does your company have a travel policy or an approval step for trips? (`travel/policy.md`, line "Travel policy:") Why: So I only book what's allowed, and ask for approval in time.
+- How do you hand in expenses: a tool, a report, or to someone? (`travel/policy.md`, line "Expenses:") Why: So receipts end up in the right place, ready to hand in.
+- Any airline, hotel or rental programmes you collect with? Names only, never numbers. (`memory/accounts.md`, line "Work programmes:") Why: So you keep your status and points.
 
 Ask the rest later, one or two at a time, when they first matter:
 
-- Where do you go most for work, and which clients or offices? (`travel/policy.md`; when: after the first work trip)
-- Seat and room preferences for work trips? (`travel/profile.md`; when: the first booking, if Travel doesn't know them yet)
-- Do expenses go to a cost centre or project code? (`travel/policy.md`; when: the first expense report; only if the company uses cost centres or projects)
+- Where do you go most for work, and which clients or offices? (`travel/policy.md`, line "Work places:"; when: after the first work trip)
+- Seat and room preferences for work trips? (`travel/profile.md`, line "Work seats and rooms:"; when: the first booking, if Travel doesn't know them yet)
+- Do expenses go to a cost centre or project code? (`travel/policy.md`, line "Cost centre:"; when: the first expense report; only if the company uses cost centres or projects)
 
 When asked about this skill, explain it in three short sentences:
 
@@ -133,7 +133,7 @@ When asked about this skill, explain it in three short sentences:
 
 ## What each job needs
 
-- **Plan a work trip:** needs Travel from, Policy; better with Loyalty, Seats, Places.
+- **Plan a work trip:** needs Travel from, Travel policy; better with Work programmes, Work seats and rooms, Work places.
 - **Expenses:** needs Expenses; better with Cost centre.
 
-Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first.
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first. Each answer is one line in its file, starting with its label, like "Travel from: …". When it changes, replace that line; never write a second one.

@@ -170,19 +170,19 @@ Examples: `0 8 * * 6` is Saturdays at 08:00, `0 9 1 * *` is the 1st of each mont
 
 When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
-- How many of you usually go, and at what time do you like to eat? (`bookings/profile.md`) Why: So I don't have to ask each time.
-- Do you have favourite restaurants or places you book often? (`bookings/profile.md`) Why: So I can offer them first.
-- Any cuisines you love, a price level you like, or food you avoid? (`bookings/profile.md`) Why: So I only suggest places that fit.
+- How many of you usually go, and at what time do you like to eat? (`bookings/profile.md`, line "Going out:") Why: So I don't have to ask each time.
+- Do you have favourite restaurants or places you book often? (`bookings/profile.md`, line "Favourite places:") Why: So I can offer them first.
+- Any cuisines you love, a price level you like, or food you avoid? (`bookings/profile.md`, line "Food and price:") Why: So I only suggest places that fit.
 
 Ask the rest later, one or two at a time, when they first matter:
 
-- How do you usually get around: car, public transport, taxi or ride app, bike, or a mix? (`profile.md`; when: the first ride or the first time I work out when to leave) Why: So I plan rides and when to leave the way you travel.
-- Which ride app or taxi do you use, if any? (`bookings/profile.md`; when: the first ride; only if they use taxis or ride apps)
-- Who are your regular places for appointments: hairdresser, doctor, dentist, others? (`memory/services.md`; when: the first appointment)
-- Anything you book on a rhythm, like a haircut every six weeks? (`bookings/profile.md`; when: the first appointment)
-- Which times suit you for appointments? (`bookings/profile.md`; when: the first appointment)
-- Anyone who helps at home or with the family, like a cleaner, babysitter or vet? (`memory/services.md`; when: the first booking of that kind)
-- For tickets: where do you like to sit, and what do you usually spend? (`bookings/profile.md`; when: the first tickets)
+- How do you usually get around: car, public transport, taxi or ride app, bike, or a mix? (`profile.md`, line "Getting around:"; when: the first ride or the first time I work out when to leave) Why: So I plan rides and when to leave the way you travel.
+- Which ride app or taxi do you use, if any? (`bookings/profile.md`, line "Ride app:"; when: the first ride; only if they use taxis or ride apps)
+- Who are your regular places for appointments: hairdresser, doctor, dentist, others? (`memory/services.md`, line "Regular places:"; when: the first appointment)
+- Anything you book on a rhythm, like a haircut every six weeks? (`bookings/profile.md`, line "On a rhythm:"; when: the first appointment)
+- Which times suit you for appointments? (`bookings/profile.md`, line "Good times:"; when: the first appointment)
+- Anyone who helps at home or with the family, like a cleaner, babysitter or vet? (`memory/services.md`, line "Help at home:"; when: the first booking of that kind)
+- For tickets: where do you like to sit, and what do you usually spend? (`bookings/profile.md`, line "Tickets:"; when: the first tickets)
 
 When asked about this skill, explain it in three short sentences:
 
@@ -192,9 +192,9 @@ When asked about this skill, explain it in three short sentences:
 
 ## What each job needs
 
-- **Book a table:** needs Dining; better with Places, Food.
-- **Book an appointment:** needs Providers, Times; better with Rhythm, Home help.
+- **Book a table:** needs Going out; better with Favourite places, Food and price.
+- **Book an appointment:** needs Regular places, Good times; better with On a rhythm, Help at home.
 - **Tickets:** needs nothing first; better with Tickets.
 - **Rides:** needs Getting around; better with Ride app.
 
-Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first.
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first. Each answer is one line in its file, starting with its label, like "Going out: …". When it changes, replace that line; never write a second one.

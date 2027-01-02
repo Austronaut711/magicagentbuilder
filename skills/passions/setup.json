@@ -8,54 +8,63 @@
   "start": [
     {
       "key": "passions.what",
+      "label": "Passions",
       "ask": "What are you into? Name as many as you like, broad is fine: history, wine, jazz, the NBA, photography, tech, anything.",
       "save": "passions/profile.md",
       "why": "So I follow everything you love, and start bringing ideas right away."
     },
     {
       "key": "passions.favourites",
+      "label": "Favourites",
       "ask": "Want to be more specific for any of them, like a team, an artist or a wine region? The more specific, the better I can find things and plan for you. We can also do it later.",
       "save": "passions/profile.md",
       "why": "So my picks get sharper. Broad is fine to start."
     },
     {
       "key": "passions.do",
+      "label": "Do or follow",
       "ask": "Which of these do you do yourself, and which do you follow? Like taking photos or going to exhibitions, or both.",
       "save": "passions/profile.md",
       "why": "So I plan things to do for some, and bring news and events for others."
     },
     {
       "key": "passions.reach",
+      "label": "How far",
       "ask": "How far would you go for each kind of outing, like games, concerts or exhibitions? Near home, a few hours away, or anywhere for real favourites?",
       "save": "passions/profile.md",
       "why": "So I tell you about a game or a concert only if you'd go."
     },
     {
       "key": "passions.budget",
+      "label": "Worth",
       "ask": "Roughly what is each worth to you, like a ticket for a game or a concert, or a good bottle? Rough is fine.",
       "save": "passions/profile.md",
       "why": "So ideas and plans stay in your budget."
     },
     {
       "key": "passions.get",
+      "label": "How I get things",
       "ask": "How do you get things: buy, stream or borrow? Which services and shops do you already use?",
       "save": "passions/profile.md",
       "why": "So links and offers go where you'd actually get it."
     },
     {
       "key": "passions.with",
+      "label": "With",
       "ask": "Who do you go with: alone, a partner, friends or a club?",
       "save": "passions/profile.md",
       "why": "So I plan for the right number of people, and know when a Hive fits."
     },
     {
       "key": "passions.often",
+      "label": "Ideas how often",
       "ask": "How often should I bring ideas: daily, weekly, or only for real favourites? And which may send you an alert?",
       "save": "passions/profile.md",
       "why": "So it feels like a friend, not a feed."
     },
     {
       "key": "passions.sources",
+      "label": "Taste sources",
       "ask": "May I learn your taste from apps you use, like Spotify, Apple Music or YouTube? Only what you connect.",
       "save": "passions/profile.md",
       "why": "So I know your taste without asking so much."

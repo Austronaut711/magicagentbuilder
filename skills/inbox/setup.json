@@ -7,6 +7,7 @@
   "start": [
     {
       "key": "inbox.source",
+      "label": "Mail",
       "ask": "Should I connect your mail now, or later? (Skip this if it's already connected.)",
       "save": "inbox/profile.md",
       "why": "So I can sort your real mail and draft replies."
@@ -15,18 +16,21 @@
   "later": [
     {
       "key": "inbox.vip",
+      "label": "Bring first",
       "ask": "Whose mails should I always bring to you first?",
       "when": "the first sorted inbox",
       "save": "inbox/profile.md"
     },
     {
       "key": "inbox.can-wait",
+      "label": "Can wait",
       "ask": "Which mails can wait for the weekly round-up, like newsletters?",
       "when": "after a week of mail",
       "save": "inbox/profile.md"
     },
     {
       "key": "inbox.bills",
+      "label": "Bills",
       "ask": "Should I keep track of bills that come in and remind you to pay them?",
       "when": "the first bill",
       "save": "inbox/profile.md"

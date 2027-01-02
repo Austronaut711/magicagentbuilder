@@ -13,18 +13,21 @@
   "start": [
     {
       "key": "shop.kinds",
+      "label": "Buys online",
       "ask": "What do you buy online? Everyday things like groceries and refills, things for occasions, or things you're into, like fashion, tech or sport.",
       "save": "shopping/profile.md",
       "why": "So I set up only what you need."
     },
     {
       "key": "shop.trust",
+      "label": "Shops I trust",
       "ask": "Should I buy only from verified, trusted shops, from shops you name, or from any shop, with a warning when one isn't verified?",
       "save": "shopping/profile.md",
       "why": "So you decide how careful I am."
     },
     {
       "key": "shop.refills",
+      "label": "Refills",
       "ask": "What runs out regularly? And may I reorder it on my own, within a limit per item?",
       "area": "everyday",
       "save": "shopping/profile.md",
@@ -32,12 +35,14 @@
     },
     {
       "key": "shop.offers",
+      "label": "Offers",
       "ask": "Would you like offers from trusted shops in the things you buy, and how often?",
       "save": "shopping/profile.md",
       "why": "So you hear about good offers, never spam."
     },
     {
       "key": "deals.occasions",
+      "label": "Occasions",
       "ask": "Any occasions coming up where you'll buy more than usual?",
       "area": "occasions",
       "save": "shopping/profile.md",
@@ -45,6 +50,7 @@
     },
     {
       "key": "you.brands",
+      "label": "Brands",
       "ask": "Which brands do you prefer, and any you avoid?",
       "area": "interests",
       "save": "shopping/profile.md",
@@ -52,6 +58,7 @@
     },
     {
       "key": "you.sizes",
+      "label": "Sizes",
       "ask": "Your sizes, and at which brands they fit best?",
       "area": "interests",
       "save": "style/profile.md",
@@ -59,18 +66,21 @@
     },
     {
       "key": "shop.delivery",
+      "label": "Delivery",
       "ask": "How do you like deliveries? Fast, cheapest, a pickup point, or fewer parcels bundled together.",
       "save": "shopping/profile.md",
       "why": "So delivery fits your day."
     },
     {
       "key": "you.member-cards",
+      "label": "Member cards",
       "ask": "Do you have accounts or memberships at shops you use, like loyalty cards or member clubs? Names only.",
       "save": "memory/accounts.md",
       "why": "So you always get member prices and points."
     },
     {
       "key": "shop.join",
+      "label": "Programmes",
       "ask": "Would you be open to joining a shop's programme when it saves you money? I'd always ask first.",
       "save": "shopping/profile.md",
       "why": "So you don't miss member discounts."
@@ -79,6 +89,7 @@
   "later": [
     {
       "key": "shop.groceries",
+      "label": "Groceries",
       "ask": "Where do you buy groceries? The supermarkets you use, and whether you order for delivery or pickup, or shop in person.",
       "when": "the first time groceries or a shopping list come up",
       "save": "shopping/profile.md",
@@ -86,6 +97,7 @@
     },
     {
       "key": "shop.link",
+      "label": "Linked accounts",
       "ask": "Want to link a shop account, so I can see your points, orders and member prices? You sign in on the shop's own page; I never see your password.",
       "when": "the first purchase at a shop where they have an account",
       "save": "shopping/profile.md"

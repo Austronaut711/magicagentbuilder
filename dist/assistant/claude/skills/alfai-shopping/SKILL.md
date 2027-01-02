@@ -215,21 +215,21 @@ Ask which of these areas they want: everyday, occasions, interests. Ask an area'
 
 When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
-- What do you buy online? Everyday things like groceries and refills, things for occasions, or things you're into, like fashion, tech or sport. (`shopping/profile.md`) Why: So I set up only what you need.
-- Should I buy only from verified, trusted shops, from shops you name, or from any shop, with a warning when one isn't verified? (`shopping/profile.md`) Why: So you decide how careful I am.
-- What runs out regularly? And may I reorder it on my own, within a limit per item? (`shopping/profile.md`; area: everyday) Why: So you never run out, and nothing is bought above your limit.
-- Would you like offers from trusted shops in the things you buy, and how often? (`shopping/profile.md`) Why: So you hear about good offers, never spam.
-- Any occasions coming up where you'll buy more than usual? (`shopping/profile.md`; area: occasions) Why: So I prepare in time.
-- Which brands do you prefer, and any you avoid? (`shopping/profile.md`; area: interests) Why: So picks fit you.
-- Your sizes, and at which brands they fit best? (`style/profile.md`; area: interests) Why: So things fit the first time.
-- How do you like deliveries? Fast, cheapest, a pickup point, or fewer parcels bundled together. (`shopping/profile.md`) Why: So delivery fits your day.
-- Do you have accounts or memberships at shops you use, like loyalty cards or member clubs? Names only. (`memory/accounts.md`) Why: So you always get member prices and points.
-- Would you be open to joining a shop's programme when it saves you money? I'd always ask first. (`shopping/profile.md`) Why: So you don't miss member discounts.
+- What do you buy online? Everyday things like groceries and refills, things for occasions, or things you're into, like fashion, tech or sport. (`shopping/profile.md`, line "Buys online:") Why: So I set up only what you need.
+- Should I buy only from verified, trusted shops, from shops you name, or from any shop, with a warning when one isn't verified? (`shopping/profile.md`, line "Shops I trust:") Why: So you decide how careful I am.
+- What runs out regularly? And may I reorder it on my own, within a limit per item? (`shopping/profile.md`, line "Refills:"; area: everyday) Why: So you never run out, and nothing is bought above your limit.
+- Would you like offers from trusted shops in the things you buy, and how often? (`shopping/profile.md`, line "Offers:") Why: So you hear about good offers, never spam.
+- Any occasions coming up where you'll buy more than usual? (`shopping/profile.md`, line "Occasions:"; area: occasions) Why: So I prepare in time.
+- Which brands do you prefer, and any you avoid? (`shopping/profile.md`, line "Brands:"; area: interests) Why: So picks fit you.
+- Your sizes, and at which brands they fit best? (`style/profile.md`, line "Sizes:"; area: interests) Why: So things fit the first time.
+- How do you like deliveries? Fast, cheapest, a pickup point, or fewer parcels bundled together. (`shopping/profile.md`, line "Delivery:") Why: So delivery fits your day.
+- Do you have accounts or memberships at shops you use, like loyalty cards or member clubs? Names only. (`memory/accounts.md`, line "Member cards:") Why: So you always get member prices and points.
+- Would you be open to joining a shop's programme when it saves you money? I'd always ask first. (`shopping/profile.md`, line "Programmes:") Why: So you don't miss member discounts.
 
 Ask the rest later, one or two at a time, when they first matter:
 
-- Where do you buy groceries? The supermarkets you use, and whether you order for delivery or pickup, or shop in person. (`shopping/profile.md`; when: the first time groceries or a shopping list come up) Why: So a list gets the best prices at the shops you actually use.
-- Want to link a shop account, so I can see your points, orders and member prices? You sign in on the shop's own page; I never see your password. (`shopping/profile.md`; when: the first purchase at a shop where they have an account)
+- Where do you buy groceries? The supermarkets you use, and whether you order for delivery or pickup, or shop in person. (`shopping/profile.md`, line "Groceries:"; when: the first time groceries or a shopping list come up) Why: So a list gets the best prices at the shops you actually use.
+- Want to link a shop account, so I can see your points, orders and member prices? You sign in on the shop's own page; I never see your password. (`shopping/profile.md`, line "Linked accounts:"; when: the first purchase at a shop where they have an account)
 
 When asked about this skill, explain it in three short sentences:
 
@@ -239,8 +239,8 @@ When asked about this skill, explain it in three short sentences:
 
 ## What each job needs
 
-- **Buy for you:** needs Kinds, Trust; better with Brands, Sizes, Delivery, Member cards, Join.
-- **Refills and groceries:** needs Refills; better with Groceries, Link.
+- **Buy for you:** needs Buys online, Shops I trust; better with Brands, Sizes, Delivery, Member cards, Programmes.
+- **Refills and groceries:** needs Refills; better with Groceries, Linked accounts.
 - **Offers:** needs Offers; better with Occasions.
 
-Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first.
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first. Each answer is one line in its file, starting with its label, like "Buys online: …". When it changes, replace that line; never write a second one.

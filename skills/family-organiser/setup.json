@@ -7,18 +7,21 @@
   "start": [
     {
       "key": "people.household",
+      "label": "Lives with me",
       "ask": "Who lives with you?",
       "save": "family/profile.md",
       "why": "So I can plan with everyone in mind and remember their dates."
     },
     {
       "key": "family.organise",
+      "label": "To organise",
       "ask": "What should I plan for the household: groceries, household things, a cleaner, gardener, nanny, pets?",
       "save": "family/profile.md",
       "why": "So I only take on what you want help with."
     },
     {
       "key": "home.type",
+      "label": "Home type",
       "ask": "Do you live in a house or an apartment?",
       "save": "memory/home.md",
       "why": "So household tips and reminders fit your home."
@@ -27,36 +30,42 @@
   "later": [
     {
       "key": "family.kids",
+      "label": "Kids",
       "ask": "Where do the kids go to school, and what are they into?",
       "when": "the first school date or activity",
       "save": "family/profile.md"
     },
     {
       "key": "home.garden",
+      "label": "Around the house",
       "ask": "Should I help with the garden, a pool or anything else around the house?",
       "when": "spring, or when the garden comes up",
       "save": "memory/home.md"
     },
     {
       "key": "family.bills",
+      "label": "Household bills",
       "ask": "Should I keep an eye on bills and spending for the household?",
       "when": "the first household bill",
       "save": "family/profile.md"
     },
     {
       "key": "family.contracts",
+      "label": "Contracts",
       "ask": "Should I check insurance, energy and internet now and then for better offers?",
       "when": "when a contract comes up",
       "save": "memory/renewals.md"
     },
     {
       "key": "family.seasonal",
+      "label": "Seasonal",
       "ask": "Anything seasonal you want me to think of: plants, furniture, kitchen, sport gear?",
       "when": "at the start of a season",
       "save": "memory/someday.md"
     },
     {
       "key": "family.hive",
+      "label": "Family Hive",
       "ask": "Want a family Hive, so you can plan things together?",
       "when": "after the first shared list",
       "save": "family/profile.md"

@@ -14,12 +14,14 @@
   "start": [
     {
       "key": "study.what",
+      "label": "Studying",
       "ask": "What are you studying, and where?",
       "save": "study/profile.md",
       "why": "So I know your subjects and your courses."
     },
     {
       "key": "study.dates",
+      "label": "Dates",
       "ask": "When are your exams and big deadlines?",
       "area": "deadlines",
       "save": "study/deadlines.md",
@@ -27,6 +29,7 @@
     },
     {
       "key": "study.time",
+      "label": "Time",
       "ask": "How many hours a week can you study, and when?",
       "area": "exams",
       "save": "study/profile.md",
@@ -34,12 +37,14 @@
     },
     {
       "key": "study.help",
+      "label": "Help with",
       "ask": "Where would help make the biggest difference for you? Staying on top of deadlines, revising for exams, understanding the material, or keeping motivated?",
       "save": "study/profile.md",
       "why": "So we start where it helps you most."
     },
     {
       "key": "study.exams",
+      "label": "Exams",
       "ask": "Which exams are coming, and which topics feel hardest?",
       "area": "exams",
       "save": "study/plan.md",
@@ -47,6 +52,7 @@
     },
     {
       "key": "study.how",
+      "label": "How I study",
       "ask": "How do you study best? Flashcards, summaries, quizzes, or in a group.",
       "area": "understanding",
       "save": "study/profile.md",
@@ -54,6 +60,7 @@
     },
     {
       "key": "study.motivation",
+      "label": "What helps",
       "ask": "What usually gets in the way, and what helps you keep going?",
       "area": "motivation",
       "save": "study/profile.md",
@@ -63,12 +70,14 @@
   "later": [
     {
       "key": "study.portal",
+      "label": "Portal",
       "ask": "Should I connect your university portal or course pages?",
       "when": "the first deadline",
       "save": "study/profile.md"
     },
     {
       "key": "study.partners",
+      "label": "Study partners",
       "ask": "Do you study with others I should plan with?",
       "when": "the first group session",
       "save": "study/profile.md"

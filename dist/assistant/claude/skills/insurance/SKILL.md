@@ -29,6 +29,15 @@ insurance/log.md      quotes compared and changes made, with dates
 
 ```markdown
 # Cover
+Kinds: home contents, car, travel through the card, health, phone; no liability (said)
+Documents: home contents and car shown as PDFs; health kept without details (said)
+Renewals: compare six weeks before, and remind before the notice date (said)
+Covered: me and my partner, the car, the flat (said)
+Offers: yes, checked against my policies first (said)
+Bills: yes, from my mail (said)
+Changes: moving in autumn 2027 (said)
+
+## Policies
 - Home contents: Fidelidade · €18/month · excess €150 · renews 2027-01-01 · notice 30 days · covers bikes at home up to €1,000
 - Car: Allianz, comprehensive · €640/year · excess €300 · renews 2027-06-01 · see mobility/vehicles.md
 - Travel: via the credit card (Visa Gold) · trips up to 60 days · only if the trip is paid with the card (said)
@@ -36,6 +45,8 @@ insurance/log.md      quotes compared and changes made, with dates
 - Health: Médis · renews 2027-03 · (no details kept)
 - Phone: AppleCare · until 2025-10 (see memory/home.md)
 ```
+
+One line for each answer, starting with its label. When something changes, replace that line; never add a second one. When something isn't known yet, leave its line out: it shows what's still missing. More detail can follow below the labelled lines.
 
 ## What it does
 
@@ -68,16 +79,16 @@ You can't create a recurring schedule from inside this skill. Give the user the 
 
 When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
-- Which insurance policies do you have? Just the kinds, like health, car, home, liability, life, travel. (`insurance/cover.md`) Why: So I know what to look at.
-- Can you show me each policy, as a photo or a PDF? One at a time is fine. (`insurance/cover.md`) Why: From it I take what's covered, the price and the dates. The policy number stays in the document.
-- Should I compare offers before each renewal, and remind you in time to cancel? (`insurance/cover.md`) Why: So you can switch in time when there's something better.
-- Who else is covered? Partner, kids, the car, the house. (`insurance/cover.md`) Why: So I can spot gaps and double cover.
-- Are you open to insurance offers? I'll check each one against your policies and only tell you when one is really better. (`insurance/cover.md`) Why: So you hear only about offers worth it.
+- Which insurance policies do you have? Just the kinds, like health, car, home, liability, life, travel. (`insurance/cover.md`, line "Kinds:") Why: So I know what to look at.
+- Can you show me each policy, as a photo or a PDF? One at a time is fine. (`insurance/cover.md`, line "Documents:") Why: From it I take what's covered, the price and the dates. The policy number stays in the document.
+- Should I compare offers before each renewal, and remind you in time to cancel? (`insurance/cover.md`, line "Renewals:") Why: So you can switch in time when there's something better.
+- Who else is covered? Partner, kids, the car, the house. (`insurance/cover.md`, line "Covered:") Why: So I can spot gaps and double cover.
+- Are you open to insurance offers? I'll check each one against your policies and only tell you when one is really better. (`insurance/cover.md`, line "Offers:") Why: So you hear only about offers worth it.
 
 Ask the rest later, one or two at a time, when they first matter:
 
-- Should I pick up insurance bills from your mail? (`insurance/cover.md`; when: the first insurance bill; only if the inbox is connected)
-- Anything changing soon, like a move, a new car or a baby? (`insurance/cover.md`; when: once a year)
+- Should I pick up insurance bills from your mail? (`insurance/cover.md`, line "Bills:"; when: the first insurance bill; only if the inbox is connected)
+- Anything changing soon, like a move, a new car or a baby? (`insurance/cover.md`, line "Changes:"; when: once a year)
 
 When asked about this skill, explain it in three short sentences:
 
@@ -87,7 +98,7 @@ When asked about this skill, explain it in three short sentences:
 
 ## What each job needs
 
-- **Check your cover:** needs Kinds, Documents; better with Who, Changes.
+- **Check your cover:** needs Kinds, Documents; better with Covered, Changes.
 - **Renewals:** needs Kinds, Renewals; better with Offers, Bills.
 
-Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first.
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first. Each answer is one line in its file, starting with its label, like "Kinds: …". When it changes, replace that line; never write a second one.

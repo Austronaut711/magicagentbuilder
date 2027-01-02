@@ -32,13 +32,20 @@ nextchapter/log.md       check-ins
 
 ```markdown
 # Compass
+Next chapter: something with my hands, maybe ceramics; not sure yet (said)
 Where I am: 8 years in hospitality management, good at it, bored (said)
 What matters: making things with my hands, time with my son, some independence (said)
-Strengths (mine and what others say): organising people, calm under pressure, good with customers
+How soon: a plan over the next year (said)
+Check-ins: every two weeks (said)
+Strengths: organising people, calm under pressure, good with customers (mine and what others say)
+Tried: two pottery workshops; holding back: money and time (said)
+
 Gives me energy: weekends at the pottery studio, planning events
 Drains me: night shifts, spreadsheets all day
 Constraints: need at least €2,000 a month; can't move cities; evenings free twice a week
 ```
+
+One line for each answer, starting with its label. When something changes, replace that line; never add a second one. When something isn't known yet, leave its line out: it shows what's still missing. More detail can follow below the labelled lines.
 
 `nextchapter/plan.md`:
 
@@ -96,16 +103,16 @@ Examples: `0 8 * * 6` is Saturdays at 08:00, `0 9 1 * *` is the 1st of each mont
 
 When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
-- What would your next chapter be? Or, if you don't know yet, what would you like to be different? (`nextchapter/compass.md`) Why: Your own words are the start; there's no wrong answer.
-- Where are you now, and how do you feel about it? Happy and wanting more, or unhappy and wanting a change? (`nextchapter/compass.md`) Why: So the steps fit where you really are.
-- What matters most to you right now? Time, money, security, meaning, people. (`nextchapter/compass.md`) Why: So the options fit your life.
-- How soon? Something to change quickly, a longer-term plan, or just thinking it through for now? (`nextchapter/compass.md`) Why: So I go at your pace.
-- How often would you like me to check in on this? (`nextchapter/compass.md`) Why: So it stays with you, without pressure.
+- What would your next chapter be? Or, if you don't know yet, what would you like to be different? (`nextchapter/compass.md`, line "Next chapter:") Why: Your own words are the start; there's no wrong answer.
+- Where are you now, and how do you feel about it? Happy and wanting more, or unhappy and wanting a change? (`nextchapter/compass.md`, line "Where I am:") Why: So the steps fit where you really are.
+- What matters most to you right now? Time, money, security, meaning, people. (`nextchapter/compass.md`, line "What matters:") Why: So the options fit your life.
+- How soon? Something to change quickly, a longer-term plan, or just thinking it through for now? (`nextchapter/compass.md`, line "How soon:") Why: So I go at your pace.
+- How often would you like me to check in on this? (`nextchapter/compass.md`, line "Check-ins:") Why: So it stays with you, without pressure.
 
 Ask the rest later, one or two at a time, when they first matter:
 
-- What are you good at, and what have you done so far? (`nextchapter/compass.md`; when: the first options)
-- What have you already tried, and what's holding you back? (`nextchapter/compass.md`; when: the first plan)
+- What are you good at, and what have you done so far? (`nextchapter/compass.md`, line "Strengths:"; when: the first options)
+- What have you already tried, and what's holding you back? (`nextchapter/compass.md`, line "Tried:"; when: the first plan)
 
 When asked about this skill, explain it in three short sentences:
 
@@ -115,6 +122,6 @@ When asked about this skill, explain it in three short sentences:
 
 ## What each job needs
 
-- **Plan the next chapter:** needs What, Now, Matters; better with When, Skills, Tried, Checkins.
+- **Plan the next chapter:** needs Next chapter, Where I am, What matters; better with How soon, Strengths, Tried, Check-ins.
 
-Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first.
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first. Each answer is one line in its file, starting with its label, like "Next chapter: …". When it changes, replace that line; never write a second one.

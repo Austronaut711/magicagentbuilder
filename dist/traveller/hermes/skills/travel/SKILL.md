@@ -490,28 +490,28 @@ The schedule can be a cron expression such as `0 8 * * 6` (Saturdays at 08:00) o
 
 When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
-- Where do you usually start your trips from? Your home airport or station, or several. (`profile.md`) Why: So I search from the right place every time.
-- Do you usually travel alone, with family or with friends? (`travel/profile.md`) Why: So I search for the right number of seats and rooms.
-- Do you prefer plane, train, bus or car? (`travel/profile.md`) Why: So I look for the way you like to travel first.
-- Any loyalty cards, like Miles & More or a hotel chain? Names only, never numbers. (`memory/accounts.md`) Why: So you collect points and get your status perks. Names only, never numbers.
+- Where do you usually start your trips from? Your home airport or station, or several. (`profile.md`, line "Travel from:") Why: So I search from the right place every time.
+- Do you usually travel alone, with family or with friends? (`travel/profile.md`, line "Travels with:") Why: So I search for the right number of seats and rooms.
+- Do you prefer plane, train, bus or car? (`travel/profile.md`, line "How I travel:") Why: So I look for the way you like to travel first.
+- Any loyalty cards, like Miles & More or a hotel chain? Names only, never numbers. (`memory/accounts.md`, line "Loyalty:") Why: So you collect points and get your status perks. Names only, never numbers.
 
 Ask the rest later, one or two at a time, when they first matter:
 
-- Hotel, apartment, or something like camping? How many stars? (`travel/profile.md`; when: the first trip)
-- Where do you like to stay: right in the middle, in a quiet quarter close by, or outside with more space? (`travel/profile.md`; when: the first hotel)
-- With family: one family room or separate rooms? (`travel/profile.md`; when: the first family trip)
-- In a hotel, do you usually want breakfast, and to be able to cancel for free even if it costs a bit more? (`travel/profile.md`; when: the first hotel)
-- How do you like to fly: which class, nonstop or with a stop, hand luggage or checked bags? (`travel/profile.md`; when: the first flight or train)
-- What comes first for you: the cheapest flight, the quickest, or the best mix of both? (`travel/profile.md`; when: the first flight)
-- Any hours you'd rather not fly? Early mornings, nights, or landing late? (`travel/profile.md`; when: the first flight)
-- Airlines you like to fly with, and ones you'd rather not? (`travel/profile.md`; when: the first flight)
-- Which airports can you use, and how long does it take you to get there? (`travel/profile.md`; when: the first flight)
-- City, beach, nature or sport holidays? (`travel/profile.md`; when: the first holiday idea)
-- Should I look for things to do, events and places to eat at your destination? (`travel/profile.md`; when: the first trip)
-- Should I always look for a rental car too? (`travel/profile.md`; when: the first trip)
-- Do you have a second home or a place you often go to? How often? (`travel/profile.md`; when: after a few trips)
-- Places you'd love to see, and places you never want to go again? (`travel/wishlist.md`; when: after a few trips)
-- Should I send you trip ideas and offers on my own? How often? (`travel/profile.md`; when: after a few trips)
+- Hotel, apartment, or something like camping? How many stars? (`travel/profile.md`, line "Stay:"; when: the first trip)
+- Where do you like to stay: right in the middle, in a quiet quarter close by, or outside with more space? (`travel/profile.md`, line "Where to stay:"; when: the first hotel)
+- With family: one family room or separate rooms? (`travel/profile.md`, line "Rooms:"; when: the first family trip)
+- In a hotel, do you usually want breakfast, and to be able to cancel for free even if it costs a bit more? (`travel/profile.md`, line "Booking terms:"; when: the first hotel)
+- How do you like to fly: which class, nonstop or with a stop, hand luggage or checked bags? (`travel/profile.md`, line "How I fly:"; when: the first flight or train)
+- What comes first for you: the cheapest flight, the quickest, or the best mix of both? (`travel/profile.md`, line "What comes first:"; when: the first flight)
+- Any hours you'd rather not fly? Early mornings, nights, or landing late? (`travel/profile.md`, line "Flight hours:"; when: the first flight)
+- Airlines you like to fly with, and ones you'd rather not? (`travel/profile.md`, line "Airlines:"; when: the first flight)
+- Which airports can you use, and how long does it take you to get there? (`travel/profile.md`, line "Airports:"; when: the first flight)
+- City, beach, nature or sport holidays? (`travel/profile.md`, line "Kind of trip:"; when: the first holiday idea)
+- Should I look for things to do, events and places to eat at your destination? (`travel/profile.md`, line "Things to do:"; when: the first trip)
+- Should I always look for a rental car too? (`travel/profile.md`, line "Rental car:"; when: the first trip)
+- Do you have a second home or a place you often go to? How often? (`travel/profile.md`, line "Second home:"; when: after a few trips)
+- Places you'd love to see, and places you never want to go again? (`travel/wishlist.md`, line "Places:"; when: after a few trips)
+- Should I send you trip ideas and offers on my own? How often? (`travel/profile.md`, line "Trip ideas:"; when: after a few trips)
 
 When asked about this skill, explain it in three short sentences:
 
@@ -521,8 +521,8 @@ When asked about this skill, explain it in three short sentences:
 
 ## What each job needs
 
-- **Plan a trip:** needs Travel from, With; better with How, Stay, Where, Rooms, Terms, Kind, Car, There.
-- **Flights:** needs Travel from; better with First, Hours, Class, Airlines, Airports, Loyalty.
-- **Trip ideas:** needs nothing first; better with Places, Ideas, Second home.
+- **Plan a trip:** needs Travel from, Travels with; better with How I travel, Stay, Where to stay, Rooms, Booking terms, Kind of trip, Rental car, Things to do.
+- **Flights:** needs Travel from; better with What comes first, Flight hours, How I fly, Airlines, Airports, Loyalty.
+- **Trip ideas:** needs nothing first; better with Places, Trip ideas, Second home.
 
-Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first.
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first. Each answer is one line in its file, starting with its label, like "Travel from: …". When it changes, replace that line; never write a second one.

@@ -24,15 +24,23 @@ money/log.md         rates and fees checked, with dates and sources
 
 ```markdown
 # Money profile
-Country: PT (tax and deposit protection rules)
-Risk comfort: cautious (said) · would not want to see more than a small drop
-Goals:
+Goals: emergency fund, flat deposit, Japan trip (said; details below)
+Risk: cautious, would not want to see more than a small drop (said)
+Fees and rates: yes, look for better rates and fees (said)
+Offers: only from my own bank (said)
+Check-ins: every quarter (said)
+Tax residence: PT, for tax and deposit protection rules (said)
+Each month: about €400 (said)
+
+## Goals
 - Emergency fund: 6 months of costs · by 2027-06 · keep it easy to reach
 - Flat deposit: €30,000 · in about 4 years
 - Japan trip: €4,000 · spring 2028 (see memory/someday.md)
 Uses (types only): current account, one savings account, a workplace pension
 Values: no fossil fuels, no weapons (said)
 ```
+
+One line for each answer, starting with its label. When something changes, replace that line; never add a second one. When something isn't known yet, leave its line out: it shows what's still missing. More detail can follow below the labelled lines.
 
 ## What it does
 
