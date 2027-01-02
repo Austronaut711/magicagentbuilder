@@ -41,15 +41,18 @@ fitness/progress.md    weekly look, personal bests, test results
 # Fitness profile
 Yes to keep training details: 2027-01-04 (said)
 Goal: half marathon under 1:45 in April, and stronger legs (said)
-Sport: running 3x a week, gym 1x (said) · 4 years running
-Age 34 · height 168 cm · weight 61 kg (said, 2027-01)
+Level: training regularly, 4 years running (said)
+Sport: running 3x a week, gym 1x (said)
+Body: age 34 · height 168 cm · weight 61 kg (said, 2027-01)
 Bests: 10 km 49:30 (Oct 2026) · squat 60 kg x 5 (said)
 Time: Tue, Thu evenings, Sat morning, Sun long run (said)
 Kit: road shoes 600 km, gym at work (said)
-Injuries: left knee after long runs (said)
+Injuries and limits: left knee after long runs (said)
 Conditions and medicines: none (said)
-Food: vegetarian (said) · Supplements: none
+Food: vegetarian; help with sports nutrition; supplements: none (said)
 ```
+
+One line for each answer, starting with its label. When something changes, replace that line; never add a second one. When something isn't known yet, leave its line out: it shows what's still missing.
 
 ## Getting started
 
@@ -156,21 +159,29 @@ The schedule can be a cron expression such as `0 8 * * 6` (Saturdays at 08:00) o
 
 When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
-- What's your goal, and is there a date? A race, a weight, a sport, or just getting fitter. (`fitness/profile.md`) Why: So the plan works back from it.
-- Where are you now? Just starting, doing sport now and then, training regularly, or training for something specific. (`fitness/profile.md`) Why: So the plan starts at your level.
-- What do you do now, and how often? Running, gym, cycling, team sport. (`fitness/profile.md`) Why: So the plan builds on what you already do.
-- How many days a week can you train, and when? (`fitness/profile.md`) Why: So sessions fit your week and calendar.
-- Any injuries or limits I should know about? (`fitness/profile.md`) Why: So I never plan anything that hurts.
+- What's your goal, and is there a date? A race, a weight, a sport, or just getting fitter. (`fitness/profile.md`, line "Goal:") Why: So the plan works back from it.
+- Any injuries or limits I should know about? (`fitness/profile.md`, line "Injuries and limits:") Why: So I never plan anything that hurts.
+- Where are you now? Just starting, doing sport now and then, training regularly, or training for something specific. (`fitness/profile.md`, line "Level:") Why: So the plan starts at your level.
+- How many days a week can you train, and when? (`fitness/profile.md`, line "Time:") Why: So sessions fit your week and calendar.
+- What do you do now, and how often? Running, gym, cycling, team sport. (`fitness/profile.md`, line "Sport:") Why: So the plan builds on what you already do.
 
 Ask the rest later, one or two at a time, when they first matter:
 
-- What equipment or gym do you have access to? (`fitness/profile.md`; when: the first plan)
-- Should I help with sports nutrition and check supplements you take? (`fitness/profile.md`; when: after the first weeks)
-- Do you use a watch or app I should read sessions from? (`fitness/profile.md`; when: the first logged session)
-- How do you like to log: a word after training, or a weekly check? (`fitness/profile.md`; when: the first session)
+- What equipment or gym do you have access to? (`fitness/profile.md`, line "Kit:"; when: the first plan)
+- Should I help with sports nutrition and check supplements you take? (`fitness/profile.md`, line "Food:"; when: after the first weeks)
+- Do you use a watch or app I should read sessions from? (`fitness/profile.md`, line "Devices:"; when: the first logged session)
+- How do you like to log: a word after training, or a weekly check? (`fitness/profile.md`, line "Logging:"; when: the first session)
 
 When asked about this skill, explain it in three short sentences:
 
 - What it does: I build a training plan to your goal and adjust it to how your sessions go, with food and recovery that fit.
 - What it needs to know: Your goal, your level, what you do now, when you can train, and any injuries.
 - What it does alone, and what waits for a yes: I plan, track and adjust by myself. I never replace your doctor, and I buy nothing without your yes.
+
+## What each job needs
+
+- **Training plan:** needs Goal, Injuries and limits, Level, Time; better with Sport, Kit, Devices.
+- **Sports nutrition:** needs Goal; better with Food.
+- **Logging:** needs nothing first; better with Logging, Devices.
+
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first. If Injuries and limits isn't known, say so in the first line of your answer, before the rest: the person must check for it, and the job gets more precise once you know. Each answer is one line in its file, starting with its label, like "Goal: …". When it changes, replace that line; never write a second one.

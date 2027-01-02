@@ -29,15 +29,18 @@ fitness/progress.md    weekly look, personal bests, test results
 # Fitness profile
 Yes to keep training details: 2027-01-04 (said)
 Goal: half marathon under 1:45 in April, and stronger legs (said)
-Sport: running 3x a week, gym 1x (said) · 4 years running
-Age 34 · height 168 cm · weight 61 kg (said, 2027-01)
+Level: training regularly, 4 years running (said)
+Sport: running 3x a week, gym 1x (said)
+Body: age 34 · height 168 cm · weight 61 kg (said, 2027-01)
 Bests: 10 km 49:30 (Oct 2026) · squat 60 kg x 5 (said)
 Time: Tue, Thu evenings, Sat morning, Sun long run (said)
 Kit: road shoes 600 km, gym at work (said)
-Injuries: left knee after long runs (said)
+Injuries and limits: left knee after long runs (said)
 Conditions and medicines: none (said)
-Food: vegetarian (said) · Supplements: none
+Food: vegetarian; help with sports nutrition; supplements: none (said)
 ```
+
+One line for each answer, starting with its label. When something changes, replace that line; never add a second one. When something isn't known yet, leave its line out: it shows what's still missing.
 
 ## Getting started
 

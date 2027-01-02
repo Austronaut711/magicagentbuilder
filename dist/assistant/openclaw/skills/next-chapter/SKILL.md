@@ -98,8 +98,8 @@ When the user turns this skill on, ask these, a few at a time, and skip any whos
 
 - What would your next chapter be? Or, if you don't know yet, what would you like to be different? (`nextchapter/compass.md`) Why: Your own words are the start; there's no wrong answer.
 - Where are you now, and how do you feel about it? Happy and wanting more, or unhappy and wanting a change? (`nextchapter/compass.md`) Why: So the steps fit where you really are.
-- How soon? Something to change quickly, a longer-term plan, or just thinking it through for now? (`nextchapter/compass.md`) Why: So I go at your pace.
 - What matters most to you right now? Time, money, security, meaning, people. (`nextchapter/compass.md`) Why: So the options fit your life.
+- How soon? Something to change quickly, a longer-term plan, or just thinking it through for now? (`nextchapter/compass.md`) Why: So I go at your pace.
 - How often would you like me to check in on this? (`nextchapter/compass.md`) Why: So it stays with you, without pressure.
 
 Ask the rest later, one or two at a time, when they first matter:
@@ -112,3 +112,9 @@ When asked about this skill, explain it in three short sentences:
 - What it does: I help you think a big change through and turn it into small steps, and check in so it doesn't get lost.
 - What it needs to know: What your next chapter might be, where you stand now, and how soon you want things to change.
 - What it does alone, and what waits for a yes: I think it through with you and check in. I never decide for you.
+
+## What each job needs
+
+- **Plan the next chapter:** needs What, Now, Matters; better with When, Skills, Tried, Checkins.
+
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first.

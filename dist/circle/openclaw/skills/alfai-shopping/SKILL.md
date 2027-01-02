@@ -223,13 +223,13 @@ Ask which of these areas they want: everyday, occasions, interests. Ask an area'
 When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
 - What do you buy online? Everyday things like groceries and refills, things for occasions, or things you're into, like fashion, tech or sport. (`shopping/profile.md`) Why: So I set up only what you need.
+- Should I buy only from verified, trusted shops, from shops you name, or from any shop, with a warning when one isn't verified? (`shopping/profile.md`) Why: So you decide how careful I am.
 - What runs out regularly? And may I reorder it on my own, within a limit per item? (`shopping/profile.md`; area: everyday) Why: So you never run out, and nothing is bought above your limit.
+- Would you like offers from trusted shops in the things you buy, and how often? (`shopping/profile.md`) Why: So you hear about good offers, never spam.
 - Any occasions coming up where you'll buy more than usual? (`shopping/profile.md`; area: occasions) Why: So I prepare in time.
 - Which brands do you prefer, and any you avoid? (`shopping/profile.md`; area: interests) Why: So picks fit you.
 - Your sizes, and at which brands they fit best? (`style/profile.md`; area: interests) Why: So things fit the first time.
-- Should I buy only from verified, trusted shops, from shops you name, or from any shop, with a warning when one isn't verified? (`shopping/profile.md`) Why: So you decide how careful I am.
 - How do you like deliveries? Fast, cheapest, a pickup point, or fewer parcels bundled together. (`shopping/profile.md`) Why: So delivery fits your day.
-- Would you like offers from trusted shops in the things you buy, and how often? (`shopping/profile.md`) Why: So you hear about good offers, never spam.
 - Do you have accounts or memberships at shops you use, like loyalty cards or member clubs? Names only. (`memory/accounts.md`) Why: So you always get member prices and points.
 - Would you be open to joining a shop's programme when it saves you money? I'd always ask first. (`shopping/profile.md`) Why: So you don't miss member discounts.
 
@@ -243,3 +243,11 @@ When asked about this skill, explain it in three short sentences:
 - What it does: I buy for you from trusted shops, compare offers, reorder what runs out, and use your member prices.
 - What it needs to know: What you buy, which shops you trust, how you like deliveries, and your shop accounts.
 - What it does alone, and what waits for a yes: I search and compare by myself. I buy only after your yes, or within limits you set for standing orders.
+
+## What each job needs
+
+- **Buy for you:** needs Kinds, Trust; better with Brands, Sizes, Delivery, Member cards, Join.
+- **Refills and groceries:** needs Refills; better with Groceries, Link.
+- **Offers:** needs Offers; better with Occasions.
+
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first.

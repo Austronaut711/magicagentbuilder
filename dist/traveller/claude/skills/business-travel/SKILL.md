@@ -130,3 +130,10 @@ When asked about this skill, explain it in three short sentences:
 - What it does: I plan work trips around your meetings and your company's rules, and collect every expense so the report is ready.
 - What it needs to know: Where you start from, your travel policy and approvals, how you hand in expenses, and your loyalty programmes.
 - What it does alone, and what waits for a yes: I search, plan and collect expenses by myself. I book only after your yes and within your policy, and I never pay.
+
+## What each job needs
+
+- **Plan a work trip:** needs Travel from, Policy; better with Loyalty, Seats, Places.
+- **Expenses:** needs Expenses; better with Cost centre.
+
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first.

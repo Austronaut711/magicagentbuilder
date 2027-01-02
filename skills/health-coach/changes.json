@@ -1,5 +1,13 @@
 [
   {
+    "date": "2027-01-02",
+    "what": [
+      "Knows what each job needs, and asks for the most important things first.",
+      "Does what it can with what it knows, says what's missing, and asks for it.",
+      "Keeps each answer in one line, so nothing is saved twice."
+    ]
+  },
+  {
     "date": "2027-01-01",
     "what": [
       "Shows the food plan as a card: the week by day, a recipe with a photo for each dish, and the shopping list to tick off.",

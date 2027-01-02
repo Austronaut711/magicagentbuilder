@@ -166,3 +166,10 @@ When asked about this skill, explain it in three short sentences:
 - What it does: I scan listings for what you want, tell you about new matches first, and plan viewings and applications.
 - What it needs to know: Where, rent or buy, the type and size, your budget and move date, then what's a must and what doesn't matter.
 - What it does alone, and what waits for a yes: I search, filter and plan by myself. I send inquiries or applications only after your yes.
+
+## What each job needs
+
+- **Search homes:** needs Where, Deal, Type, Size, Budget; better with When, Rent terms, Buy terms, Apartment, House, Checklist, Commute, Alerts.
+- **Apply for a home:** needs Deal; better with Documents.
+
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first.

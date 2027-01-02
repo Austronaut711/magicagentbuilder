@@ -22,10 +22,11 @@
       "why": "So everything I plan fits your place."
     },
     {
-      "key": "restaurant.areas",
-      "ask": "What would you most like to organise or improve? Daily planning, rotas, orders, stock, menu, events or receipts.",
+      "key": "restaurant.hours",
+      "ask": "What are your opening hours, and which days are busiest?",
+      "area": "rotas",
       "save": "restaurant/profile.md",
-      "why": "So we start where it helps most, and set up only that."
+      "why": "So the rota covers the busy times."
     },
     {
       "key": "restaurant.tasks",
@@ -42,13 +43,6 @@
       "why": "So I can build the rota the way your team works."
     },
     {
-      "key": "restaurant.hours",
-      "ask": "What are your opening hours, and which days are busiest?",
-      "area": "rotas",
-      "save": "restaurant/profile.md",
-      "why": "So the rota covers the busy times."
-    },
-    {
       "key": "restaurant.suppliers",
       "ask": "Who are your main suppliers, and how do you order? Phone, email, an app.",
       "area": "orders",
@@ -63,6 +57,19 @@
       "why": "So I can warn you before something runs out."
     },
     {
+      "key": "restaurant.accountant",
+      "ask": "How do receipts get to your accountant today?",
+      "area": "receipts",
+      "save": "restaurant/receipts.md",
+      "why": "So I collect them the way your accountant wants."
+    },
+    {
+      "key": "restaurant.areas",
+      "ask": "What would you most like to organise or improve? Daily planning, rotas, orders, stock, menu, events or receipts.",
+      "save": "restaurant/profile.md",
+      "why": "So we start where it helps most, and set up only that."
+    },
+    {
       "key": "restaurant.menu",
       "ask": "What's on your menu, and do you know your food costs per dish?",
       "area": "menu",
@@ -75,14 +82,52 @@
       "area": "events",
       "save": "restaurant/events.md",
       "why": "So I can handle inquiries and plan them."
-    },
-    {
-      "key": "restaurant.accountant",
-      "ask": "How do receipts get to your accountant today?",
-      "area": "receipts",
-      "save": "restaurant/receipts.md",
-      "why": "So I collect them the way your accountant wants."
     }
   ],
-  "later": []
+  "later": [],
+  "jobs": [
+    {
+      "name": "Daily running",
+      "must": [
+        "restaurant.place",
+        "restaurant.hours",
+        "restaurant.tasks"
+      ],
+      "more": [
+        "restaurant.areas"
+      ]
+    },
+    {
+      "name": "Rotas",
+      "must": [
+        "restaurant.staff",
+        "restaurant.hours"
+      ],
+      "more": []
+    },
+    {
+      "name": "Orders and stock",
+      "must": [
+        "restaurant.suppliers",
+        "restaurant.stock"
+      ],
+      "more": [
+        "restaurant.menu"
+      ]
+    },
+    {
+      "name": "Events",
+      "must": [],
+      "more": [
+        "restaurant.events"
+      ]
+    },
+    {
+      "name": "Receipts",
+      "must": [
+        "restaurant.accountant"
+      ],
+      "more": []
+    }
+  ]
 }

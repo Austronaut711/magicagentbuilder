@@ -104,5 +104,36 @@
       "only": "renting",
       "save": "homes/profile.md"
     }
+  ],
+  "jobs": [
+    {
+      "name": "Search homes",
+      "must": [
+        "homesearch.where",
+        "homesearch.deal",
+        "homesearch.type",
+        "homesearch.size",
+        "homesearch.budget"
+      ],
+      "more": [
+        "homesearch.when",
+        "homesearch.rent-terms",
+        "homesearch.buy-terms",
+        "homesearch.apartment",
+        "homesearch.house",
+        "homesearch.checklist",
+        "homesearch.commute",
+        "homesearch.alerts"
+      ]
+    },
+    {
+      "name": "Apply for a home",
+      "must": [
+        "homesearch.deal"
+      ],
+      "more": [
+        "homesearch.documents"
+      ]
+    }
   ]
 }

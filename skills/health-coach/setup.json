@@ -9,61 +9,74 @@
       "key": "health.goal",
       "ask": "What do you want to reach with your health, and what's the real reason behind it, in your own words? A date too, if you have one.",
       "save": "health/profile.md",
-      "why": "So everything works toward it, and I can remind you why when it gets hard."
+      "why": "So everything works toward it, and I can remind you why when it gets hard.",
+      "label": "Goal"
     },
     {
       "key": "health.yes",
       "ask": "To coach you I keep your health details in a separate health folder that only this skill reads. It never goes to shops or other people, and you can delete it any time. OK?",
       "save": "health/profile.md",
-      "why": "Nothing about your health is kept without your yes."
-    },
-    {
-      "key": "health.body",
-      "ask": "A few basics for the estimates: your age, height and weight, and whether I should estimate as a man or a woman. Skip any you'd rather not say.",
-      "save": "health/profile.md",
-      "why": "So calorie and activity numbers fit you."
-    },
-    {
-      "key": "health.day",
-      "ask": "What does a normal day look like? When you get up and go to bed, when and what you eat and drink, and how you move.",
-      "save": "health/profile.md",
-      "why": "So the plan starts from your real day."
+      "why": "Nothing about your health is kept without your yes.",
+      "label": "Yes to keep health details"
     },
     {
       "key": "health.food",
       "ask": "What do you like to eat and what not? Any allergies or intolerances, a diet you follow, and how much time you have to cook?",
       "save": "health/profile.md",
-      "why": "So every meal is one you'll actually eat."
+      "why": "So every meal is one you'll actually eat.",
+      "safety": true,
+      "label": "Food"
     },
     {
       "key": "health.care",
       "ask": "Anything I must take into account: a condition, medicines, or values that were off at your last check-up, like blood pressure, cholesterol, blood sugar, vitamin D or iron?",
       "save": "health/profile.md",
-      "why": "So nothing I suggest goes against it, and I can help improve what was off."
-    },
-    {
-      "key": "health.habits",
-      "ask": "How are sleep and stress for you right now? And alcohol or smoking, if either is part of your week?",
-      "save": "health/profile.md",
-      "why": "They often move energy and weight more than food does."
+      "why": "So nothing I suggest goes against it, and I can help improve what was off.",
+      "safety": true,
+      "label": "Conditions and medicines"
     },
     {
       "key": "health.home",
       "ask": "Who do you cook for, and does anyone at your table have an allergy or intolerance? Where do you buy your food, and roughly what do you spend on food a week?",
       "save": "health/profile.md",
-      "why": "So portions, recipes and the shopping list fit your home, your budget and everyone's allergies."
-    },
-    {
-      "key": "health.log",
-      "ask": "How would you like to log? A quick word after meals, a photo, or a weekly check-in.",
-      "save": "health/profile.md",
-      "why": "So logging takes seconds."
+      "why": "So portions, recipes and the shopping list fit your home, your budget and everyone's allergies.",
+      "safety": true,
+      "label": "Household"
     },
     {
       "key": "health.coaching",
       "ask": "Shall I coach you day by day: a small thing each morning and a quick check in the evening? Every day, weekdays with a lighter weekend, or weekdays only, and at what times?",
       "save": "health/coach.md",
-      "why": "Small daily steps are what make a goal stick."
+      "why": "Small daily steps are what make a goal stick.",
+      "label": "Coaching rhythm"
+    },
+    {
+      "key": "health.body",
+      "ask": "A few basics for the estimates: your age, height and weight, and whether I should estimate as a man or a woman. Skip any you'd rather not say.",
+      "save": "health/profile.md",
+      "why": "So calorie and activity numbers fit you.",
+      "label": "Body"
+    },
+    {
+      "key": "health.day",
+      "ask": "What does a normal day look like? When you get up and go to bed, when and what you eat and drink, and how you move.",
+      "save": "health/profile.md",
+      "why": "So the plan starts from your real day.",
+      "label": "Normal day"
+    },
+    {
+      "key": "health.habits",
+      "ask": "How are sleep and stress for you right now? And alcohol or smoking, if either is part of your week?",
+      "save": "health/profile.md",
+      "why": "They often move energy and weight more than food does.",
+      "label": "Sleep and habits"
+    },
+    {
+      "key": "health.log",
+      "ask": "How would you like to log? A quick word after meals, a photo, or a weekly check-in.",
+      "save": "health/profile.md",
+      "why": "So logging takes seconds.",
+      "label": "Logging"
     }
   ],
   "later": [
@@ -72,13 +85,67 @@
       "ask": "Would you like offers that fit your goal, like healthy food, a gym membership or a device? Which kinds?",
       "when": "after the first week",
       "save": "health/profile.md",
-      "why": "So you only hear about what helps. Shops never learn why."
+      "why": "So you only hear about what helps. Shops never learn why.",
+      "label": "Offers"
     },
     {
       "key": "health.devices",
       "ask": "Do you use a watch, scale or app I should read from?",
       "when": "the first week",
-      "save": "health/profile.md"
+      "save": "health/profile.md",
+      "label": "Devices"
+    }
+  ],
+  "jobs": [
+    {
+      "name": "Food plan",
+      "must": [
+        "health.goal",
+        "health.yes",
+        "health.food",
+        "health.care",
+        "health.home"
+      ],
+      "more": [
+        "health.body",
+        "health.day"
+      ]
+    },
+    {
+      "name": "Activity plan",
+      "must": [
+        "health.goal",
+        "health.yes",
+        "health.care"
+      ],
+      "more": [
+        "health.body",
+        "health.day",
+        "health.habits"
+      ]
+    },
+    {
+      "name": "Daily coaching",
+      "must": [
+        "health.goal",
+        "health.yes",
+        "health.coaching"
+      ],
+      "more": [
+        "health.habits",
+        "health.day",
+        "health.log"
+      ]
+    },
+    {
+      "name": "Weekly look",
+      "must": [
+        "health.goal"
+      ],
+      "more": [
+        "health.log",
+        "health.devices"
+      ]
     }
   ]
 }

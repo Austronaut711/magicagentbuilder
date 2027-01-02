@@ -93,3 +93,11 @@ When asked about this skill, explain it in three short sentences:
 - What it does: I help you save toward your goals, find better rates and fees you overpay, and explain your options. You decide.
 - What it needs to know: Your goal, your comfort with risk, and whether you want offers.
 - What it does alone, and what waits for a yes: I compare and explain by myself. I never move money or buy anything, and this isn't financial advice.
+
+## What each job needs
+
+- **Savings plan:** needs Goal, Risk; better with Monthly, Checkins, Accounts.
+- **Cut fees:** needs Fees; better with Accounts, Offers.
+- **Investing:** needs Risk, Residency; better with Entity, Investor, Professional.
+
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first.

@@ -524,8 +524,8 @@ Examples: `0 8 * * 6` is Saturdays at 08:00, `0 9 1 * *` is the 1st of each mont
 When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
 - Who lives with you? Names, and birthdays if they know them. A partner's wedding day and other days to remember. (`people/<name>.md`) Why: So I can plan with everyone in mind and remember their dates.
-- Is this for your private life only, or also for your work or business? (`profile.md`) Why: So I know whether to help with work things too.
 - What should I help you with most right now? (`memory.md`) Why: So I start with what matters most to you.
+- Is this for your private life only, or also for your work or business? (`profile.md`) Why: So I know whether to help with work things too.
 
 Ask the rest later, one or two at a time, when they first matter:
 
@@ -537,3 +537,9 @@ When asked about this skill, explain it in three short sentences:
 - What it does: I remember your people, your tastes, your home and your plans, so you never have to say things twice.
 - What it needs to know: Who lives with you and the people who matter, with their birthdays if you know them.
 - What it does alone, and what waits for a yes: I write down what you tell me. Patterns I notice I save only after you say yes, and you can see, change or delete everything.
+
+## What each job needs
+
+- **Know you:** needs Household, Goals; better with Work, Close, Recap.
+
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first.

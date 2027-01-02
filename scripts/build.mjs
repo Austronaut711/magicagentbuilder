@@ -54,6 +54,41 @@ function checkSetup(dir, s) {
       else savedAt.set(q.key, { dir, save: q.save });
     }
   }
+  // A label: the start of the one line that holds the answer in its file, like "Body:". Taken from the key if left out.
+  for (const q of [...(s.start ?? []), ...(s.later ?? [])]) {
+    if (q.label !== undefined && (typeof q.label !== "string" || !/^[A-Za-z][A-Za-z0-9 '-]{0,29}$/.test(q.label)))
+      out.push(`${dir}: setup ${q.key}: label must be 1-30 letters, digits, spaces`);
+    if (q.safety !== undefined && q.safety !== true) out.push(`${dir}: setup ${q.key}: safety can only be true`);
+  }
+  const labelled = [...(s.start ?? []), ...(s.later ?? [])].filter((q) => q.label !== undefined).length;
+  if (labelled && labelled !== (s.start ?? []).length + (s.later ?? []).length)
+    out.push(`${dir}: give every setup question a label, or none`);
+  // One line per answer: two questions of the skill that keep their answer in one file need two labels.
+  const lines = new Map();
+  for (const q of [...(s.start ?? []), ...(s.later ?? [])]) {
+    if (!KEY.test(q.key ?? "")) continue;
+    const at = `${q.save} ${labelOf(q).toLowerCase()}`;
+    if (lines.has(at)) out.push(`${dir}: setup ${q.key} and ${lines.get(at)} share the line "${labelOf(q)}:" in ${q.save}`);
+    else lines.set(at, q.key);
+  }
+  // jobs: what each job of the skill needs. "must" comes first in setup; "more" makes it better (owner, Jan 2, 2027).
+  if (s.jobs !== undefined) {
+    if (!Array.isArray(s.jobs) || s.jobs.length < 1 || s.jobs.length > 6) out.push(`${dir}: setup.jobs must list 1-6 jobs`);
+    const keys = new Set([...(s.start ?? []), ...(s.later ?? [])].map((q) => q.key));
+    for (const j of s.jobs ?? []) {
+      if (typeof j.name !== "string" || !j.name.trim() || j.name.length > 40) out.push(`${dir}: a job needs a name of 1-40 characters`);
+      if (!Array.isArray(j.must) || !Array.isArray(j.more) || j.must.length + j.more.length < 1)
+        out.push(`${dir}: job "${j.name}" needs must and more lists, not both empty`);
+      for (const k of [...(j.must ?? []), ...(j.more ?? [])])
+        if (!keys.has(k)) out.push(`${dir}: job "${j.name}": ${k} is not a question of this skill`);
+    }
+    // What a job must have comes before what it would like, in the start questions.
+    const must = new Set((s.jobs ?? []).flatMap((j) => j.must ?? []));
+    const start = (s.start ?? []).map((q) => q.key);
+    const lastMust = Math.max(-1, ...start.map((k, i) => (must.has(k) ? i : -1)));
+    const firstOther = start.findIndex((k) => !must.has(k));
+    if (firstOther >= 0 && firstOther < lastMust) out.push(`${dir}: setup.start must ask every job's must-haves first`);
+  }
   return out;
 }
 
@@ -162,16 +197,34 @@ function skillMd(fw, agent, skill) {
   return front + withFiles + setupSection(skill.setup);
 }
 
+/** The start of the one line that holds a question's answer in its file: its label, or its key ("health.body": "Body"). */
+function labelOf(q) {
+  return q.label ?? q.key.split(".")[1].replace(/-/g, " ").replace(/^./, (c) => c.toUpperCase());
+}
+
+/** How a skill works with what it knows: the same words for every host (owner, Jan 2, 2027). */
+function jobsSection(s) {
+  if (!s.jobs) return "";
+  const all = [...s.start, ...s.later];
+  const name = (k) => labelOf(all.find((q) => q.key === k));
+  const job = (j) =>
+    `- **${j.name}:** needs ${j.must.length ? j.must.map(name).join(", ") : "nothing first"}${j.more.length ? `; better with ${j.more.map(name).join(", ")}` : ""}.`;
+  const safety = all.filter((q) => q.safety).map(labelOf);
+  // Only a skill whose questions all have a label keeps one line per answer; the others keep their own layout.
+  const lined = all.every((q) => q.label);
+  return `\n\n## What each job needs\n\n${s.jobs.map(job).join("\n")}\n\nBefore a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first.${safety.length ? ` If ${safety.join(", ")} isn't known, say so in the first line of your answer, before the rest: the person must check for it, and the job gets more precise once you know.` : ""}${lined ? ` Each answer is one line in its file, starting with its label, like "${name(s.start[0].key)}: …". When it changes, replace that line; never write a second one.` : ""}`;
+}
+
 // For frameworks that only read the skill text: the setup questions as a short section.
 function setupSection(s) {
   if (!s) return "";
   const line = (q) =>
-    `- ${q.ask} (\`${q.save}\`${q.when ? `; when: ${q.when}` : ""}${q.only ? `; only if ${q.only}` : ""}${q.area ? `; area: ${q.area}` : ""})${q.why ? ` Why: ${q.why}` : ""}`;
+    `- ${q.ask} (\`${q.save}\`${q.label ? `, line "${q.label}:"` : ""}${q.when ? `; when: ${q.when}` : ""}${q.only ? `; only if ${q.only}` : ""}${q.area ? `; area: ${q.area}` : ""})${q.why ? ` Why: ${q.why}` : ""}`;
   const intro = s.intro ? `First say: "${s.intro}"\n\n` : "";
   const areas = s.areas
     ? `Ask which of these areas they want: ${s.areas.join(", ")}. Ask an area's questions only if they picked it. After each area, say what else you can do and offer it, until everything is set up or they say it's fine for now.\n\n`
     : "";
-  return `\n\n## Setting up\n\n${intro}${areas}When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:\n\n${s.start.map(line).join("\n")}\n\nAsk the rest later, one or two at a time, when they first matter:\n\n${s.later.map(line).join("\n")}\n\nWhen asked about this skill, explain it in three short sentences:\n\n- What it does: ${s.explain.does}\n- What it needs to know: ${s.explain.needs}\n- What it does alone, and what waits for a yes: ${s.explain.alone}`;
+  return `\n\n## Setting up\n\n${intro}${areas}When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:\n\n${s.start.map(line).join("\n")}\n\nAsk the rest later, one or two at a time, when they first matter:\n\n${s.later.map(line).join("\n")}\n\nWhen asked about this skill, explain it in three short sentences:\n\n- What it does: ${s.explain.does}\n- What it needs to know: ${s.explain.needs}\n- What it does alone, and what waits for a yes: ${s.explain.alone}${jobsSection(s)}`;
 }
 
 function copySkill(fw, agent, out) {

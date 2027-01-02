@@ -162,12 +162,12 @@ Ask which of these areas they want: tasks, meetings, follow-ups, focus. Ask an a
 When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
 - What do you do, and where? Your role, your team and your company. (`work/profile.md`) Why: So tasks, meetings and drafts fit your job.
+- Where do your tasks live today? A tool like Asana, ClickUp, Notion or Todoist, Microsoft To Do or Planner, Google Tasks, email, or just your head. (`work/tools.md`; area: tasks) Why: So I keep your tasks where you already look, not in a second list.
+- Which meetings repeat every week, and which do you need to prepare for? (`work/meetings.md`; area: meetings) Why: So prep notes are ready before they start.
 - What would help you most? Staying on top of tasks, getting through meetings, keeping promises, or protecting time to focus. (`work/profile.md`) Why: So we start where it helps most, and set up only that.
 - Which tools does your team use? Microsoft 365 with Outlook and Teams, Google Workspace, Slack, or mostly email. (`work/tools.md`) Why: So I read and draft in the places your work happens.
-- Where do your tasks live today? A tool like Asana, ClickUp, Notion or Todoist, Microsoft To Do or Planner, Google Tasks, email, or just your head. (`work/tools.md`; area: tasks) Why: So I keep your tasks where you already look, not in a second list.
 - What are your usual work hours? (`calendar/profile.md`) Why: So I plan inside your workday and keep evenings free.
 - When do you focus best, and how long a block helps? For example two hours in the morning. (`work/profile.md`; area: focus) Why: So I can keep that time free in your calendar.
-- Which meetings repeat every week, and which do you need to prepare for? (`work/meetings.md`; area: meetings) Why: So prep notes are ready before they start.
 - Should I look through your sent mail and chats for things you promised, and remind you before they're due? (`work/profile.md`; area: follow-ups) Why: So nothing you promised slips.
 
 Ask the rest later, one or two at a time, when they first matter:
@@ -182,3 +182,11 @@ When asked about this skill, explain it in three short sentences:
 - What it does: I help you with your workday: tasks from mail, chat and meetings, meeting prep and notes, promises you made and answers you're waiting for, focus time in your calendar, a short work brief and a weekly review.
 - What it needs to know: Your role, where your tasks live, which team tools you use, and your working hours. Only what the areas you pick need.
 - What it does alone, and what waits for a yes: I sort, plan and remind by myself. I send, post, accept or change nothing in your tools without your yes.
+
+## What each job needs
+
+- **Tasks and promises:** needs Role, Tasks where; better with Promises, Projects, People, Areas.
+- **Meetings and focus:** needs Meetings; better with Work hours, Focus, Team tools.
+- **Work brief and review:** needs nothing first; better with Brief, Review.
+
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first.

@@ -12,16 +12,16 @@
       "why": "So the list fits what you want."
     },
     {
-      "key": "growth.how",
-      "ask": "How do you like to learn? Reading, listening, video, or classes in person.",
-      "save": "growth/goals.md",
-      "why": "So I suggest the right formats."
-    },
-    {
       "key": "growth.time",
       "ask": "How much time do you have for it, per week roughly?",
       "save": "growth/goals.md",
       "why": "So the plan is realistic."
+    },
+    {
+      "key": "growth.how",
+      "ask": "How do you like to learn? Reading, listening, video, or classes in person.",
+      "save": "growth/goals.md",
+      "why": "So I suggest the right formats."
     }
   ],
   "later": [
@@ -42,6 +42,21 @@
       "ask": "How often should I check in on how it's going?",
       "when": "after the first week",
       "save": "growth/goals.md"
+    }
+  ],
+  "jobs": [
+    {
+      "name": "Learning plan",
+      "must": [
+        "growth.goal",
+        "growth.time"
+      ],
+      "more": [
+        "growth.how",
+        "growth.languages",
+        "growth.budget",
+        "growth.checkins"
+      ]
     }
   ]
 }

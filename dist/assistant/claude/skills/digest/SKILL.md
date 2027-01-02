@@ -101,3 +101,9 @@ When asked about this skill, explain it in three short sentences:
 - What it does: I bring you a personal read on what interests you: stories, reviews and news, with one surprise.
 - What it needs to know: Your topics, when you want to read, and the sources you trust or avoid.
 - What it does alone, and what waits for a yes: I read, pick and summarise by myself. I never post, subscribe or buy.
+
+## What each job needs
+
+- **Your digest:** needs Topics, Rhythm; better with Sources, Discover, Language, Form.
+
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first.

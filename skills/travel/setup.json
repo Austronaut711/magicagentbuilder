@@ -121,5 +121,47 @@
       "when": "after a few trips",
       "save": "travel/profile.md"
     }
+  ],
+  "jobs": [
+    {
+      "name": "Plan a trip",
+      "must": [
+        "you.travel-from",
+        "travel.with"
+      ],
+      "more": [
+        "travel.how",
+        "travel.stay",
+        "travel.where",
+        "travel.rooms",
+        "travel.terms",
+        "travel.kind",
+        "travel.car",
+        "travel.there"
+      ]
+    },
+    {
+      "name": "Flights",
+      "must": [
+        "you.travel-from"
+      ],
+      "more": [
+        "travel.first",
+        "travel.hours",
+        "travel.class",
+        "travel.airlines",
+        "travel.airports",
+        "travel.loyalty"
+      ]
+    },
+    {
+      "name": "Trip ideas",
+      "must": [],
+      "more": [
+        "travel.places",
+        "travel.ideas",
+        "travel.second-home"
+      ]
+    }
   ]
 }

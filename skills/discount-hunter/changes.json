@@ -1,5 +1,13 @@
 [
   {
+    "date": "2027-01-02",
+    "what": [
+      "Knows what each job needs, and asks for the most important things first.",
+      "Does what it can with what it knows, says what's missing, and asks for it.",
+      "Keeps each answer in one line, so nothing is saved twice."
+    ]
+  },
+  {
     "date": "2026-12-24",
     "what": [
       "Asks its first setup questions one by one, each with why it asks."

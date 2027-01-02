@@ -110,3 +110,10 @@ When asked about this skill, explain it in three short sentences:
 - What it does: I track your orders, catch return deadlines, prepare returns and chase refunds until the money is back.
 - What it needs to know: Where you shop, whether I may read order mails, and whether you often send things back.
 - What it does alone, and what waits for a yes: I track, prepare and remind by myself. I send claims or messages only after your yes.
+
+## What each job needs
+
+- **Track returns:** needs Shops; better with Inbox, Often, Remind, Refund.
+- **Warranties:** needs nothing first; better with Warranty.
+
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first.

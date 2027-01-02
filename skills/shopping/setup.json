@@ -18,11 +18,23 @@
       "why": "So I set up only what you need."
     },
     {
+      "key": "shop.trust",
+      "ask": "Should I buy only from verified, trusted shops, from shops you name, or from any shop, with a warning when one isn't verified?",
+      "save": "shopping/profile.md",
+      "why": "So you decide how careful I am."
+    },
+    {
       "key": "shop.refills",
       "ask": "What runs out regularly? And may I reorder it on my own, within a limit per item?",
       "area": "everyday",
       "save": "shopping/profile.md",
       "why": "So you never run out, and nothing is bought above your limit."
+    },
+    {
+      "key": "shop.offers",
+      "ask": "Would you like offers from trusted shops in the things you buy, and how often?",
+      "save": "shopping/profile.md",
+      "why": "So you hear about good offers, never spam."
     },
     {
       "key": "deals.occasions",
@@ -46,22 +58,10 @@
       "why": "So things fit the first time."
     },
     {
-      "key": "shop.trust",
-      "ask": "Should I buy only from verified, trusted shops, from shops you name, or from any shop, with a warning when one isn't verified?",
-      "save": "shopping/profile.md",
-      "why": "So you decide how careful I am."
-    },
-    {
       "key": "shop.delivery",
       "ask": "How do you like deliveries? Fast, cheapest, a pickup point, or fewer parcels bundled together.",
       "save": "shopping/profile.md",
       "why": "So delivery fits your day."
-    },
-    {
-      "key": "shop.offers",
-      "ask": "Would you like offers from trusted shops in the things you buy, and how often?",
-      "save": "shopping/profile.md",
-      "why": "So you hear about good offers, never spam."
     },
     {
       "key": "you.member-cards",
@@ -89,6 +89,41 @@
       "ask": "Want to link a shop account, so I can see your points, orders and member prices? You sign in on the shop's own page; I never see your password.",
       "when": "the first purchase at a shop where they have an account",
       "save": "shopping/profile.md"
+    }
+  ],
+  "jobs": [
+    {
+      "name": "Buy for you",
+      "must": [
+        "shop.kinds",
+        "shop.trust"
+      ],
+      "more": [
+        "you.brands",
+        "you.sizes",
+        "shop.delivery",
+        "you.member-cards",
+        "shop.join"
+      ]
+    },
+    {
+      "name": "Refills and groceries",
+      "must": [
+        "shop.refills"
+      ],
+      "more": [
+        "shop.groceries",
+        "shop.link"
+      ]
+    },
+    {
+      "name": "Offers",
+      "must": [
+        "shop.offers"
+      ],
+      "more": [
+        "deals.occasions"
+      ]
     }
   ]
 }

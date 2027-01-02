@@ -43,5 +43,20 @@
       "when": "after the first few suggestions",
       "save": "whats-on/profile.md"
     }
+  ],
+  "jobs": [
+    {
+      "name": "Ideas for going out",
+      "must": [
+        "whatson.kinds"
+      ],
+      "more": [
+        "whatson.music",
+        "whatson.sport",
+        "whatson.art",
+        "whatson.distance",
+        "whatson.often"
+      ]
+    }
   ]
 }

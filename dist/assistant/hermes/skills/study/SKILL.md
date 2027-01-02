@@ -119,12 +119,12 @@ Ask which of these areas they want: deadlines, exams, understanding, motivation.
 
 When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
-- Where would help make the biggest difference for you? Staying on top of deadlines, revising for exams, understanding the material, or keeping motivated? (`study/profile.md`) Why: So we start where it helps you most.
 - What are you studying, and where? (`study/profile.md`) Why: So I know your subjects and your courses.
 - When are your exams and big deadlines? (`study/deadlines.md`; area: deadlines) Why: So I can plan back from them.
+- How many hours a week can you study, and when? (`study/profile.md`; area: exams) Why: So the plan fits your week.
+- Where would help make the biggest difference for you? Staying on top of deadlines, revising for exams, understanding the material, or keeping motivated? (`study/profile.md`) Why: So we start where it helps you most.
 - Which exams are coming, and which topics feel hardest? (`study/plan.md`; area: exams) Why: So revision starts with what you need most.
 - How do you study best? Flashcards, summaries, quizzes, or in a group. (`study/profile.md`; area: understanding) Why: So I prepare it that way.
-- How many hours a week can you study, and when? (`study/profile.md`; area: exams) Why: So the plan fits your week.
 - What usually gets in the way, and what helps you keep going? (`study/profile.md`; area: motivation) Why: So I check in the way that helps you.
 
 Ask the rest later, one or two at a time, when they first matter:
@@ -137,3 +137,9 @@ When asked about this skill, explain it in three short sentences:
 - What it does: I put your exams and deadlines in your calendar, plan revision back from each exam, make flashcards and quiz you.
 - What it needs to know: Where you need help, what you study, your exam dates, and how you study best.
 - What it does alone, and what waits for a yes: I plan, remind and quiz by myself. I submit or send nothing without your yes.
+
+## What each job needs
+
+- **Study plan:** needs What, Dates, Time; better with Exams, How, Motivation, Help, Partners, Portal.
+
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first.

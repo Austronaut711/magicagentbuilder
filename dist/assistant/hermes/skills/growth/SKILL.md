@@ -109,8 +109,8 @@ The schedule can be a cron expression such as `0 8 * * 6` (Saturdays at 08:00) o
 When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
 - What do you want to grow in? Becoming better at your job, a new skill, a habit, or understanding something more deeply. (`growth/goals.md`) Why: So the list fits what you want.
-- How do you like to learn? Reading, listening, video, or classes in person. (`growth/goals.md`) Why: So I suggest the right formats.
 - How much time do you have for it, per week roughly? (`growth/goals.md`) Why: So the plan is realistic.
+- How do you like to learn? Reading, listening, video, or classes in person. (`growth/goals.md`) Why: So I suggest the right formats.
 
 Ask the rest later, one or two at a time, when they first matter:
 
@@ -123,3 +123,9 @@ When asked about this skill, explain it in three short sentences:
 - What it does: I turn what you want to grow in into a list of books, podcasts, courses and classes, fitted to your time.
 - What it needs to know: What you want to grow in, how you like to learn, and how much time you have.
 - What it does alone, and what waits for a yes: I find, plan and check in by myself. I sign up or buy nothing without your yes.
+
+## What each job needs
+
+- **Learning plan:** needs Goal, Time; better with How, Languages, Budget, Checkins.
+
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first.

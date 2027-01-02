@@ -19,6 +19,20 @@
       "why": "So tasks, meetings and drafts fit your job."
     },
     {
+      "key": "work.tasks-where",
+      "ask": "Where do your tasks live today? A tool like Asana, ClickUp, Notion or Todoist, Microsoft To Do or Planner, Google Tasks, email, or just your head.",
+      "area": "tasks",
+      "save": "work/tools.md",
+      "why": "So I keep your tasks where you already look, not in a second list."
+    },
+    {
+      "key": "work.meetings",
+      "ask": "Which meetings repeat every week, and which do you need to prepare for?",
+      "area": "meetings",
+      "save": "work/meetings.md",
+      "why": "So prep notes are ready before they start."
+    },
+    {
       "key": "work.areas",
       "ask": "What would help you most? Staying on top of tasks, getting through meetings, keeping promises, or protecting time to focus.",
       "save": "work/profile.md",
@@ -29,13 +43,6 @@
       "ask": "Which tools does your team use? Microsoft 365 with Outlook and Teams, Google Workspace, Slack, or mostly email.",
       "save": "work/tools.md",
       "why": "So I read and draft in the places your work happens."
-    },
-    {
-      "key": "work.tasks-where",
-      "ask": "Where do your tasks live today? A tool like Asana, ClickUp, Notion or Todoist, Microsoft To Do or Planner, Google Tasks, email, or just your head.",
-      "area": "tasks",
-      "save": "work/tools.md",
-      "why": "So I keep your tasks where you already look, not in a second list."
     },
     {
       "key": "calendar.work-hours",
@@ -49,13 +56,6 @@
       "area": "focus",
       "save": "work/profile.md",
       "why": "So I can keep that time free in your calendar."
-    },
-    {
-      "key": "work.meetings",
-      "ask": "Which meetings repeat every week, and which do you need to prepare for?",
-      "area": "meetings",
-      "save": "work/meetings.md",
-      "why": "So prep notes are ready before they start."
     },
     {
       "key": "work.promises",
@@ -92,6 +92,40 @@
       "ask": "Should I go through the week with you on Fridays: what's done, what's open, what's next week?",
       "when": "after the first week",
       "save": "work/profile.md"
+    }
+  ],
+  "jobs": [
+    {
+      "name": "Tasks and promises",
+      "must": [
+        "work.role",
+        "work.tasks-where"
+      ],
+      "more": [
+        "work.promises",
+        "work.projects",
+        "work.people",
+        "work.areas"
+      ]
+    },
+    {
+      "name": "Meetings and focus",
+      "must": [
+        "work.meetings"
+      ],
+      "more": [
+        "calendar.work-hours",
+        "work.focus",
+        "work.team-tools"
+      ]
+    },
+    {
+      "name": "Work brief and review",
+      "must": [],
+      "more": [
+        "work.brief",
+        "work.review"
+      ]
     }
   ]
 }

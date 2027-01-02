@@ -43,5 +43,26 @@
       "when": "the first return",
       "save": "claims/profile.md"
     }
+  ],
+  "jobs": [
+    {
+      "name": "Track returns",
+      "must": [
+        "claims.shops"
+      ],
+      "more": [
+        "claims.inbox",
+        "claims.often",
+        "claims.remind",
+        "claims.refund"
+      ]
+    },
+    {
+      "name": "Warranties",
+      "must": [],
+      "more": [
+        "claims.warranty"
+      ]
+    }
   ]
 }

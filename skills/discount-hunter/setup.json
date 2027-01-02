@@ -12,6 +12,12 @@
       "why": "So I watch exactly what you buy."
     },
     {
+      "key": "deals.waiting",
+      "ask": "Anything specific you're waiting for, and at what price would you be happy?",
+      "save": "deals/watchlist.md",
+      "why": "So I can start watching it right away."
+    },
+    {
       "key": "you.brands",
       "ask": "Which brands do you prefer, and any you avoid?",
       "save": "shopping/profile.md",
@@ -22,12 +28,6 @@
       "ask": "Which shops do you like to buy from, and any you avoid?",
       "save": "shopping/profile.md",
       "why": "So I check the shops you trust first."
-    },
-    {
-      "key": "deals.waiting",
-      "ask": "Anything specific you're waiting for, and at what price would you be happy?",
-      "save": "deals/watchlist.md",
-      "why": "So I can start watching it right away."
     },
     {
       "key": "you.member-cards",
@@ -60,6 +60,31 @@
       "ask": "Anything you refill regularly that I should catch on sale?",
       "when": "the first refill",
       "save": "deals/watchlist.md"
+    }
+  ],
+  "jobs": [
+    {
+      "name": "Find deals",
+      "must": [
+        "deals.categories"
+      ],
+      "more": [
+        "you.brands",
+        "you.shops",
+        "deals.rhythm",
+        "you.member-cards",
+        "deals.occasions",
+        "deals.offers"
+      ]
+    },
+    {
+      "name": "Watch a price",
+      "must": [
+        "deals.waiting"
+      ],
+      "more": [
+        "deals.refills"
+      ]
     }
   ]
 }

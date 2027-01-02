@@ -125,8 +125,8 @@ You can't create a recurring schedule from inside this skill. Give the user the 
 When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
 - Who lives with you? (`family/profile.md`) Why: So I can plan with everyone in mind and remember their dates.
-- Do you live in a house or an apartment? (`memory/home.md`) Why: So household tips and reminders fit your home.
 - What should I plan for the household: groceries, household things, a cleaner, gardener, nanny, pets? (`family/profile.md`) Why: So I only take on what you want help with.
+- Do you live in a house or an apartment? (`memory/home.md`) Why: So household tips and reminders fit your home.
 
 Ask the rest later, one or two at a time, when they first matter:
 
@@ -142,3 +142,9 @@ When asked about this skill, explain it in three short sentences:
 - What it does: I organise your household: lists, school dates, birthdays, who drives where, and the helpers you rely on.
 - What it needs to know: Who lives with you, what kind of home it is, and what you want me to take care of.
 - What it does alone, and what waits for a yes: I keep lists and dates and remind you by myself. Orders, bookings and messages to others wait for your yes.
+
+## What each job needs
+
+- **Run the household:** needs Household, Organise; better with Type, Kids, Bills, Contracts, Seasonal, Garden, Hive.
+
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first.

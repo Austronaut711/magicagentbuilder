@@ -49,5 +49,21 @@
       "when": "the first flight",
       "save": "travel/profile.md"
     }
+  ],
+  "jobs": [
+    {
+      "name": "Find flights",
+      "must": [
+        "you.travel-from"
+      ],
+      "more": [
+        "travel.first",
+        "travel.hours",
+        "travel.class",
+        "travel.airlines",
+        "travel.airports",
+        "travel.loyalty"
+      ]
+    }
   ]
 }

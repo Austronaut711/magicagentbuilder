@@ -61,5 +61,23 @@
       "why": "So I know your taste without asking so much."
     }
   ],
-  "later": []
+  "later": [],
+  "jobs": [
+    {
+      "name": "Ideas for you",
+      "must": [
+        "passions.what"
+      ],
+      "more": [
+        "passions.favourites",
+        "passions.do",
+        "passions.reach",
+        "passions.budget",
+        "passions.with",
+        "passions.get",
+        "passions.sources",
+        "passions.often"
+      ]
+    }
+  ]
 }
