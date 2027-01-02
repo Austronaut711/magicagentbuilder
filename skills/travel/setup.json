@@ -7,24 +7,28 @@
   "start": [
     {
       "key": "you.travel-from",
+      "label": "Travel from",
       "ask": "Where do you usually start your trips from? Your home airport or station, or several.",
       "save": "profile.md",
       "why": "So I search from the right place every time."
     },
     {
       "key": "travel.with",
+      "label": "Travels with",
       "ask": "Do you usually travel alone, with family or with friends?",
       "save": "travel/profile.md",
       "why": "So I search for the right number of seats and rooms."
     },
     {
       "key": "travel.how",
+      "label": "How I travel",
       "ask": "Do you prefer plane, train, bus or car?",
       "save": "travel/profile.md",
       "why": "So I look for the way you like to travel first."
     },
     {
       "key": "travel.loyalty",
+      "label": "Loyalty",
       "ask": "Any loyalty cards, like Miles & More or a hotel chain? Names only, never numbers.",
       "save": "memory/accounts.md",
       "why": "So you collect points and get your status perks. Names only, never numbers."
@@ -33,90 +37,105 @@
   "later": [
     {
       "key": "travel.stay",
+      "label": "Stay",
       "ask": "Hotel, apartment, or something like camping? How many stars?",
       "when": "the first trip",
       "save": "travel/profile.md"
     },
     {
       "key": "travel.where",
+      "label": "Where to stay",
       "ask": "Where do you like to stay: right in the middle, in a quiet quarter close by, or outside with more space?",
       "when": "the first hotel",
       "save": "travel/profile.md"
     },
     {
       "key": "travel.rooms",
+      "label": "Rooms",
       "ask": "With family: one family room or separate rooms?",
       "when": "the first family trip",
       "save": "travel/profile.md"
     },
     {
       "key": "travel.terms",
+      "label": "Booking terms",
       "ask": "In a hotel, do you usually want breakfast, and to be able to cancel for free even if it costs a bit more?",
       "when": "the first hotel",
       "save": "travel/profile.md"
     },
     {
       "key": "travel.class",
+      "label": "How I fly",
       "ask": "How do you like to fly: which class, nonstop or with a stop, hand luggage or checked bags?",
       "when": "the first flight or train",
       "save": "travel/profile.md"
     },
     {
       "key": "travel.first",
+      "label": "What comes first",
       "ask": "What comes first for you: the cheapest flight, the quickest, or the best mix of both?",
       "when": "the first flight",
       "save": "travel/profile.md"
     },
     {
       "key": "travel.hours",
+      "label": "Flight hours",
       "ask": "Any hours you'd rather not fly? Early mornings, nights, or landing late?",
       "when": "the first flight",
       "save": "travel/profile.md"
     },
     {
       "key": "travel.airlines",
+      "label": "Airlines",
       "ask": "Airlines you like to fly with, and ones you'd rather not?",
       "when": "the first flight",
       "save": "travel/profile.md"
     },
     {
       "key": "travel.airports",
+      "label": "Airports",
       "ask": "Which airports can you use, and how long does it take you to get there?",
       "when": "the first flight",
       "save": "travel/profile.md"
     },
     {
       "key": "travel.kind",
+      "label": "Kind of trip",
       "ask": "City, beach, nature or sport holidays?",
       "when": "the first holiday idea",
       "save": "travel/profile.md"
     },
     {
       "key": "travel.there",
+      "label": "Things to do",
       "ask": "Should I look for things to do, events and places to eat at your destination?",
       "when": "the first trip",
       "save": "travel/profile.md"
     },
     {
       "key": "travel.car",
+      "label": "Rental car",
       "ask": "Should I always look for a rental car too?",
       "when": "the first trip",
       "save": "travel/profile.md"
     },
     {
       "key": "travel.second-home",
+      "label": "Second home",
       "ask": "Do you have a second home or a place you often go to? How often?",
       "when": "after a few trips",
       "save": "travel/profile.md"
     },
     {
       "key": "travel.places",
+      "label": "Places",
       "ask": "Places you'd love to see, and places you never want to go again?",
       "when": "after a few trips",
       "save": "travel/wishlist.md"
     },
     {
       "key": "travel.ideas",
+      "label": "Trip ideas",
       "ask": "Should I send you trip ideas and offers on my own? How often?",
       "when": "after a few trips",
       "save": "travel/profile.md"

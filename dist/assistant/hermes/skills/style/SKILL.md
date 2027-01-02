@@ -147,15 +147,15 @@ The schedule can be a cron expression such as `0 8 * * 6` (Saturdays at 08:00) o
 
 When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
-- How would you describe your style? Or show me a few photos of outfits you like. (`style/profile.md`) Why: So picks fit you.
-- What are your sizes for tops, trousers and shoes, and at which brands do they fit best? (`style/profile.md`) Why: So things fit the first time, and fewer go back.
-- Should I do a check before each season of what you have and what's missing? (`style/profile.md`) Why: So you buy what you really need.
-- What's your budget for clothes, roughly per season or per piece? (`style/profile.md`) Why: So ideas fit what you want to spend.
+- How would you describe your style? Or show me a few photos of outfits you like. (`style/profile.md`, line "Style:") Why: So picks fit you.
+- What are your sizes for tops, trousers and shoes, and at which brands do they fit best? (`style/profile.md`, line "Sizes:") Why: So things fit the first time, and fewer go back.
+- Should I do a check before each season of what you have and what's missing? (`style/profile.md`, line "Season check:") Why: So you buy what you really need.
+- What's your budget for clothes, roughly per season or per piece? (`style/profile.md`, line "Budget:") Why: So ideas fit what you want to spend.
 
 Ask the rest later, one or two at a time, when they first matter:
 
-- Colours that suit you, or that you never wear? (`style/profile.md`; when: the first picks)
-- Occasions you dress for, like work, events or sport? (`style/profile.md`; when: the first picks)
+- Colours that suit you, or that you never wear? (`style/profile.md`, line "Colours:"; when: the first picks)
+- Occasions you dress for, like work, events or sport? (`style/profile.md`, line "Occasions:"; when: the first picks)
 
 When asked about this skill, explain it in three short sentences:
 
@@ -165,7 +165,7 @@ When asked about this skill, explain it in three short sentences:
 
 ## What each job needs
 
-- **Outfits and buying:** needs Look, Sizes; better with Budget, Colours, Occasions.
-- **Season check:** needs Season.
+- **Outfits and buying:** needs Style, Sizes; better with Budget, Colours, Occasions.
+- **Season check:** needs Season check.
 
-Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first.
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first. Each answer is one line in its file, starting with its label, like "Style: …". When it changes, replace that line; never write a second one.

@@ -183,22 +183,22 @@ First say: "I can take care of a lot around your car: service and inspection dat
 
 When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
-- Which car or cars do you have? Make, model, and petrol, diesel, hybrid or electric. (`mobility/vehicles.md`) Why: So reminders, fuel or charging fit each car.
-- When are the next service and inspection due, and roughly how many kilometres is it on? (`mobility/vehicles.md`) Why: So I can remind you in time. Service often goes by kilometres.
-- What do you pay for the car regularly? Leasing or a loan, tax, insurance, and when each is due. (`mobility/vehicles.md`) Why: So I remind you before each payment and show what the car costs you.
-- Do you also use the car for work? (`mobility/profile.md`) Why: So I can keep a logbook and split costs between work and private.
-- Which countries do you drive in? (`mobility/profile.md`) Why: So vignettes and toll passes never run out.
+- Which car or cars do you have? Make, model, and petrol, diesel, hybrid or electric. (`mobility/vehicles.md`, line "Vehicles:") Why: So reminders, fuel or charging fit each car.
+- When are the next service and inspection due, and roughly how many kilometres is it on? (`mobility/vehicles.md`, line "Service and inspection:") Why: So I can remind you in time. Service often goes by kilometres.
+- What do you pay for the car regularly? Leasing or a loan, tax, insurance, and when each is due. (`mobility/vehicles.md`, line "Costs:") Why: So I remind you before each payment and show what the car costs you.
+- Do you also use the car for work? (`mobility/profile.md`, line "For work:") Why: So I can keep a logbook and split costs between work and private.
+- Which countries do you drive in? (`mobility/profile.md`, line "Countries:") Why: So vignettes and toll passes never run out.
 
 Ask the rest later, one or two at a time, when they first matter:
 
-- How do you usually get around: car, public transport, taxi or ride app, bike, or a mix? (`profile.md`; when: the first trip plan) Why: So I plan rides and when to leave the way you travel.
-- How should I log work trips: you tell me, or I suggest them from your calendar to confirm? (`mobility/profile.md`; when: the first work trip; only if they use the car for work)
-- Summer and winter tyres: which size, and where are they stored? (`mobility/vehicles.md`; when: before the tyre change season)
-- Where do you park at home and at work? Any resident permit? (`mobility/profile.md`; when: the first parking question)
-- Which fuel or charging cards or apps do you use? Names only. (`memory/accounts.md`; when: the first fuel or charging question)
-- Should I pick up car bills from your mail, like tax, leasing or insurance? (`mobility/profile.md`; when: the first car bill; only if the inbox is connected)
-- For rentals: what size of car do you usually need? (`mobility/profile.md`; when: the first rental)
-- Do you have a transit pass or monthly ticket? (`mobility/profile.md`; when: the first public transport question)
+- How do you usually get around: car, public transport, taxi or ride app, bike, or a mix? (`profile.md`, line "Getting around:"; when: the first trip plan) Why: So I plan rides and when to leave the way you travel.
+- How should I log work trips: you tell me, or I suggest them from your calendar to confirm? (`mobility/profile.md`, line "Logbook:"; when: the first work trip; only if they use the car for work)
+- Summer and winter tyres: which size, and where are they stored? (`mobility/vehicles.md`, line "Tyres:"; when: before the tyre change season)
+- Where do you park at home and at work? Any resident permit? (`mobility/profile.md`, line "Parking:"; when: the first parking question)
+- Which fuel or charging cards or apps do you use? Names only. (`memory/accounts.md`, line "Fuel and charging:"; when: the first fuel or charging question)
+- Should I pick up car bills from your mail, like tax, leasing or insurance? (`mobility/profile.md`, line "Car bills:"; when: the first car bill; only if the inbox is connected)
+- For rentals: what size of car do you usually need? (`mobility/profile.md`, line "Rentals:"; when: the first rental)
+- Do you have a transit pass or monthly ticket? (`mobility/profile.md`, line "Transit pass:"; when: the first public transport question)
 
 When asked about this skill, explain it in three short sentences:
 
@@ -208,9 +208,9 @@ When asked about this skill, explain it in three short sentences:
 
 ## What each job needs
 
-- **Service and inspection:** needs Vehicles, Due; better with Countries, Tyres.
-- **Car costs:** needs Vehicles, Costs; better with Bills.
-- **Work trips:** needs Business; better with Logbook.
-- **Getting around:** needs Getting around; better with Parking, Fuel, Pass, Rental.
+- **Service and inspection:** needs Vehicles, Service and inspection; better with Countries, Tyres.
+- **Car costs:** needs Vehicles, Costs; better with Car bills.
+- **Work trips:** needs For work; better with Logbook.
+- **Getting around:** needs Getting around; better with Parking, Fuel and charging, Transit pass, Rentals.
 
-Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first.
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first. Each answer is one line in its file, starting with its label, like "Vehicles: …". When it changes, replace that line; never write a second one.

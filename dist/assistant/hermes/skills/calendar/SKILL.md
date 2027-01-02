@@ -65,13 +65,13 @@ Call tool: <e.g. Google Meet>
 
 When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
-- Should I connect your calendar, or keep my own for you? (Skip this if one is already connected.) (`calendar/profile.md`) Why: So I can find free times and spot clashes in your real calendar.
+- Should I connect your calendar, or keep my own for you? (Skip this if one is already connected.) (`calendar/profile.md`, line "Calendar:") Why: So I can find free times and spot clashes in your real calendar.
 
 Ask the rest later, one or two at a time, when they first matter:
 
-- What are your usual work hours? (`calendar/profile.md`; when: the first time you plan a meeting)
-- Is there time I should always keep free, like lunch or sport? (`calendar/profile.md`; when: the first clash or busy week)
-- How early should I remind you before an appointment? (`calendar/profile.md`; when: the first reminder)
+- What are your usual work hours? (`calendar/profile.md`, line "Work hours:"; when: the first time you plan a meeting)
+- Is there time I should always keep free, like lunch or sport? (`calendar/profile.md`, line "Keep free:"; when: the first clash or busy week)
+- How early should I remind you before an appointment? (`calendar/profile.md`, line "Reminders:"; when: the first reminder)
 
 When asked about this skill, explain it in three short sentences:
 
@@ -81,6 +81,6 @@ When asked about this skill, explain it in three short sentences:
 
 ## What each job needs
 
-- **Keep the calendar:** needs Source; better with Work hours, Keep free, Lead time.
+- **Keep the calendar:** needs Calendar; better with Work hours, Keep free, Reminders.
 
-Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first.
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first. Each answer is one line in its file, starting with its label, like "Calendar: …". When it changes, replace that line; never write a second one.

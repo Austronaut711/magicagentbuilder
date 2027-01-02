@@ -61,13 +61,13 @@ Save drafts in mail account: no
 
 When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
-- Should I connect your mail now, or later? (Skip this if it's already connected.) (`inbox/profile.md`) Why: So I can sort your real mail and draft replies.
+- Should I connect your mail now, or later? (Skip this if it's already connected.) (`inbox/profile.md`, line "Mail:") Why: So I can sort your real mail and draft replies.
 
 Ask the rest later, one or two at a time, when they first matter:
 
-- Whose mails should I always bring to you first? (`inbox/profile.md`; when: the first sorted inbox)
-- Which mails can wait for the weekly round-up, like newsletters? (`inbox/profile.md`; when: after a week of mail)
-- Should I keep track of bills that come in and remind you to pay them? (`inbox/profile.md`; when: the first bill)
+- Whose mails should I always bring to you first? (`inbox/profile.md`, line "Bring first:"; when: the first sorted inbox)
+- Which mails can wait for the weekly round-up, like newsletters? (`inbox/profile.md`, line "Can wait:"; when: after a week of mail)
+- Should I keep track of bills that come in and remind you to pay them? (`inbox/profile.md`, line "Bills:"; when: the first bill)
 
 When asked about this skill, explain it in three short sentences:
 
@@ -77,6 +77,6 @@ When asked about this skill, explain it in three short sentences:
 
 ## What each job needs
 
-- **Sort the inbox:** needs Source; better with Vip, Can wait, Bills.
+- **Sort the inbox:** needs Mail; better with Bring first, Can wait, Bills.
 
-Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first.
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first. Each answer is one line in its file, starting with its label, like "Mail: …". When it changes, replace that line; never write a second one.

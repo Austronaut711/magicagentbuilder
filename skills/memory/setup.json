@@ -7,18 +7,21 @@
   "start": [
     {
       "key": "people.household",
+      "label": "Lives with me",
       "ask": "Who lives with you? Names, and birthdays if they know them. A partner's wedding day and other days to remember.",
       "save": "people/<name>.md",
       "why": "So I can plan with everyone in mind and remember their dates."
     },
     {
       "key": "you.goals",
+      "label": "Help with",
       "ask": "What should I help you with most right now?",
       "save": "memory.md",
       "why": "So I start with what matters most to you."
     },
     {
       "key": "you.work",
+      "label": "Work",
       "ask": "Is this for your private life only, or also for your work or business?",
       "save": "profile.md",
       "why": "So I know whether to help with work things too."
@@ -27,12 +30,14 @@
   "later": [
     {
       "key": "people.close",
+      "label": "Close to me",
       "ask": "Who else matters to you: family, friends, with birthdays?",
       "when": "when a person comes up for the first time",
       "save": "people/<name>.md"
     },
     {
       "key": "memory.recap",
+      "label": "Checked",
       "ask": "Here's what I know about you now. Anything wrong or missing?",
       "when": "day 7",
       "save": "memory.md"

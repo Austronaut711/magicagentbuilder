@@ -7,24 +7,28 @@
   "start": [
     {
       "key": "gifts.people",
+      "label": "Gifts for",
       "ask": "Who do you usually give gifts to? Family, friends, colleagues.",
       "save": "gifts/profile.md",
       "why": "So I can remind you of their dates and ideas in time."
     },
     {
       "key": "gifts.budget",
+      "label": "Gift budget",
       "ask": "What budget feels right, per person or per occasion?",
       "save": "gifts/profile.md",
       "why": "So ideas fit what you want to spend."
     },
     {
       "key": "gifts.remind",
+      "label": "Reminders",
       "ask": "Should I remind you before birthdays and holidays, and how early?",
       "save": "gifts/profile.md",
       "why": "So nothing comes as a surprise."
     },
     {
       "key": "gifts.watch",
+      "label": "Price watch",
       "ask": "Should I start watching prices for gift ideas early, so we buy at the best moment?",
       "save": "gifts/profile.md",
       "why": "So you pay less, with time to spare."
@@ -33,12 +37,14 @@
   "later": [
     {
       "key": "gifts.tastes",
+      "label": "Gift ideas",
       "ask": "What does this person like, and their sizes if it's clothes?",
       "when": "the first gift for each person",
       "save": "people/<name>.md"
     },
     {
       "key": "gifts.kind",
+      "label": "Things or experiences",
       "ask": "Things or experiences, or both?",
       "when": "the first gift idea",
       "save": "gifts/profile.md"

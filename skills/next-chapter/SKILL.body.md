@@ -24,13 +24,20 @@ nextchapter/log.md       check-ins
 
 ```markdown
 # Compass
+Next chapter: something with my hands, maybe ceramics; not sure yet (said)
 Where I am: 8 years in hospitality management, good at it, bored (said)
 What matters: making things with my hands, time with my son, some independence (said)
-Strengths (mine and what others say): organising people, calm under pressure, good with customers
+How soon: a plan over the next year (said)
+Check-ins: every two weeks (said)
+Strengths: organising people, calm under pressure, good with customers (mine and what others say)
+Tried: two pottery workshops; holding back: money and time (said)
+
 Gives me energy: weekends at the pottery studio, planning events
 Drains me: night shifts, spreadsheets all day
 Constraints: need at least €2,000 a month; can't move cities; evenings free twice a week
 ```
+
+One line for each answer, starting with its label. When something changes, replace that line; never add a second one. When something isn't known yet, leave its line out: it shows what's still missing. More detail can follow below the labelled lines.
 
 `nextchapter/plan.md`:
 

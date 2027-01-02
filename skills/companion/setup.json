@@ -7,18 +7,21 @@
   "start": [
     {
       "key": "you.name",
+      "label": "Name",
       "ask": "How should I call you?",
       "save": "profile.md",
       "why": "So I talk to you the way you like."
     },
     {
       "key": "bee.name",
+      "label": "Bee name",
       "ask": "How would you like to call me? HeyBee, the colour you chose, or any name you like.",
       "save": "companion/profile.md",
       "why": "So I answer to the name you like."
     },
     {
       "key": "you.place",
+      "label": "Home",
       "ask": "Confirm where they live and their time zone (suggest what the phone says).",
       "save": "profile.md",
       "why": "So times, the weather and places nearby are right for you."
@@ -27,12 +30,14 @@
   "later": [
     {
       "key": "companion.style",
+      "label": "Style",
       "ask": "Should I be brief and direct, or chat a bit more?",
       "when": "after the first few days",
       "save": "companion/profile.md"
     },
     {
       "key": "companion.checkins",
+      "label": "Check-ins",
       "ask": "Would an evening check-in or a short Sunday review help you?",
       "when": "after the first week",
       "save": "companion/profile.md"

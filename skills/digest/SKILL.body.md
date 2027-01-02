@@ -22,14 +22,15 @@ digest/log.md        what was sent, and what the user opened, liked or skipped
 
 ```markdown
 # Digest profile
-Rhythm: Sunday 09:00 · 6 items · about 3 minutes to read
-Topics: from memory/interests.md (surfing, film photography, sci-fi, jazz and fado, ocean clean-ups)
-Also: Lisbon openings and events (said)
-Sources I like: Surfer magazine, Kosmo Foto, Tor.com, Público (said)
-Sources to skip: big tabloid sites (said)
-Language: English and Portuguese
-Wildcard: yes
+Topics: from memory/interests.md (surfing, film photography, sci-fi, jazz and fado, ocean clean-ups); also Lisbon openings and events (said)
+Rhythm: Sunday 09:00 · 6 items · about 3 minutes to read (said)
+Sources: likes Surfer magazine, Kosmo Foto, Tor.com, Público; skip big tabloid sites (said)
+New sources: yes, with one wildcard each time (said)
+Languages: English and Portuguese (said)
+Form: short summaries, no podcasts (said)
 ```
+One line for each answer, starting with its label. When something changes, replace that line; never add a second one. When something isn't known yet, leave its line out: it shows what's still missing. More detail can follow below the labelled lines.
+
 
 ## Building a digest
 

@@ -7,12 +7,14 @@
   "start": [
     {
       "key": "rhythm.brief",
+      "label": "Morning brief",
       "ask": "When does your day start, and when should I bring your morning brief? Which days?",
       "save": "brief/profile.md",
       "why": "So your brief comes when it's useful, not too early."
     },
     {
       "key": "rhythm.quiet",
+      "label": "Quiet hours",
       "ask": "When should I be quiet, unless you ask me?",
       "save": "brief/profile.md",
       "why": "So I never disturb you when you don't want it."
@@ -21,6 +23,7 @@
   "later": [
     {
       "key": "brief.contents",
+      "label": "Brief contents",
       "ask": "Anything you want more or less of in the brief: weather, mail, news, deals?",
       "when": "after the third brief",
       "save": "brief/profile.md"

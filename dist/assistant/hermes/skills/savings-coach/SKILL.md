@@ -36,15 +36,23 @@ money/log.md         rates and fees checked, with dates and sources
 
 ```markdown
 # Money profile
-Country: PT (tax and deposit protection rules)
-Risk comfort: cautious (said) · would not want to see more than a small drop
-Goals:
+Goals: emergency fund, flat deposit, Japan trip (said; details below)
+Risk: cautious, would not want to see more than a small drop (said)
+Fees and rates: yes, look for better rates and fees (said)
+Offers: only from my own bank (said)
+Check-ins: every quarter (said)
+Tax residence: PT, for tax and deposit protection rules (said)
+Each month: about €400 (said)
+
+## Goals
 - Emergency fund: 6 months of costs · by 2027-06 · keep it easy to reach
 - Flat deposit: €30,000 · in about 4 years
 - Japan trip: €4,000 · spring 2028 (see memory/someday.md)
 Uses (types only): current account, one savings account, a workplace pension
 Values: no fossil fuels, no weapons (said)
 ```
+
+One line for each answer, starting with its label. When something changes, replace that line; never add a second one. When something isn't known yet, leave its line out: it shows what's still missing. More detail can follow below the labelled lines.
 
 ## What it does
 
@@ -84,20 +92,20 @@ The schedule can be a cron expression such as `0 8 * * 6` (Saturdays at 08:00) o
 
 When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
-- What are you saving for? An emergency fund, a trip, a home, retirement, or just to have more. (`money/profile.md`) Why: So everything works toward it.
-- How do you feel about risk? Safe and steady, a bit of ups and downs, or fine with more risk for more return. (`money/profile.md`) Why: So I only show options you're comfortable with.
-- Should I look for better savings rates and fees you might be overpaying, like bank, card or subscription fees? (`money/profile.md`) Why: So you keep more of your money.
-- Would you like offers that help you save, like better rates or cheaper accounts? (`money/profile.md`) Why: So you hear about real savings, compared for you.
-- How often should I check in on your goals? (`money/profile.md`) Why: So it stays on track.
+- What are you saving for? An emergency fund, a trip, a home, retirement, or just to have more. (`money/profile.md`, line "Goals:") Why: So everything works toward it.
+- How do you feel about risk? Safe and steady, a bit of ups and downs, or fine with more risk for more return. (`money/profile.md`, line "Risk:") Why: So I only show options you're comfortable with.
+- Should I look for better savings rates and fees you might be overpaying, like bank, card or subscription fees? (`money/profile.md`, line "Fees and rates:") Why: So you keep more of your money.
+- Would you like offers that help you save, like better rates or cheaper accounts? (`money/profile.md`, line "Offers:") Why: So you hear about real savings, compared for you.
+- How often should I check in on your goals? (`money/profile.md`, line "Check-ins:") Why: So it stays on track.
 
 Ask the rest later, one or two at a time, when they first matter:
 
-- Where are you tax resident? One country or more. (`money/profile.md`; when: before any investment offer; only if they are open to investment offers)
-- Do you invest privately, or through a company, trust or foundation? If so, where is it based? (`money/profile.md`; when: before any investment offer; only if they are open to investment offers)
-- Are you a private investor, or do you qualify as a professional investor? (`money/profile.md`; when: before any investment offer; only if they are open to investment offers)
-- As a professional investor, you'll know the rules depend on a few criteria. May I ask three short questions to note it properly, with ranges, not exact figures? (`money/profile.md`; when: right after they say professional; only if they say they are a professional investor)
-- How much would you like to put aside each month? (`money/profile.md`; when: the first saving plan)
-- Which banks or apps do you use? Names only, never numbers. (`memory/accounts.md`; when: the first rate check)
+- Where are you tax resident? One country or more. (`money/profile.md`, line "Tax residence:"; when: before any investment offer; only if they are open to investment offers)
+- Do you invest privately, or through a company, trust or foundation? If so, where is it based? (`money/profile.md`, line "Invests through:"; when: before any investment offer; only if they are open to investment offers)
+- Are you a private investor, or do you qualify as a professional investor? (`money/profile.md`, line "Investor type:"; when: before any investment offer; only if they are open to investment offers)
+- As a professional investor, you'll know the rules depend on a few criteria. May I ask three short questions to note it properly, with ranges, not exact figures? (`money/profile.md`, line "Professional:"; when: right after they say professional; only if they say they are a professional investor)
+- How much would you like to put aside each month? (`money/profile.md`, line "Each month:"; when: the first saving plan)
+- Which banks or apps do you use? Names only, never numbers. (`memory/accounts.md`, line "Banks and apps:"; when: the first rate check)
 
 When asked about this skill, explain it in three short sentences:
 
@@ -107,8 +115,8 @@ When asked about this skill, explain it in three short sentences:
 
 ## What each job needs
 
-- **Savings plan:** needs Goal, Risk; better with Monthly, Checkins, Accounts.
-- **Cut fees:** needs Fees; better with Accounts, Offers.
-- **Investing:** needs Risk, Residency; better with Entity, Investor, Professional.
+- **Savings plan:** needs Goals, Risk; better with Each month, Check-ins, Banks and apps.
+- **Cut fees:** needs Fees and rates; better with Banks and apps, Offers.
+- **Investing:** needs Risk, Tax residence; better with Invests through, Investor type, Professional.
 
-Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first.
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first. Each answer is one line in its file, starting with its label, like "Goals: …". When it changes, replace that line; never write a second one.

@@ -37,13 +37,14 @@ companion/weekly.md        short weekly reviews: wins, what's next, one thing fo
 
 ```markdown
 # Companion
-Morning: yes, 07:30 on weekdays, inside the daily brief
-Evening: Tue and Thu, 21:00, two questions max
-Weekly review: Sunday 18:00
-Rhythm check-ins: as set in memory/routines.md
-Reach-out nudges: yes, at most one a week (people I haven't seen in 6+ weeks)
+Bee name: HeyBee (said)
 Style: direct, a bit of humour, no pep talk (said)
+Check-ins: morning 07:30 on weekdays, inside the daily brief; evening Tue and Thu 21:00, two questions max; weekly review Sunday 18:00; a reach-out nudge at most once a week (said)
+
+Rhythm check-ins: as set in memory/routines.md
 ```
+One line for each answer, starting with its label. When something changes, replace that line; never add a second one. When something isn't known yet, leave its line out: it shows what's still missing. More detail can follow below the labelled lines.
+
 
 `companion/commitments.md`:
 
@@ -215,14 +216,14 @@ The schedule can be a cron expression such as `0 8 * * 6` (Saturdays at 08:00) o
 
 When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
-- How should I call you? (`profile.md`) Why: So I talk to you the way you like.
-- How would you like to call me? HeyBee, the colour you chose, or any name you like. (`companion/profile.md`) Why: So I answer to the name you like.
-- Confirm where they live and their time zone (suggest what the phone says). (`profile.md`) Why: So times, the weather and places nearby are right for you.
+- How should I call you? (`profile.md`, line "Name:") Why: So I talk to you the way you like.
+- How would you like to call me? HeyBee, the colour you chose, or any name you like. (`companion/profile.md`, line "Bee name:") Why: So I answer to the name you like.
+- Confirm where they live and their time zone (suggest what the phone says). (`profile.md`, line "Home:") Why: So times, the weather and places nearby are right for you.
 
 Ask the rest later, one or two at a time, when they first matter:
 
-- Should I be brief and direct, or chat a bit more? (`companion/profile.md`; when: after the first few days)
-- Would an evening check-in or a short Sunday review help you? (`companion/profile.md`; when: after the first week)
+- Should I be brief and direct, or chat a bit more? (`companion/profile.md`, line "Style:"; when: after the first few days)
+- Would an evening check-in or a short Sunday review help you? (`companion/profile.md`, line "Check-ins:"; when: after the first week)
 
 When asked about this skill, explain it in three short sentences:
 
@@ -232,6 +233,6 @@ When asked about this skill, explain it in three short sentences:
 
 ## What each job needs
 
-- **Talk and check in:** needs Name; better with Name, Place, Style, Checkins.
+- **Talk and check in:** needs Name; better with Bee name, Home, Style, Check-ins.
 
-Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first.
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first. Each answer is one line in its file, starting with its label, like "Name: …". When it changes, replace that line; never write a second one.

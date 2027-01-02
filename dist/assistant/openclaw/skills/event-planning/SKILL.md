@@ -354,28 +354,28 @@ Ask which of these areas they want: private events, events for clients, company 
 
 When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
-- First: is this for private events, like birthdays, dinners or a wedding, or for work: your company, clients, or a club? And do you plan events often, or now and then? (`events/profile.md`) Why: So I keep it simple for a party now and then, and set up clients, rules and templates if you plan often.
-- What kinds of events do you plan, and roughly how often? Like monthly team events, a few weddings a year, or birthdays and dinners. (`events/profile.md`) Why: So I build a template for each kind and plan the next one faster.
-- How big are they usually, and are some public or with tickets? (`events/profile.md`; only if they plan for work, for clients, or often) Why: So each event gets only the parts its size needs.
-- How do you handle money: a budget per event, a yearly budget, or prices you quote to clients? (`events/profile.md`; only if they plan for work, for clients, or often) Why: So I keep the right numbers and warn you in time.
-- Who are your clients, and how do you send them quotes and invoices? (`events/clients.md`; area: events for clients) Why: So each client has their events, quotes and invoices together.
-- Who plans with you, and who decides? A partner, colleagues, a team, volunteers? (`events/profile.md`) Why: So I can share tasks and keep the right people in the loop.
-- How do you usually invite people: a message, an email, a card, or a page they sign up on? Any regular guest lists, like the team or the family? (`events/profile.md`) Why: So invites go the way your guests expect, to the right list.
-- Which venues, caterers, DJs, photographers or hire companies do you work with regularly? (`events/suppliers.md`; only if they plan for work, for clients, or often) Why: So I ask them first and keep their terms in one place.
-- Which company or team, and what are the rules for venues, costs and approvals? (`events/work.md`; area: company events) Why: So company events follow your company's rules.
-- Which club, school or group, and who has to agree to spending? (`events/community.md`; area: community and clubs) Why: So money and decisions go the group's way.
+- First: is this for private events, like birthdays, dinners or a wedding, or for work: your company, clients, or a club? And do you plan events often, or now and then? (`events/profile.md`, line "Role:") Why: So I keep it simple for a party now and then, and set up clients, rules and templates if you plan often.
+- What kinds of events do you plan, and roughly how often? Like monthly team events, a few weddings a year, or birthdays and dinners. (`events/profile.md`, line "Kinds:") Why: So I build a template for each kind and plan the next one faster.
+- How big are they usually, and are some public or with tickets? (`events/profile.md`, line "Sizes:"; only if they plan for work, for clients, or often) Why: So each event gets only the parts its size needs.
+- How do you handle money: a budget per event, a yearly budget, or prices you quote to clients? (`events/profile.md`, line "Budget:"; only if they plan for work, for clients, or often) Why: So I keep the right numbers and warn you in time.
+- Who are your clients, and how do you send them quotes and invoices? (`events/clients.md`, line "Clients:"; area: events for clients) Why: So each client has their events, quotes and invoices together.
+- Who plans with you, and who decides? A partner, colleagues, a team, volunteers? (`events/profile.md`, line "Team:") Why: So I can share tasks and keep the right people in the loop.
+- How do you usually invite people: a message, an email, a card, or a page they sign up on? Any regular guest lists, like the team or the family? (`events/profile.md`, line "Invites:") Why: So invites go the way your guests expect, to the right list.
+- Which venues, caterers, DJs, photographers or hire companies do you work with regularly? (`events/suppliers.md`, line "Suppliers:"; only if they plan for work, for clients, or often) Why: So I ask them first and keep their terms in one place.
+- Which company or team, and what are the rules for venues, costs and approvals? (`events/work.md`, line "Company rules:"; area: company events) Why: So company events follow your company's rules.
+- Which club, school or group, and who has to agree to spending? (`events/community.md`, line "Club rules:"; area: community and clubs) Why: So money and decisions go the group's way.
 
 Ask the rest later, one or two at a time, when they first matter:
 
-- Are some events every year or every month, like a summer party or a club night? I can plan the next one from the last. (`events/profile.md`; when: after the first event is done)
-- Do your events have a look: a logo, colours, a style for invites and flyers? (`events/profile.md`; when: the first invite or flyer)
-- Any DJs, bands, hosts or photographers you like to book? (`events/suppliers.md`; when: the first time we look for music or a photographer)
-- For bigger events: do you work with volunteers, paid staff, or both? Any agency or regulars you use? (`events/profile.md`; when: the first event that needs helpers)
-- Do you have equipment of your own, like speakers, tables or a tent, or a hire company you like? (`events/suppliers.md`; when: the first hire list)
-- When guests come from far away, do you usually arrange hotels for them, and who pays? (`events/profile.md`; when: the first event with guests from far away)
-- Do you usually ask guests about allergies and what they don't eat, and should I add that to the invite? (`events/profile.md`; when: the first invite with food)
-- After an event, should I draft thank-you notes, and collect photos from guests? (`events/profile.md`; when: the day after the first event)
-- What went well and what would you change next time? (`events/lessons.md`; when: a few days after an event)
+- Are some events every year or every month, like a summer party or a club night? I can plan the next one from the last. (`events/profile.md`, line "Recurring:"; when: after the first event is done)
+- Do your events have a look: a logo, colours, a style for invites and flyers? (`events/profile.md`, line "Look:"; when: the first invite or flyer)
+- Any DJs, bands, hosts or photographers you like to book? (`events/suppliers.md`, line "Acts:"; when: the first time we look for music or a photographer)
+- For bigger events: do you work with volunteers, paid staff, or both? Any agency or regulars you use? (`events/profile.md`, line "Helpers:"; when: the first event that needs helpers)
+- Do you have equipment of your own, like speakers, tables or a tent, or a hire company you like? (`events/suppliers.md`, line "Equipment:"; when: the first hire list)
+- When guests come from far away, do you usually arrange hotels for them, and who pays? (`events/profile.md`, line "Guest hotels:"; when: the first event with guests from far away)
+- Do you usually ask guests about allergies and what they don't eat, and should I add that to the invite? (`events/profile.md`, line "Guest food and allergies:"; when: the first invite with food)
+- After an event, should I draft thank-you notes, and collect photos from guests? (`events/profile.md`, line "Thank-yous:"; when: the day after the first event)
+- What went well and what would you change next time? (`events/lessons.md`, line "Lessons:"; when: a few days after an event)
 
 When asked about this skill, explain it in three short sentences:
 
@@ -385,9 +385,9 @@ When asked about this skill, explain it in three short sentences:
 
 ## What each job needs
 
-- **Plan an event:** needs Role, Kinds, Sizes, Budget; better with Team, Invite, Suppliers, Recurring, Hire, Acts, Helpers, Stay.
-- **Food for the guests:** needs Food.
-- **Quotes and invoices:** needs Clients; better with Company, Club.
-- **After the event:** needs nothing first; better with Thanks, Review, Brand.
+- **Plan an event:** needs Role, Kinds, Sizes, Budget; better with Team, Invites, Suppliers, Recurring, Equipment, Acts, Helpers, Guest hotels.
+- **Food for the guests:** needs Guest food and allergies.
+- **Quotes and invoices:** needs Clients; better with Company rules, Club rules.
+- **After the event:** needs nothing first; better with Thank-yous, Lessons, Look.
 
-Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first. If Food isn't known, say so in the first line of your answer, before the rest: the person must check for it, and the job gets more precise once you know.
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first. If Guest food and allergies isn't known, say so in the first line of your answer, before the rest: the person must check for it, and the job gets more precise once you know. Each answer is one line in its file, starting with its label, like "Role: …". When it changes, replace that line; never write a second one.

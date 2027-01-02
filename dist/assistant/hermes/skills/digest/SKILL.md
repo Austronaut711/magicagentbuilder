@@ -34,14 +34,15 @@ digest/log.md        what was sent, and what the user opened, liked or skipped
 
 ```markdown
 # Digest profile
-Rhythm: Sunday 09:00 · 6 items · about 3 minutes to read
-Topics: from memory/interests.md (surfing, film photography, sci-fi, jazz and fado, ocean clean-ups)
-Also: Lisbon openings and events (said)
-Sources I like: Surfer magazine, Kosmo Foto, Tor.com, Público (said)
-Sources to skip: big tabloid sites (said)
-Language: English and Portuguese
-Wildcard: yes
+Topics: from memory/interests.md (surfing, film photography, sci-fi, jazz and fado, ocean clean-ups); also Lisbon openings and events (said)
+Rhythm: Sunday 09:00 · 6 items · about 3 minutes to read (said)
+Sources: likes Surfer magazine, Kosmo Foto, Tor.com, Público; skip big tabloid sites (said)
+New sources: yes, with one wildcard each time (said)
+Languages: English and Portuguese (said)
+Form: short summaries, no podcasts (said)
 ```
+One line for each answer, starting with its label. When something changes, replace that line; never add a second one. When something isn't known yet, leave its line out: it shows what's still missing. More detail can follow below the labelled lines.
+
 
 ## Building a digest
 
@@ -97,15 +98,15 @@ The schedule can be a cron expression such as `0 8 * * 6` (Saturdays at 08:00) o
 
 When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
-- What topics do you want to read about? Anything from tech to football to cooking. (`digest/profile.md`) Why: So the digest only brings what interests you.
-- How often, and when? A short daily read in the morning, or a longer one on Sunday? (`digest/profile.md`) Why: So it fits your routine.
-- Any sources you love or never want to see? If you're not sure, I can suggest some for your topics. (`digest/profile.md`) Why: So it comes from places you trust.
-- Should I suggest new sources now and then? New ones are marked, and you keep or drop them with a word. (`digest/profile.md`) Why: So your digest keeps getting better.
+- What topics do you want to read about? Anything from tech to football to cooking. (`digest/profile.md`, line "Topics:") Why: So the digest only brings what interests you.
+- How often, and when? A short daily read in the morning, or a longer one on Sunday? (`digest/profile.md`, line "Rhythm:") Why: So it fits your routine.
+- Any sources you love or never want to see? If you're not sure, I can suggest some for your topics. (`digest/profile.md`, line "Sources:") Why: So it comes from places you trust.
+- Should I suggest new sources now and then? New ones are marked, and you keep or drop them with a word. (`digest/profile.md`, line "New sources:") Why: So your digest keeps getting better.
 
 Ask the rest later, one or two at a time, when they first matter:
 
-- Which languages do you read in? (`digest/profile.md`; when: the first digest)
-- Short summaries or full articles? Podcasts or videos too? (`digest/profile.md`; when: after the first few digests)
+- Which languages do you read in? (`digest/profile.md`, line "Languages:"; when: the first digest)
+- Short summaries or full articles? Podcasts or videos too? (`digest/profile.md`, line "Form:"; when: after the first few digests)
 
 When asked about this skill, explain it in three short sentences:
 
@@ -115,6 +116,6 @@ When asked about this skill, explain it in three short sentences:
 
 ## What each job needs
 
-- **Your digest:** needs Topics, Rhythm; better with Sources, Discover, Language, Form.
+- **Your digest:** needs Topics, Rhythm; better with Sources, New sources, Languages, Form.
 
-Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first.
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first. Each answer is one line in its file, starting with its label, like "Topics: …". When it changes, replace that line; never write a second one.

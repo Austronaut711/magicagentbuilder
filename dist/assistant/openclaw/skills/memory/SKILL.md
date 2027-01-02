@@ -523,14 +523,14 @@ Examples: `0 8 * * 6` is Saturdays at 08:00, `0 9 1 * *` is the 1st of each mont
 
 When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
-- Who lives with you? Names, and birthdays if they know them. A partner's wedding day and other days to remember. (`people/<name>.md`) Why: So I can plan with everyone in mind and remember their dates.
-- What should I help you with most right now? (`memory.md`) Why: So I start with what matters most to you.
-- Is this for your private life only, or also for your work or business? (`profile.md`) Why: So I know whether to help with work things too.
+- Who lives with you? Names, and birthdays if they know them. A partner's wedding day and other days to remember. (`people/<name>.md`, line "Lives with me:") Why: So I can plan with everyone in mind and remember their dates.
+- What should I help you with most right now? (`memory.md`, line "Help with:") Why: So I start with what matters most to you.
+- Is this for your private life only, or also for your work or business? (`profile.md`, line "Work:") Why: So I know whether to help with work things too.
 
 Ask the rest later, one or two at a time, when they first matter:
 
-- Who else matters to you: family, friends, with birthdays? (`people/<name>.md`; when: when a person comes up for the first time)
-- Here's what I know about you now. Anything wrong or missing? (`memory.md`; when: day 7)
+- Who else matters to you: family, friends, with birthdays? (`people/<name>.md`, line "Close to me:"; when: when a person comes up for the first time)
+- Here's what I know about you now. Anything wrong or missing? (`memory.md`, line "Checked:"; when: day 7)
 
 When asked about this skill, explain it in three short sentences:
 
@@ -540,6 +540,6 @@ When asked about this skill, explain it in three short sentences:
 
 ## What each job needs
 
-- **Know you:** needs Household, Goals; better with Work, Close, Recap.
+- **Know you:** needs Lives with me, Help with; better with Work, Close to me, Checked.
 
-Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first.
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first. Each answer is one line in its file, starting with its label, like "Lives with me: …". When it changes, replace that line; never write a second one.

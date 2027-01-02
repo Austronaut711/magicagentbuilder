@@ -250,16 +250,16 @@ Ask which of these areas they want: daily plan, rotas, orders, stock, menu, even
 
 When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
-- What kind of place do you run, and how big? Seats, staff, opening days. (`restaurant/profile.md`) Why: So everything I plan fits your place.
-- What are your opening hours, and which days are busiest? (`restaurant/profile.md`; area: rotas) Why: So the rota covers the busy times.
-- What has to happen every day, before opening and after closing? (`restaurant/tasks.md`; area: daily plan) Why: So I can plan your day and remind the team.
-- Who works with you, and how do you plan shifts today? Paper, an app, a group chat. (`restaurant/staff.md`; area: rotas) Why: So I can build the rota the way your team works.
-- Who are your main suppliers, and how do you order? Phone, email, an app. (`restaurant/suppliers.md`; area: orders) Why: So I can prepare orders the way each supplier takes them.
-- What do you keep in stock, and how do you count it today? (`restaurant/stock.md`; area: stock) Why: So I can warn you before something runs out.
-- How do receipts get to your accountant today? (`restaurant/receipts.md`; area: receipts) Why: So I collect them the way your accountant wants.
-- What would you most like to organise or improve? Daily planning, rotas, orders, stock, menu, events or receipts. (`restaurant/profile.md`) Why: So we start where it helps most, and set up only that.
-- What's on your menu, and do you know your food costs per dish? (`restaurant/menu.md`; area: menu) Why: So I can show what each dish earns.
-- Do you host events or private dinners? How do people book them? (`restaurant/events.md`; area: events) Why: So I can handle inquiries and plan them.
+- What kind of place do you run, and how big? Seats, staff, opening days. (`restaurant/profile.md`, line "Place:") Why: So everything I plan fits your place.
+- What are your opening hours, and which days are busiest? (`restaurant/profile.md`, line "Hours:"; area: rotas) Why: So the rota covers the busy times.
+- What has to happen every day, before opening and after closing? (`restaurant/tasks.md`, line "Daily tasks:"; area: daily plan) Why: So I can plan your day and remind the team.
+- Who works with you, and how do you plan shifts today? Paper, an app, a group chat. (`restaurant/staff.md`, line "Staff:"; area: rotas) Why: So I can build the rota the way your team works.
+- Who are your main suppliers, and how do you order? Phone, email, an app. (`restaurant/suppliers.md`, line "Suppliers:"; area: orders) Why: So I can prepare orders the way each supplier takes them.
+- What do you keep in stock, and how do you count it today? (`restaurant/stock.md`, line "Stock:"; area: stock) Why: So I can warn you before something runs out.
+- How do receipts get to your accountant today? (`restaurant/receipts.md`, line "Receipts:"; area: receipts) Why: So I collect them the way your accountant wants.
+- What would you most like to organise or improve? Daily planning, rotas, orders, stock, menu, events or receipts. (`restaurant/profile.md`, line "To improve:") Why: So we start where it helps most, and set up only that.
+- What's on your menu, and do you know your food costs per dish? (`restaurant/menu.md`, line "Menu:"; area: menu) Why: So I can show what each dish earns.
+- Do you host events or private dinners? How do people book them? (`restaurant/events.md`, line "Events:"; area: events) Why: So I can handle inquiries and plan them.
 
 Ask the rest later, one or two at a time, when they first matter:
 
@@ -273,10 +273,10 @@ When asked about this skill, explain it in three short sentences:
 
 ## What each job needs
 
-- **Daily running:** needs Place, Hours, Tasks; better with Areas.
+- **Daily running:** needs Place, Hours, Daily tasks; better with To improve.
 - **Rotas:** needs Staff, Hours.
 - **Orders and stock:** needs Suppliers, Stock; better with Menu.
 - **Events:** needs nothing first; better with Events.
-- **Receipts:** needs Accountant.
+- **Receipts:** needs Receipts.
 
-Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first.
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first. Each answer is one line in its file, starting with its label, like "Place: …". When it changes, replace that line; never write a second one.

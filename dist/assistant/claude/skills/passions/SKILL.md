@@ -235,15 +235,15 @@ First say: "I can help you a lot with what you love: books, films, music, your t
 
 When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
-- What are you into? Name as many as you like, broad is fine: history, wine, jazz, the NBA, photography, tech, anything. (`passions/profile.md`) Why: So I follow everything you love, and start bringing ideas right away.
-- Want to be more specific for any of them, like a team, an artist or a wine region? The more specific, the better I can find things and plan for you. We can also do it later. (`passions/profile.md`) Why: So my picks get sharper. Broad is fine to start.
-- Which of these do you do yourself, and which do you follow? Like taking photos or going to exhibitions, or both. (`passions/profile.md`) Why: So I plan things to do for some, and bring news and events for others.
-- How far would you go for each kind of outing, like games, concerts or exhibitions? Near home, a few hours away, or anywhere for real favourites? (`passions/profile.md`) Why: So I tell you about a game or a concert only if you'd go.
-- Roughly what is each worth to you, like a ticket for a game or a concert, or a good bottle? Rough is fine. (`passions/profile.md`) Why: So ideas and plans stay in your budget.
-- How do you get things: buy, stream or borrow? Which services and shops do you already use? (`passions/profile.md`) Why: So links and offers go where you'd actually get it.
-- Who do you go with: alone, a partner, friends or a club? (`passions/profile.md`) Why: So I plan for the right number of people, and know when a Hive fits.
-- How often should I bring ideas: daily, weekly, or only for real favourites? And which may send you an alert? (`passions/profile.md`) Why: So it feels like a friend, not a feed.
-- May I learn your taste from apps you use, like Spotify, Apple Music or YouTube? Only what you connect. (`passions/profile.md`) Why: So I know your taste without asking so much.
+- What are you into? Name as many as you like, broad is fine: history, wine, jazz, the NBA, photography, tech, anything. (`passions/profile.md`, line "Passions:") Why: So I follow everything you love, and start bringing ideas right away.
+- Want to be more specific for any of them, like a team, an artist or a wine region? The more specific, the better I can find things and plan for you. We can also do it later. (`passions/profile.md`, line "Favourites:") Why: So my picks get sharper. Broad is fine to start.
+- Which of these do you do yourself, and which do you follow? Like taking photos or going to exhibitions, or both. (`passions/profile.md`, line "Do or follow:") Why: So I plan things to do for some, and bring news and events for others.
+- How far would you go for each kind of outing, like games, concerts or exhibitions? Near home, a few hours away, or anywhere for real favourites? (`passions/profile.md`, line "How far:") Why: So I tell you about a game or a concert only if you'd go.
+- Roughly what is each worth to you, like a ticket for a game or a concert, or a good bottle? Rough is fine. (`passions/profile.md`, line "Worth:") Why: So ideas and plans stay in your budget.
+- How do you get things: buy, stream or borrow? Which services and shops do you already use? (`passions/profile.md`, line "How I get things:") Why: So links and offers go where you'd actually get it.
+- Who do you go with: alone, a partner, friends or a club? (`passions/profile.md`, line "With:") Why: So I plan for the right number of people, and know when a Hive fits.
+- How often should I bring ideas: daily, weekly, or only for real favourites? And which may send you an alert? (`passions/profile.md`, line "Ideas how often:") Why: So it feels like a friend, not a feed.
+- May I learn your taste from apps you use, like Spotify, Apple Music or YouTube? Only what you connect. (`passions/profile.md`, line "Taste sources:") Why: So I know your taste without asking so much.
 
 Ask the rest later, one or two at a time, when they first matter:
 
@@ -257,6 +257,6 @@ When asked about this skill, explain it in three short sentences:
 
 ## What each job needs
 
-- **Ideas for you:** needs What; better with Favourites, Do, Reach, Budget, With, Get, Sources, Often.
+- **Ideas for you:** needs Passions; better with Favourites, Do or follow, How far, Worth, With, How I get things, Taste sources, Ideas how often.
 
-Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first.
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first. Each answer is one line in its file, starting with its label, like "Passions: …". When it changes, replace that line; never write a second one.

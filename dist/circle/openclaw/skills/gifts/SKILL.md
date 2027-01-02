@@ -163,15 +163,15 @@ Examples: `0 8 * * 6` is Saturdays at 08:00, `0 9 1 * *` is the 1st of each mont
 
 When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
-- Who do you usually give gifts to? Family, friends, colleagues. (`gifts/profile.md`) Why: So I can remind you of their dates and ideas in time.
-- What budget feels right, per person or per occasion? (`gifts/profile.md`) Why: So ideas fit what you want to spend.
-- Should I remind you before birthdays and holidays, and how early? (`gifts/profile.md`) Why: So nothing comes as a surprise.
-- Should I start watching prices for gift ideas early, so we buy at the best moment? (`gifts/profile.md`) Why: So you pay less, with time to spare.
+- Who do you usually give gifts to? Family, friends, colleagues. (`gifts/profile.md`, line "Gifts for:") Why: So I can remind you of their dates and ideas in time.
+- What budget feels right, per person or per occasion? (`gifts/profile.md`, line "Gift budget:") Why: So ideas fit what you want to spend.
+- Should I remind you before birthdays and holidays, and how early? (`gifts/profile.md`, line "Reminders:") Why: So nothing comes as a surprise.
+- Should I start watching prices for gift ideas early, so we buy at the best moment? (`gifts/profile.md`, line "Price watch:") Why: So you pay less, with time to spare.
 
 Ask the rest later, one or two at a time, when they first matter:
 
-- What does this person like, and their sizes if it's clothes? (`people/<name>.md`; when: the first gift for each person)
-- Things or experiences, or both? (`gifts/profile.md`; when: the first gift idea)
+- What does this person like, and their sizes if it's clothes? (`people/<name>.md`, line "Gift ideas:"; when: the first gift for each person)
+- Things or experiences, or both? (`gifts/profile.md`, line "Things or experiences:"; when: the first gift idea)
 
 When asked about this skill, explain it in three short sentences:
 
@@ -181,7 +181,7 @@ When asked about this skill, explain it in three short sentences:
 
 ## What each job needs
 
-- **Gift ideas:** needs People, Budget; better with Tastes, Kind.
-- **Reminders and prices:** needs Remind; better with Watch.
+- **Gift ideas:** needs Gifts for, Gift budget; better with Gift ideas, Things or experiences.
+- **Reminders and prices:** needs Reminders; better with Price watch.
 
-Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first.
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first. Each answer is one line in its file, starting with its label, like "Gifts for: …". When it changes, replace that line; never write a second one.

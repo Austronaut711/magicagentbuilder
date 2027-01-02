@@ -148,16 +148,16 @@ The schedule can be a cron expression such as `0 8 * * 6` (Saturdays at 08:00) o
 
 When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
-- Where do you usually start your trips from? Your home airport or station, or several. (`profile.md`) Why: So I search from the right place every time.
-- What comes first for you: the cheapest flight, the quickest, or the best mix of both? (`travel/profile.md`) Why: So the flight you want is on top.
-- Any hours you'd rather not fly? Early mornings, nights, or landing late? (`travel/profile.md`) Why: So I leave out flights you'd never take.
-- Any loyalty cards, like Miles & More or a hotel chain? Names only, never numbers. (`memory/accounts.md`) Why: So you collect points and get your status perks. Names only, never numbers.
+- Where do you usually start your trips from? Your home airport or station, or several. (`profile.md`, line "Travel from:") Why: So I search from the right place every time.
+- What comes first for you: the cheapest flight, the quickest, or the best mix of both? (`travel/profile.md`, line "What comes first:") Why: So the flight you want is on top.
+- Any hours you'd rather not fly? Early mornings, nights, or landing late? (`travel/profile.md`, line "Flight hours:") Why: So I leave out flights you'd never take.
+- Any loyalty cards, like Miles & More or a hotel chain? Names only, never numbers. (`memory/accounts.md`, line "Loyalty:") Why: So you collect points and get your status perks. Names only, never numbers.
 
 Ask the rest later, one or two at a time, when they first matter:
 
-- How do you like to fly: which class, nonstop or with a stop, hand luggage or checked bags? (`travel/profile.md`; when: the first flight or train)
-- Airlines you like to fly with, and ones you'd rather not? (`travel/profile.md`; when: the first flight)
-- Which airports can you use, and how long does it take you to get there? (`travel/profile.md`; when: the first flight)
+- How do you like to fly: which class, nonstop or with a stop, hand luggage or checked bags? (`travel/profile.md`, line "How I fly:"; when: the first flight or train)
+- Airlines you like to fly with, and ones you'd rather not? (`travel/profile.md`, line "Airlines:"; when: the first flight)
+- Which airports can you use, and how long does it take you to get there? (`travel/profile.md`, line "Airports:"; when: the first flight)
 
 When asked about this skill, explain it in three short sentences:
 
@@ -167,6 +167,6 @@ When asked about this skill, explain it in three short sentences:
 
 ## What each job needs
 
-- **Find flights:** needs Travel from; better with First, Hours, Class, Airlines, Airports, Loyalty.
+- **Find flights:** needs Travel from; better with What comes first, Flight hours, How I fly, Airlines, Airports, Loyalty.
 
-Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first.
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first. Each answer is one line in its file, starting with its label, like "Travel from: …". When it changes, replace that line; never write a second one.

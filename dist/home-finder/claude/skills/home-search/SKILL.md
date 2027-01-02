@@ -135,24 +135,24 @@ First say: "I can do a lot for your home search: scan the listings for exactly w
 
 When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
-- Where are you looking? The city or region, and the districts or areas you like, or want to avoid. (`homes/profile.md`) Why: So I search only the right places.
-- Rent or buy? (`homes/profile.md`) Why: So I ask only what matters for that.
-- What type of home: an apartment, a house, a penthouse, a townhouse? (`homes/profile.md`) Why: So I ask only what matters for that type.
-- What size do you need? Square metres, rooms, bedrooms and bathrooms. (`homes/profile.md`) Why: So matches are real matches.
-- What's your budget, including running costs? (`homes/profile.md`) Why: So I only show what you can really have.
-- When do you need to move? (`homes/profile.md`) Why: So I can plan viewings in time.
-- Furnished or not, lease length, and pets? (`homes/profile.md`; only if renting) Why: So I skip places that won't work for you.
-- Is financing in place? Willing to renovate? For yourself or as an investment? (`homes/profile.md`; only if buying) Why: So I count the full cost and show the right homes.
-- Which floor, is an elevator a must, and a balcony or terrace? (`homes/profile.md`; only if an apartment) Why: So I filter on what matters in an apartment.
-- Plot size, garden, detached or semi-detached, garage? (`homes/profile.md`; only if a house) Why: So I filter on what matters in a house.
+- Where are you looking? The city or region, and the districts or areas you like, or want to avoid. (`homes/profile.md`, line "Where:") Why: So I search only the right places.
+- Rent or buy? (`homes/profile.md`, line "Rent or buy:") Why: So I ask only what matters for that.
+- What type of home: an apartment, a house, a penthouse, a townhouse? (`homes/profile.md`, line "Type:") Why: So I ask only what matters for that type.
+- What size do you need? Square metres, rooms, bedrooms and bathrooms. (`homes/profile.md`, line "Size:") Why: So matches are real matches.
+- What's your budget, including running costs? (`homes/profile.md`, line "Budget:") Why: So I only show what you can really have.
+- When do you need to move? (`homes/profile.md`, line "Move by:") Why: So I can plan viewings in time.
+- Furnished or not, lease length, and pets? (`homes/profile.md`, line "Rent terms:"; only if renting) Why: So I skip places that won't work for you.
+- Is financing in place? Willing to renovate? For yourself or as an investment? (`homes/profile.md`, line "Buy terms:"; only if buying) Why: So I count the full cost and show the right homes.
+- Which floor, is an elevator a must, and a balcony or terrace? (`homes/profile.md`, line "Apartment:"; only if an apartment) Why: So I filter on what matters in an apartment.
+- Plot size, garden, detached or semi-detached, garage? (`homes/profile.md`, line "House:"; only if a house) Why: So I filter on what matters in a house.
 
 Ask the rest later, one or two at a time, when they first matter:
 
-- For each of these, is it a must, nice to have, or doesn't matter: new build or older, condition, kitchen, storage, heating, energy rating, light, view, parking or charging, schools, transport, shops, quiet or lively, accessibility? (`homes/taste.md`; when: after the first matches)
-- Where do you need to get to often, like work or school? (`homes/profile.md`; when: the first matches)
-- How do you usually get around: car, public transport, taxi or ride app, bike, or a mix? (`profile.md`; when: the first commute check) Why: So I plan rides and when to leave the way you travel.
-- How fast do you want new matches: right away, or once a day? (`homes/profile.md`; when: the first match)
-- For applications: which documents do you have ready? (`homes/profile.md`; when: the first application; only if renting)
+- For each of these, is it a must, nice to have, or doesn't matter: new build or older, condition, kitchen, storage, heating, energy rating, light, view, parking or charging, schools, transport, shops, quiet or lively, accessibility? (`homes/taste.md`, line "Checklist:"; when: after the first matches)
+- Where do you need to get to often, like work or school? (`homes/profile.md`, line "Commute:"; when: the first matches)
+- How do you usually get around: car, public transport, taxi or ride app, bike, or a mix? (`profile.md`, line "Getting around:"; when: the first commute check) Why: So I plan rides and when to leave the way you travel.
+- How fast do you want new matches: right away, or once a day? (`homes/profile.md`, line "Alerts:"; when: the first match)
+- For applications: which documents do you have ready? (`homes/profile.md`, line "Documents:"; when: the first application; only if renting)
 
 When asked about this skill, explain it in three short sentences:
 
@@ -162,7 +162,7 @@ When asked about this skill, explain it in three short sentences:
 
 ## What each job needs
 
-- **Search homes:** needs Where, Deal, Type, Size, Budget; better with When, Rent terms, Buy terms, Apartment, House, Checklist, Commute, Alerts.
-- **Apply for a home:** needs Deal; better with Documents.
+- **Search homes:** needs Where, Rent or buy, Type, Size, Budget; better with Move by, Rent terms, Buy terms, Apartment, House, Checklist, Commute, Alerts.
+- **Apply for a home:** needs Rent or buy; better with Documents.
 
-Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first.
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first. Each answer is one line in its file, starting with its label, like "Where: …". When it changes, replace that line; never write a second one.

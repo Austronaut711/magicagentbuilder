@@ -135,18 +135,18 @@ You can't create a recurring schedule from inside this skill. Give the user the 
 
 When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
-- Which products or categories do you always want deals on? Like coffee, kids' clothes or electronics. (`shopping/profile.md`) Why: So I watch exactly what you buy.
-- Anything specific you're waiting for, and at what price would you be happy? (`deals/watchlist.md`) Why: So I can start watching it right away.
-- Which brands do you prefer, and any you avoid? (`shopping/profile.md`) Why: So deals are for things you'd actually buy.
-- Which shops do you like to buy from, and any you avoid? (`shopping/profile.md`) Why: So I check the shops you trust first.
-- Any loyalty programmes or member cards? Names only, never numbers. (`memory/accounts.md`) Why: So I count member prices and points.
-- How often should I tell you about deals? Right away for big drops, or in a round-up, daily or weekly on a day you pick? (`shopping/profile.md`) Why: So deals come when you want them, not all the time.
-- Any occasions coming up where you'll buy more than usual, like back to school or a move, or sale events I should prepare for? (`shopping/profile.md`) Why: So I put a deal list together in time.
+- Which products or categories do you always want deals on? Like coffee, kids' clothes or electronics. (`shopping/profile.md`, line "Deal categories:") Why: So I watch exactly what you buy.
+- Anything specific you're waiting for, and at what price would you be happy? (`deals/watchlist.md`, line "Waiting for:") Why: So I can start watching it right away.
+- Which brands do you prefer, and any you avoid? (`shopping/profile.md`, line "Brands:") Why: So deals are for things you'd actually buy.
+- Which shops do you like to buy from, and any you avoid? (`shopping/profile.md`, line "Shops:") Why: So I check the shops you trust first.
+- Any loyalty programmes or member cards? Names only, never numbers. (`memory/accounts.md`, line "Member cards:") Why: So I count member prices and points.
+- How often should I tell you about deals? Right away for big drops, or in a round-up, daily or weekly on a day you pick? (`shopping/profile.md`, line "Deal alerts:") Why: So deals come when you want them, not all the time.
+- Any occasions coming up where you'll buy more than usual, like back to school or a move, or sale events I should prepare for? (`shopping/profile.md`, line "Occasions:") Why: So I put a deal list together in time.
 
 Ask the rest later, one or two at a time, when they first matter:
 
-- Would you like offers from trusted shops in your categories? Which kinds, and how often? (`shopping/profile.md`; when: after the first deals)
-- Anything you refill regularly that I should catch on sale? (`deals/watchlist.md`; when: the first refill)
+- Would you like offers from trusted shops in your categories? Which kinds, and how often? (`shopping/profile.md`, line "Deal offers:"; when: after the first deals)
+- Anything you refill regularly that I should catch on sale? (`deals/watchlist.md`, line "Refills on sale:"; when: the first refill)
 
 When asked about this skill, explain it in three short sentences:
 
@@ -156,7 +156,7 @@ When asked about this skill, explain it in three short sentences:
 
 ## What each job needs
 
-- **Find deals:** needs Categories; better with Brands, Shops, Rhythm, Member cards, Occasions, Offers.
-- **Watch a price:** needs Waiting; better with Refills.
+- **Find deals:** needs Deal categories; better with Brands, Shops, Deal alerts, Member cards, Occasions, Deal offers.
+- **Watch a price:** needs Waiting for; better with Refills on sale.
 
-Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first.
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first. Each answer is one line in its file, starting with its label, like "Deal categories: …". When it changes, replace that line; never write a second one.

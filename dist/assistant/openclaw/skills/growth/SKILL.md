@@ -31,6 +31,13 @@ growth/log.md        check-ins and what changed
 
 ```markdown
 # Goals
+Goal: learn Spanish to B1 by summer 2027; read 12 books in 2027 (said)
+Time: about 3 hours a week, mostly commute days (said)
+How I learn: audio on the commute, a class once a week (said)
+Languages: English, some Spanish (said)
+Budget: up to €40 a month for classes and books (said)
+Check-ins: every two weeks, Sunday (said)
+
 ## Learn Spanish
 Why: a month in Andalusia in 2028 (said)
 Level: A2, can order and chat a little (said, 2026-12)
@@ -42,6 +49,8 @@ By: B1 by summer 2027
 Progress: 0 of 12
 Likes: sci-fi, design, biographies · Not for me: self-help listicles (said)
 ```
+
+One line for each answer, starting with its label. When something changes, replace that line; never add a second one. When something isn't known yet, leave its line out: it shows what's still missing. More detail can follow below the labelled lines.
 
 `growth/library.md`:
 
@@ -104,15 +113,15 @@ Examples: `0 8 * * 6` is Saturdays at 08:00, `0 9 1 * *` is the 1st of each mont
 
 When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
-- What do you want to grow in? Becoming better at your job, a new skill, a habit, or understanding something more deeply. (`growth/goals.md`) Why: So the list fits what you want.
-- How much time do you have for it, per week roughly? (`growth/goals.md`) Why: So the plan is realistic.
-- How do you like to learn? Reading, listening, video, or classes in person. (`growth/goals.md`) Why: So I suggest the right formats.
+- What do you want to grow in? Becoming better at your job, a new skill, a habit, or understanding something more deeply. (`growth/goals.md`, line "Goal:") Why: So the list fits what you want.
+- How much time do you have for it, per week roughly? (`growth/goals.md`, line "Time:") Why: So the plan is realistic.
+- How do you like to learn? Reading, listening, video, or classes in person. (`growth/goals.md`, line "How I learn:") Why: So I suggest the right formats.
 
 Ask the rest later, one or two at a time, when they first matter:
 
-- Which languages do you read or listen in? (`growth/goals.md`; when: the first suggestions)
-- Is there a budget for paid courses or books? (`growth/goals.md`; when: the first paid suggestion)
-- How often should I check in on how it's going? (`growth/goals.md`; when: after the first week)
+- Which languages do you read or listen in? (`growth/goals.md`, line "Languages:"; when: the first suggestions)
+- Is there a budget for paid courses or books? (`growth/goals.md`, line "Budget:"; when: the first paid suggestion)
+- How often should I check in on how it's going? (`growth/goals.md`, line "Check-ins:"; when: after the first week)
 
 When asked about this skill, explain it in three short sentences:
 
@@ -122,6 +131,6 @@ When asked about this skill, explain it in three short sentences:
 
 ## What each job needs
 
-- **Learning plan:** needs Goal, Time; better with How, Languages, Budget, Checkins.
+- **Learning plan:** needs Goal, Time; better with How I learn, Languages, Budget, Check-ins.
 
-Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first.
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first. Each answer is one line in its file, starting with its label, like "Goal: …". When it changes, replace that line; never write a second one.

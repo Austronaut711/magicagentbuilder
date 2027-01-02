@@ -14,12 +14,14 @@
   "start": [
     {
       "key": "work.role",
+      "label": "Role",
       "ask": "What do you do, and where? Your role, your team and your company.",
       "save": "work/profile.md",
       "why": "So tasks, meetings and drafts fit your job."
     },
     {
       "key": "work.tasks-where",
+      "label": "Tasks live in",
       "ask": "Where do your tasks live today? A tool like Asana, ClickUp, Notion or Todoist, Microsoft To Do or Planner, Google Tasks, email, or just your head.",
       "area": "tasks",
       "save": "work/tools.md",
@@ -27,6 +29,7 @@
     },
     {
       "key": "work.meetings",
+      "label": "Meetings",
       "ask": "Which meetings repeat every week, and which do you need to prepare for?",
       "area": "meetings",
       "save": "work/meetings.md",
@@ -34,24 +37,28 @@
     },
     {
       "key": "work.areas",
+      "label": "Help with",
       "ask": "What would help you most? Staying on top of tasks, getting through meetings, keeping promises, or protecting time to focus.",
       "save": "work/profile.md",
       "why": "So we start where it helps most, and set up only that."
     },
     {
       "key": "work.team-tools",
+      "label": "Team tools",
       "ask": "Which tools does your team use? Microsoft 365 with Outlook and Teams, Google Workspace, Slack, or mostly email.",
       "save": "work/tools.md",
       "why": "So I read and draft in the places your work happens."
     },
     {
       "key": "calendar.work-hours",
+      "label": "Work hours",
       "ask": "What are your usual work hours?",
       "save": "calendar/profile.md",
       "why": "So I plan inside your workday and keep evenings free."
     },
     {
       "key": "work.focus",
+      "label": "Focus",
       "ask": "When do you focus best, and how long a block helps? For example two hours in the morning.",
       "area": "focus",
       "save": "work/profile.md",
@@ -59,6 +66,7 @@
     },
     {
       "key": "work.promises",
+      "label": "Promises",
       "ask": "Should I look through your sent mail and chats for things you promised, and remind you before they're due?",
       "area": "follow-ups",
       "save": "work/profile.md",
@@ -68,6 +76,7 @@
   "later": [
     {
       "key": "work.people",
+      "label": "People",
       "ask": "Who do you work with most? Your manager and the colleagues who come up often.",
       "when": "the first meeting prep or follow-up with a person",
       "save": "work/people.md",
@@ -75,6 +84,7 @@
     },
     {
       "key": "work.projects",
+      "label": "Projects",
       "ask": "What are you working on right now? The main projects, with any dates that matter.",
       "when": "the first task that belongs to a project",
       "save": "work/projects.md",
@@ -82,6 +92,7 @@
     },
     {
       "key": "work.brief",
+      "label": "Work brief",
       "ask": "Want a short work brief on workdays? At what time?",
       "when": "after the first week",
       "save": "work/profile.md",
@@ -89,6 +100,7 @@
     },
     {
       "key": "work.review",
+      "label": "Friday review",
       "ask": "Should I go through the week with you on Fridays: what's done, what's open, what's next week?",
       "when": "after the first week",
       "save": "work/profile.md"

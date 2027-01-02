@@ -115,18 +115,18 @@ Ask which of these areas they want: deadlines, exams, understanding, motivation.
 
 When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
-- What are you studying, and where? (`study/profile.md`) Why: So I know your subjects and your courses.
-- When are your exams and big deadlines? (`study/deadlines.md`; area: deadlines) Why: So I can plan back from them.
-- How many hours a week can you study, and when? (`study/profile.md`; area: exams) Why: So the plan fits your week.
-- Where would help make the biggest difference for you? Staying on top of deadlines, revising for exams, understanding the material, or keeping motivated? (`study/profile.md`) Why: So we start where it helps you most.
-- Which exams are coming, and which topics feel hardest? (`study/plan.md`; area: exams) Why: So revision starts with what you need most.
-- How do you study best? Flashcards, summaries, quizzes, or in a group. (`study/profile.md`; area: understanding) Why: So I prepare it that way.
-- What usually gets in the way, and what helps you keep going? (`study/profile.md`; area: motivation) Why: So I check in the way that helps you.
+- What are you studying, and where? (`study/profile.md`, line "Studying:") Why: So I know your subjects and your courses.
+- When are your exams and big deadlines? (`study/deadlines.md`, line "Dates:"; area: deadlines) Why: So I can plan back from them.
+- How many hours a week can you study, and when? (`study/profile.md`, line "Time:"; area: exams) Why: So the plan fits your week.
+- Where would help make the biggest difference for you? Staying on top of deadlines, revising for exams, understanding the material, or keeping motivated? (`study/profile.md`, line "Help with:") Why: So we start where it helps you most.
+- Which exams are coming, and which topics feel hardest? (`study/plan.md`, line "Exams:"; area: exams) Why: So revision starts with what you need most.
+- How do you study best? Flashcards, summaries, quizzes, or in a group. (`study/profile.md`, line "How I study:"; area: understanding) Why: So I prepare it that way.
+- What usually gets in the way, and what helps you keep going? (`study/profile.md`, line "What helps:"; area: motivation) Why: So I check in the way that helps you.
 
 Ask the rest later, one or two at a time, when they first matter:
 
-- Should I connect your university portal or course pages? (`study/profile.md`; when: the first deadline)
-- Do you study with others I should plan with? (`study/profile.md`; when: the first group session)
+- Should I connect your university portal or course pages? (`study/profile.md`, line "Portal:"; when: the first deadline)
+- Do you study with others I should plan with? (`study/profile.md`, line "Study partners:"; when: the first group session)
 
 When asked about this skill, explain it in three short sentences:
 
@@ -136,6 +136,6 @@ When asked about this skill, explain it in three short sentences:
 
 ## What each job needs
 
-- **Study plan:** needs What, Dates, Time; better with Exams, How, Motivation, Help, Partners, Portal.
+- **Study plan:** needs Studying, Dates, Time; better with Exams, How I study, What helps, Help with, Study partners, Portal.
 
-Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first.
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first. Each answer is one line in its file, starting with its label, like "Studying: …". When it changes, replace that line; never write a second one.

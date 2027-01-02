@@ -8,42 +8,49 @@
   "start": [
     {
       "key": "homesearch.where",
+      "label": "Where",
       "ask": "Where are you looking? The city or region, and the districts or areas you like, or want to avoid.",
       "save": "homes/profile.md",
       "why": "So I search only the right places."
     },
     {
       "key": "homesearch.deal",
+      "label": "Rent or buy",
       "ask": "Rent or buy?",
       "save": "homes/profile.md",
       "why": "So I ask only what matters for that."
     },
     {
       "key": "homesearch.type",
+      "label": "Type",
       "ask": "What type of home: an apartment, a house, a penthouse, a townhouse?",
       "save": "homes/profile.md",
       "why": "So I ask only what matters for that type."
     },
     {
       "key": "homesearch.size",
+      "label": "Size",
       "ask": "What size do you need? Square metres, rooms, bedrooms and bathrooms.",
       "save": "homes/profile.md",
       "why": "So matches are real matches."
     },
     {
       "key": "homesearch.budget",
+      "label": "Budget",
       "ask": "What's your budget, including running costs?",
       "save": "homes/profile.md",
       "why": "So I only show what you can really have."
     },
     {
       "key": "homesearch.when",
+      "label": "Move by",
       "ask": "When do you need to move?",
       "save": "homes/profile.md",
       "why": "So I can plan viewings in time."
     },
     {
       "key": "homesearch.rent-terms",
+      "label": "Rent terms",
       "ask": "Furnished or not, lease length, and pets?",
       "only": "renting",
       "save": "homes/profile.md",
@@ -51,6 +58,7 @@
     },
     {
       "key": "homesearch.buy-terms",
+      "label": "Buy terms",
       "ask": "Is financing in place? Willing to renovate? For yourself or as an investment?",
       "only": "buying",
       "save": "homes/profile.md",
@@ -58,6 +66,7 @@
     },
     {
       "key": "homesearch.apartment",
+      "label": "Apartment",
       "ask": "Which floor, is an elevator a must, and a balcony or terrace?",
       "only": "an apartment",
       "save": "homes/profile.md",
@@ -65,6 +74,7 @@
     },
     {
       "key": "homesearch.house",
+      "label": "House",
       "ask": "Plot size, garden, detached or semi-detached, garage?",
       "only": "a house",
       "save": "homes/profile.md",
@@ -74,18 +84,21 @@
   "later": [
     {
       "key": "homesearch.checklist",
+      "label": "Checklist",
       "ask": "For each of these, is it a must, nice to have, or doesn't matter: new build or older, condition, kitchen, storage, heating, energy rating, light, view, parking or charging, schools, transport, shops, quiet or lively, accessibility?",
       "when": "after the first matches",
       "save": "homes/taste.md"
     },
     {
       "key": "homesearch.commute",
+      "label": "Commute",
       "ask": "Where do you need to get to often, like work or school?",
       "when": "the first matches",
       "save": "homes/profile.md"
     },
     {
       "key": "you.getting-around",
+      "label": "Getting around",
       "ask": "How do you usually get around: car, public transport, taxi or ride app, bike, or a mix?",
       "when": "the first commute check",
       "save": "profile.md",
@@ -93,12 +106,14 @@
     },
     {
       "key": "homesearch.alerts",
+      "label": "Alerts",
       "ask": "How fast do you want new matches: right away, or once a day?",
       "when": "the first match",
       "save": "homes/profile.md"
     },
     {
       "key": "homesearch.documents",
+      "label": "Documents",
       "ask": "For applications: which documents do you have ready?",
       "when": "the first application",
       "only": "renting",

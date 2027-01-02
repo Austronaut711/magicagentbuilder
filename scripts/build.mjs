@@ -25,6 +25,9 @@ const errors = [];
 const KEY = /^[a-z][a-z0-9-]*\.[a-z][a-z0-9-]*$/;
 const SAVE = /^([a-z0-9-]+\/)?[a-z0-9<>-]+\.md$/;
 const savedAt = new Map();
+// Across all skills: each key has one label, and two keys never share a line in one file (owner, Jan 2, 2027).
+const labelAt = new Map();
+const lineAt = new Map();
 const warnings = [];
 function checkSetup(dir, s) {
   const out = [];
@@ -60,9 +63,20 @@ function checkSetup(dir, s) {
       out.push(`${dir}: setup ${q.key}: label must be 1-30 letters, digits, spaces`);
     if (q.safety !== undefined && q.safety !== true) out.push(`${dir}: setup ${q.key}: safety can only be true`);
   }
-  const labelled = [...(s.start ?? []), ...(s.later ?? [])].filter((q) => q.label !== undefined).length;
-  if (labelled && labelled !== (s.start ?? []).length + (s.later ?? []).length)
-    out.push(`${dir}: give every setup question a label, or none`);
+  // Every question has a label: the tick on the skill page comes from its line (owner, Jan 2, 2027).
+  for (const q of [...(s.start ?? []), ...(s.later ?? [])]) {
+    if (q.label === undefined) {
+      out.push(`${dir}: setup ${q.key} needs a label`);
+      continue;
+    }
+    const had = labelAt.get(q.key);
+    if (had && had.label !== q.label) out.push(`${dir}: setup ${q.key} is "${q.label}" here, but "${had.label}" in ${had.dir}`);
+    else labelAt.set(q.key, { dir, label: q.label });
+    const at = `${q.save} ${q.label.toLowerCase()}`;
+    const other = lineAt.get(at);
+    if (other && other.key !== q.key) out.push(`${dir}: setup ${q.key} and ${other.key} (${other.dir}) share the line "${q.label}:" in ${q.save}`);
+    else lineAt.set(at, { dir, key: q.key });
+  }
   // One line per answer: two questions of the skill that keep their answer in one file need two labels.
   const lines = new Map();
   for (const q of [...(s.start ?? []), ...(s.later ?? [])]) {
