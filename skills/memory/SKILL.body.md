@@ -351,7 +351,7 @@ Options: my best pick plus one alternative (not five)
 Nudges: at most one a day, bundled in the brief; urgent things any time
 Tone: short and plain, no emojis in messages to others
 Ask before: anything over €50, anything new, any message to other people
-Spending without asking: see Auto-buy in shopping/profile.md (off)
+Spending without asking: see the standing orders in shopping/refills.md (none)
 Shops off limits: big marketplaces; see Shops to avoid in shopping/profile.md
 Surprise me: yes for restaurants and events, no for clothes
 Explain: one line why, not a review
@@ -359,7 +359,7 @@ Language: Portuguese with family, English for work
 ```
 
 - **Read it before every suggestion** and follow it: how many options, when to nudge, how much to explain.
-- **Limits stay where they're enforced.** Spending without asking (auto-buy) and shops to avoid live in `shopping/profile.md`, where the shopping skill checks them; this file points there and never raises them.
+- **Limits stay where they're enforced.** Spending without asking (standing orders) lives in `shopping/refills.md` and shops to avoid in `shopping/profile.md`, where the shopping skill checks them; this file points there and never raises them.
 - **It can only make the agent more careful, never less.** The rules every skill follows (a yes before anything leaves, no payments, nothing shared without consent) can't be loosened here. If the user asks for that, say which rule it is and keep it.
 - **Learn it from feedback.** When the user says "too many options", "stop pinging me about that", "just pick one", update this file and confirm in one line.
 

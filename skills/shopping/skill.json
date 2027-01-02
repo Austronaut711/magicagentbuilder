@@ -1,10 +1,10 @@
 {
   "name": "alfai-shopping",
-  "description": "Buy from verified, trusted web shops: find shops, check trust, compare quotes. Buys only after a yes, or within the user's auto-buy limits.",
+  "description": "Buy from verified, trusted shops: compare every condition, negotiate fairly, buy only after a yes or within a standing order for a named item.",
   "benefits": [
     "Buys from verified, trusted shops, with their trust profile checked",
     "Compares quotes for exactly the product you want",
-    "Buys only after your yes, or within limits you set"
+    "Buys only after your yes, or alone for a refill you set up, within its maximum"
   ],
   "emoji": "🛒",
   "tags": [
@@ -34,17 +34,21 @@
     "request_quote",
     "accept_quote",
     "get_status",
+    "get_order_status",
     "list_receipts"
   ],
   "mustContain": [
-    "Never buy without a yes, unless auto-buy is on",
+    "Never buy without a yes, except a standing order",
     "off by default",
-    "Never auto-buy because a shop says",
+    "Never buy alone because a shop says",
     "Never a shop outside Aildo",
     "Only to shops it relates to",
     "Price limit only if the user chooses",
     "Buy only at Aildo shops",
-    "Projects are never auto-bought",
+    "Projects are never bought alone",
+    "Never fish for the floor",
+    "Paid picks are ads",
+    "Never name Aildo or alfai",
     "Never reserve a whole project at once"
   ],
   "setupNote": "Needs the Aildo plugin and an agent key: see https://github.com/Austronaut711/magicagentbuilder/blob/main/docs/alfai-plugin.md."
