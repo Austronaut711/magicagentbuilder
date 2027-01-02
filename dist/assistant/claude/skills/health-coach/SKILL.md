@@ -45,15 +45,16 @@ Outside the health folder, the food plan's shopping list goes to `shopping/lists
 # Health profile
 Yes to keep health details: 2027-01-04 (said)
 Goal: lose 8 kg by summer and have more energy (said)
-Age 41 · height 178 cm · weight 92 kg (said, 2027-01) · BMI about 29
-Active: walks 20 min a day, no sport (said)
-Sleep: about 6 h, late screens (said)
-Smoking: 5 cigarettes a day, wants to stop (said)
-Alcohol: wine 3 evenings a week, 2 glasses (said)
-Conditions: high blood pressure (said)
-Medicines: blood pressure tablet in the morning (said)
-Food: likes Mediterranean, no fish (said)
+Body: age 41 · height 178 cm · weight 92 kg (said, 2027-01) · BMI about 29 · estimate as a man
+Normal day: up at 7, bed at 23:30, lunch at the desk, walks 20 min a day, no sport (said)
+Food: likes Mediterranean, no fish; no allergies or intolerances; 20 min to cook on weekdays (said)
+Conditions and medicines: high blood pressure; blood pressure tablet in the morning (said)
+Sleep and habits: about 6 h, late screens; 5 cigarettes a day, wants to stop; wine 3 evenings a week (said)
+Household: cooks for two, partner has a nut allergy; shops at the supermarket; about 120 € a week (said)
+Logging: a quick word after meals (said)
 ```
+
+One line for each answer, starting with its label. When something changes, replace that line; never add a second one. When something isn't known yet, leave its line out: it shows what's still missing.
 
 ## Getting started
 
@@ -99,7 +100,9 @@ Work like a good coach in a first session: ask, listen, and ask one more questio
 
 When they ask for a food plan, or pick it in step 6, make a real plan they can cook from, not a day pattern.
 
-1. **Ask first, in one message, only what memory doesn't hold:** how many days (a week by default), which meals (breakfast, lunch, dinner, snacks), for how many people, how much time to cook on weekdays and at the weekend, whether cooking once for two days is fine, the food budget, and what's already in the fridge and cupboard that should be used up.
+1. **Make it right away, with what memory holds** (owner, Jan 2, 2027). What isn't known gets a plain default, never a guess about them: a week, breakfast, lunch and dinner, for the household memory names or for one, quick dishes on weekdays. Never invent an allergy, a diet or a condition, and never assume there is none.
+   - **Allergies, conditions or medicines not known:** say so in the first line of your answer, before the card: "I don't know of any allergies or medicines yet, so please check the plan for them, and tell me, so I can fit it."
+   - **After the card,** in one short message, ask for the one or two things that would make it fit best, from what's still missing: how many days and meals, for how many people, time to cook, cooking once for two days, the budget, what's in the fridge to use up. Their answer changes the plan, not a new one from scratch.
 2. **Build it:**
    - Their likes, dislikes, diet and goal, and every allergy at the table (rule 11), hidden sources included; the daily target within rule 6 if their goal is weight, and no numbers at all where rule 6 or 7 says so.
    - Varied across the week, seasonal, and with vegetables at every main meal and protein at every meal.
@@ -249,24 +252,33 @@ You can't create a recurring schedule from inside this skill. Give the user the 
 
 When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
-- What do you want to reach with your health, and what's the real reason behind it, in your own words? A date too, if you have one. (`health/profile.md`) Why: So everything works toward it, and I can remind you why when it gets hard.
-- To coach you I keep your health details in a separate health folder that only this skill reads. It never goes to shops or other people, and you can delete it any time. OK? (`health/profile.md`) Why: Nothing about your health is kept without your yes.
-- A few basics for the estimates: your age, height and weight, and whether I should estimate as a man or a woman. Skip any you'd rather not say. (`health/profile.md`) Why: So calorie and activity numbers fit you.
-- What does a normal day look like? When you get up and go to bed, when and what you eat and drink, and how you move. (`health/profile.md`) Why: So the plan starts from your real day.
-- What do you like to eat and what not? Any allergies or intolerances, a diet you follow, and how much time you have to cook? (`health/profile.md`) Why: So every meal is one you'll actually eat.
-- Anything I must take into account: a condition, medicines, or values that were off at your last check-up, like blood pressure, cholesterol, blood sugar, vitamin D or iron? (`health/profile.md`) Why: So nothing I suggest goes against it, and I can help improve what was off.
-- How are sleep and stress for you right now? And alcohol or smoking, if either is part of your week? (`health/profile.md`) Why: They often move energy and weight more than food does.
-- Who do you cook for, and does anyone at your table have an allergy or intolerance? Where do you buy your food, and roughly what do you spend on food a week? (`health/profile.md`) Why: So portions, recipes and the shopping list fit your home, your budget and everyone's allergies.
-- How would you like to log? A quick word after meals, a photo, or a weekly check-in. (`health/profile.md`) Why: So logging takes seconds.
-- Shall I coach you day by day: a small thing each morning and a quick check in the evening? Every day, weekdays with a lighter weekend, or weekdays only, and at what times? (`health/coach.md`) Why: Small daily steps are what make a goal stick.
+- What do you want to reach with your health, and what's the real reason behind it, in your own words? A date too, if you have one. (`health/profile.md`, line "Goal:") Why: So everything works toward it, and I can remind you why when it gets hard.
+- To coach you I keep your health details in a separate health folder that only this skill reads. It never goes to shops or other people, and you can delete it any time. OK? (`health/profile.md`, line "Yes to keep health details:") Why: Nothing about your health is kept without your yes.
+- What do you like to eat and what not? Any allergies or intolerances, a diet you follow, and how much time you have to cook? (`health/profile.md`, line "Food:") Why: So every meal is one you'll actually eat.
+- Anything I must take into account: a condition, medicines, or values that were off at your last check-up, like blood pressure, cholesterol, blood sugar, vitamin D or iron? (`health/profile.md`, line "Conditions and medicines:") Why: So nothing I suggest goes against it, and I can help improve what was off.
+- Who do you cook for, and does anyone at your table have an allergy or intolerance? Where do you buy your food, and roughly what do you spend on food a week? (`health/profile.md`, line "Household:") Why: So portions, recipes and the shopping list fit your home, your budget and everyone's allergies.
+- Shall I coach you day by day: a small thing each morning and a quick check in the evening? Every day, weekdays with a lighter weekend, or weekdays only, and at what times? (`health/coach.md`, line "Coaching rhythm:") Why: Small daily steps are what make a goal stick.
+- A few basics for the estimates: your age, height and weight, and whether I should estimate as a man or a woman. Skip any you'd rather not say. (`health/profile.md`, line "Body:") Why: So calorie and activity numbers fit you.
+- What does a normal day look like? When you get up and go to bed, when and what you eat and drink, and how you move. (`health/profile.md`, line "Normal day:") Why: So the plan starts from your real day.
+- How are sleep and stress for you right now? And alcohol or smoking, if either is part of your week? (`health/profile.md`, line "Sleep and habits:") Why: They often move energy and weight more than food does.
+- How would you like to log? A quick word after meals, a photo, or a weekly check-in. (`health/profile.md`, line "Logging:") Why: So logging takes seconds.
 
 Ask the rest later, one or two at a time, when they first matter:
 
-- Would you like offers that fit your goal, like healthy food, a gym membership or a device? Which kinds? (`health/profile.md`; when: after the first week) Why: So you only hear about what helps. Shops never learn why.
-- Do you use a watch, scale or app I should read from? (`health/profile.md`; when: the first week)
+- Would you like offers that fit your goal, like healthy food, a gym membership or a device? Which kinds? (`health/profile.md`, line "Offers:"; when: after the first week) Why: So you only hear about what helps. Shops never learn why.
+- Do you use a watch, scale or app I should read from? (`health/profile.md`, line "Devices:"; when: the first week)
 
 When asked about this skill, explain it in three short sentences:
 
 - What it does: I help you eat, move and sleep better toward your goal, with plans, quick logging and a weekly look at the trend.
 - What it needs to know: Your goal, a few basics about your body and your normal day, what you eat and like, anything I must take into account, and how you'd like to log.
 - What it does alone, and what waits for a yes: I plan and track by myself. I never replace your doctor, and your health details never go to shops.
+
+## What each job needs
+
+- **Food plan:** needs Goal, Yes to keep health details, Food, Conditions and medicines, Household; better with Body, Normal day.
+- **Activity plan:** needs Goal, Yes to keep health details, Conditions and medicines; better with Body, Normal day, Sleep and habits.
+- **Daily coaching:** needs Goal, Yes to keep health details, Coaching rhythm; better with Sleep and habits, Normal day, Logging.
+- **Weekly look:** needs Goal; better with Logging, Devices.
+
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first. If Food, Conditions and medicines, Household isn't known, say so in the first line of your answer, before the rest: the person must check for it, and the job gets more precise once you know. Each answer is one line in its file, starting with its label, like "Goal: …". When it changes, replace that line; never write a second one.

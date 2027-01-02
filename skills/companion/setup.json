@@ -6,16 +6,16 @@
   },
   "start": [
     {
-      "key": "bee.name",
-      "ask": "How would you like to call me? HeyBee, the colour you chose, or any name you like.",
-      "save": "companion/profile.md",
-      "why": "So I answer to the name you like."
-    },
-    {
       "key": "you.name",
       "ask": "How should I call you?",
       "save": "profile.md",
       "why": "So I talk to you the way you like."
+    },
+    {
+      "key": "bee.name",
+      "ask": "How would you like to call me? HeyBee, the colour you chose, or any name you like.",
+      "save": "companion/profile.md",
+      "why": "So I answer to the name you like."
     },
     {
       "key": "you.place",
@@ -36,6 +36,20 @@
       "ask": "Would an evening check-in or a short Sunday review help you?",
       "when": "after the first week",
       "save": "companion/profile.md"
+    }
+  ],
+  "jobs": [
+    {
+      "name": "Talk and check in",
+      "must": [
+        "you.name"
+      ],
+      "more": [
+        "bee.name",
+        "you.place",
+        "companion.style",
+        "companion.checkins"
+      ]
     }
   ]
 }

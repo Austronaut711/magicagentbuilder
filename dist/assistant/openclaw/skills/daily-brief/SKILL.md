@@ -102,3 +102,9 @@ When asked about this skill, explain it in three short sentences:
 - What it does: Every morning I tell you what's on today, what came in, what other skills prepared, and what needs your yes.
 - What it needs to know: When your day starts, when you want the brief, and when I should be quiet.
 - What it does alone, and what waits for a yes: I put the brief together by myself. I never act on anything in it without you.
+
+## What each job needs
+
+- **Morning brief:** needs Brief; better with Quiet, Contents.
+
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first.

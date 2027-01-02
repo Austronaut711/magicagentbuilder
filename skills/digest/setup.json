@@ -43,5 +43,20 @@
       "when": "after the first few digests",
       "save": "digest/profile.md"
     }
+  ],
+  "jobs": [
+    {
+      "name": "Your digest",
+      "must": [
+        "digest.topics",
+        "digest.rhythm"
+      ],
+      "more": [
+        "digest.sources",
+        "digest.discover",
+        "digest.language",
+        "digest.form"
+      ]
+    }
   ]
 }

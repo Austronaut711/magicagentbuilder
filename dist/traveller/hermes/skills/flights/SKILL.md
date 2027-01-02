@@ -164,3 +164,9 @@ When asked about this skill, explain it in three short sentences:
 - What it does: I find the best way for you to fly, and I can watch a price for you.
 - What it needs to know: Where you fly from, the hours you like, and what comes first: cheap, quick or the best mix.
 - What it does alone, and what waits for a yes: I search, compare and watch prices by myself. I book only after your yes, and I never pay.
+
+## What each job needs
+
+- **Find flights:** needs Travel from; better with First, Hours, Class, Airlines, Airports, Loyalty.
+
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first.

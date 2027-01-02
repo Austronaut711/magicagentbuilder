@@ -43,5 +43,27 @@
       "when": "the first gift idea",
       "save": "gifts/profile.md"
     }
+  ],
+  "jobs": [
+    {
+      "name": "Gift ideas",
+      "must": [
+        "gifts.people",
+        "gifts.budget"
+      ],
+      "more": [
+        "gifts.tastes",
+        "gifts.kind"
+      ]
+    },
+    {
+      "name": "Reminders and prices",
+      "must": [
+        "gifts.remind"
+      ],
+      "more": [
+        "gifts.watch"
+      ]
+    }
   ]
 }

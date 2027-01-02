@@ -78,3 +78,9 @@ When asked about this skill, explain it in three short sentences:
 - What it does: I keep your appointments, spot clashes, find free time and remind you early enough to get there.
 - What it needs to know: Your calendar, if you have one. If not, I keep my own for you.
 - What it does alone, and what waits for a yes: I read and remind by myself. I add, move or cancel an appointment only after your yes.
+
+## What each job needs
+
+- **Keep the calendar:** needs Source; better with Work hours, Keep free, Lead time.
+
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first.

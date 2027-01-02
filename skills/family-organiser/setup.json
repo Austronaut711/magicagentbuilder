@@ -12,16 +12,16 @@
       "why": "So I can plan with everyone in mind and remember their dates."
     },
     {
-      "key": "home.type",
-      "ask": "Do you live in a house or an apartment?",
-      "save": "memory/home.md",
-      "why": "So household tips and reminders fit your home."
-    },
-    {
       "key": "family.organise",
       "ask": "What should I plan for the household: groceries, household things, a cleaner, gardener, nanny, pets?",
       "save": "family/profile.md",
       "why": "So I only take on what you want help with."
+    },
+    {
+      "key": "home.type",
+      "ask": "Do you live in a house or an apartment?",
+      "save": "memory/home.md",
+      "why": "So household tips and reminders fit your home."
     }
   ],
   "later": [
@@ -60,6 +60,24 @@
       "ask": "Want a family Hive, so you can plan things together?",
       "when": "after the first shared list",
       "save": "family/profile.md"
+    }
+  ],
+  "jobs": [
+    {
+      "name": "Run the household",
+      "must": [
+        "people.household",
+        "family.organise"
+      ],
+      "more": [
+        "home.type",
+        "family.kids",
+        "family.bills",
+        "family.contracts",
+        "family.seasonal",
+        "home.garden",
+        "family.hive"
+      ]
     }
   ]
 }

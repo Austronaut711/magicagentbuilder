@@ -1,5 +1,13 @@
 [
   {
+    "date": "2027-01-02",
+    "what": [
+      "Knows what each job needs, and asks for the most important things first.",
+      "Does what it can with what it knows, says what's missing, and asks for it.",
+      "Keeps each answer in one line, so nothing is saved twice."
+    ]
+  },
+  {
     "date": "2027-01-01",
     "what": [
       "Keeps to what a product must be, like \"without nuts\" or \"gluten-free\": it checks the ingredients and never swaps to one that breaks it."

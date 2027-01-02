@@ -518,3 +518,11 @@ When asked about this skill, explain it in three short sentences:
 - What it does: I plan your trips from the idea to coming home: getting there, where to stay, what to do, and reminders on the way.
 - What it needs to know: How you like to travel: who with, how you get there, and any loyalty cards.
 - What it does alone, and what waits for a yes: I search, compare and remind by myself. I book, change or cancel only after your yes, and I never pay.
+
+## What each job needs
+
+- **Plan a trip:** needs Travel from, With; better with How, Stay, Where, Rooms, Terms, Kind, Car, There.
+- **Flights:** needs Travel from; better with First, Hours, Class, Airlines, Airports, Loyalty.
+- **Trip ideas:** needs nothing first; better with Places, Ideas, Second home.
+
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first.

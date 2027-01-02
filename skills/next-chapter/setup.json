@@ -18,16 +18,16 @@
       "why": "So the steps fit where you really are."
     },
     {
-      "key": "chapter.when",
-      "ask": "How soon? Something to change quickly, a longer-term plan, or just thinking it through for now?",
-      "save": "nextchapter/compass.md",
-      "why": "So I go at your pace."
-    },
-    {
       "key": "chapter.matters",
       "ask": "What matters most to you right now? Time, money, security, meaning, people.",
       "save": "nextchapter/compass.md",
       "why": "So the options fit your life."
+    },
+    {
+      "key": "chapter.when",
+      "ask": "How soon? Something to change quickly, a longer-term plan, or just thinking it through for now?",
+      "save": "nextchapter/compass.md",
+      "why": "So I go at your pace."
     },
     {
       "key": "chapter.checkins",
@@ -48,6 +48,22 @@
       "ask": "What have you already tried, and what's holding you back?",
       "when": "the first plan",
       "save": "nextchapter/compass.md"
+    }
+  ],
+  "jobs": [
+    {
+      "name": "Plan the next chapter",
+      "must": [
+        "chapter.what",
+        "chapter.now",
+        "chapter.matters"
+      ],
+      "more": [
+        "chapter.when",
+        "chapter.skills",
+        "chapter.tried",
+        "chapter.checkins"
+      ]
     }
   ]
 }

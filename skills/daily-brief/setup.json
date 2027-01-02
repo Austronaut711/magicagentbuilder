@@ -25,5 +25,17 @@
       "when": "after the third brief",
       "save": "brief/profile.md"
     }
+  ],
+  "jobs": [
+    {
+      "name": "Morning brief",
+      "must": [
+        "rhythm.brief"
+      ],
+      "more": [
+        "rhythm.quiet",
+        "brief.contents"
+      ]
+    }
   ]
 }

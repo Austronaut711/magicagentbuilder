@@ -31,5 +31,18 @@
       "when": "the first reminder",
       "save": "calendar/profile.md"
     }
+  ],
+  "jobs": [
+    {
+      "name": "Keep the calendar",
+      "must": [
+        "calendar.source"
+      ],
+      "more": [
+        "calendar.work-hours",
+        "calendar.keep-free",
+        "calendar.lead-time"
+      ]
+    }
   ]
 }

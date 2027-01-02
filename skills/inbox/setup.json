@@ -31,5 +31,18 @@
       "when": "the first bill",
       "save": "inbox/profile.md"
     }
+  ],
+  "jobs": [
+    {
+      "name": "Sort the inbox",
+      "must": [
+        "inbox.source"
+      ],
+      "more": [
+        "inbox.vip",
+        "inbox.can-wait",
+        "inbox.bills"
+      ]
+    }
   ]
 }

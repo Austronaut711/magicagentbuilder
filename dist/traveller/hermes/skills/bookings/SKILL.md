@@ -174,8 +174,8 @@ The schedule can be a cron expression such as `0 8 * * 6` (Saturdays at 08:00) o
 
 When the user turns this skill on, ask these, a few at a time, and skip any whose answer is already in memory, and any whose "only if" doesn't hold:
 
-- Do you have favourite restaurants or places you book often? (`bookings/profile.md`) Why: So I can offer them first.
 - How many of you usually go, and at what time do you like to eat? (`bookings/profile.md`) Why: So I don't have to ask each time.
+- Do you have favourite restaurants or places you book often? (`bookings/profile.md`) Why: So I can offer them first.
 - Any cuisines you love, a price level you like, or food you avoid? (`bookings/profile.md`) Why: So I only suggest places that fit.
 
 Ask the rest later, one or two at a time, when they first matter:
@@ -193,3 +193,12 @@ When asked about this skill, explain it in three short sentences:
 - What it does: I book what you do locally: tables, rides, appointments, tickets and activities, and look after each booking until it's over.
 - What it needs to know: Your taste in restaurants, how you get around, and your regular places like your hairdresser or dentist.
 - What it does alone, and what waits for a yes: I search, suggest and remind by myself. I book, change or cancel only after your yes, and I never pay.
+
+## What each job needs
+
+- **Book a table:** needs Dining; better with Places, Food.
+- **Book an appointment:** needs Providers, Times; better with Rhythm, Home help.
+- **Tickets:** needs nothing first; better with Tickets.
+- **Rides:** needs Getting around; better with Ride app.
+
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first.

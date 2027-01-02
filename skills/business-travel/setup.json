@@ -51,5 +51,28 @@
       "only": "the company uses cost centres or projects",
       "save": "travel/policy.md"
     }
+  ],
+  "jobs": [
+    {
+      "name": "Plan a work trip",
+      "must": [
+        "you.travel-from",
+        "biztravel.policy"
+      ],
+      "more": [
+        "biztravel.loyalty",
+        "biztravel.seats",
+        "biztravel.places"
+      ]
+    },
+    {
+      "name": "Expenses",
+      "must": [
+        "biztravel.expenses"
+      ],
+      "more": [
+        "biztravel.cost-centre"
+      ]
+    }
   ]
 }

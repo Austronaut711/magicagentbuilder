@@ -77,5 +77,41 @@
       "when": "the first rate check",
       "save": "memory/accounts.md"
     }
+  ],
+  "jobs": [
+    {
+      "name": "Savings plan",
+      "must": [
+        "money.goal",
+        "money.risk"
+      ],
+      "more": [
+        "money.monthly",
+        "money.checkins",
+        "money.accounts"
+      ]
+    },
+    {
+      "name": "Cut fees",
+      "must": [
+        "money.fees"
+      ],
+      "more": [
+        "money.accounts",
+        "money.offers"
+      ]
+    },
+    {
+      "name": "Investing",
+      "must": [
+        "money.risk",
+        "money.residency"
+      ],
+      "more": [
+        "money.entity",
+        "money.investor",
+        "money.professional"
+      ]
+    }
   ]
 }

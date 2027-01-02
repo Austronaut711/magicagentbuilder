@@ -19,12 +19,6 @@
       "why": "So I can remind you in time. Service often goes by kilometres."
     },
     {
-      "key": "car.countries",
-      "ask": "Which countries do you drive in?",
-      "save": "mobility/profile.md",
-      "why": "So vignettes and toll passes never run out."
-    },
-    {
       "key": "car.costs",
       "ask": "What do you pay for the car regularly? Leasing or a loan, tax, insurance, and when each is due.",
       "save": "mobility/vehicles.md",
@@ -35,6 +29,12 @@
       "ask": "Do you also use the car for work?",
       "save": "mobility/profile.md",
       "why": "So I can keep a logbook and split costs between work and private."
+    },
+    {
+      "key": "car.countries",
+      "ask": "Which countries do you drive in?",
+      "save": "mobility/profile.md",
+      "why": "So vignettes and toll passes never run out."
     }
   ],
   "later": [
@@ -88,6 +88,50 @@
       "ask": "Do you have a transit pass or monthly ticket?",
       "when": "the first public transport question",
       "save": "mobility/profile.md"
+    }
+  ],
+  "jobs": [
+    {
+      "name": "Service and inspection",
+      "must": [
+        "car.vehicles",
+        "car.due"
+      ],
+      "more": [
+        "car.countries",
+        "car.tyres"
+      ]
+    },
+    {
+      "name": "Car costs",
+      "must": [
+        "car.vehicles",
+        "car.costs"
+      ],
+      "more": [
+        "car.bills"
+      ]
+    },
+    {
+      "name": "Work trips",
+      "must": [
+        "car.business"
+      ],
+      "more": [
+        "car.logbook"
+      ]
+    },
+    {
+      "name": "Getting around",
+      "must": [
+        "you.getting-around"
+      ],
+      "more": [
+        "car.parking",
+        "car.fuel",
+        "car.pass",
+        "car.rental"
+      ]
     }
   ]
 }

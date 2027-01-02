@@ -265,3 +265,9 @@ When asked about this skill, explain it in three short sentences:
 - What it does: I learn what you love and help you live it: picks that fit your taste, news about what you follow, and plans like tickets, a weekend trip or a tasting.
 - What it needs to know: What you're into, as broad as you like, then a few short rounds: what you do or follow, how far you'd go, roughly what it's worth to you, how you get things, who with, how often, and which apps to learn from. Skip anything.
 - What it does alone, and what waits for a yes: I look, pick and remind by myself. I buy, book or share nothing without your yes.
+
+## What each job needs
+
+- **Ideas for you:** needs What; better with Favourites, Do, Reach, Budget, With, Get, Sources, Often.
+
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first.

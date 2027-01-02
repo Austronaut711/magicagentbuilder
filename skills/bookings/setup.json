@@ -6,16 +6,16 @@
   },
   "start": [
     {
-      "key": "bookings.places",
-      "ask": "Do you have favourite restaurants or places you book often?",
-      "save": "bookings/profile.md",
-      "why": "So I can offer them first."
-    },
-    {
       "key": "bookings.dining",
       "ask": "How many of you usually go, and at what time do you like to eat?",
       "save": "bookings/profile.md",
       "why": "So I don't have to ask each time."
+    },
+    {
+      "key": "bookings.places",
+      "ask": "Do you have favourite restaurants or places you book often?",
+      "save": "bookings/profile.md",
+      "why": "So I can offer them first."
     },
     {
       "key": "bookings.food",
@@ -68,6 +68,45 @@
       "ask": "For tickets: where do you like to sit, and what do you usually spend?",
       "when": "the first tickets",
       "save": "bookings/profile.md"
+    }
+  ],
+  "jobs": [
+    {
+      "name": "Book a table",
+      "must": [
+        "bookings.dining"
+      ],
+      "more": [
+        "bookings.places",
+        "bookings.food"
+      ]
+    },
+    {
+      "name": "Book an appointment",
+      "must": [
+        "bookings.providers",
+        "bookings.times"
+      ],
+      "more": [
+        "bookings.rhythm",
+        "bookings.home-help"
+      ]
+    },
+    {
+      "name": "Tickets",
+      "must": [],
+      "more": [
+        "bookings.tickets"
+      ]
+    },
+    {
+      "name": "Rides",
+      "must": [
+        "you.getting-around"
+      ],
+      "more": [
+        "bookings.ride-app"
+      ]
     }
   ]
 }

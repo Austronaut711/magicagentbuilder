@@ -185,9 +185,9 @@ When the user turns this skill on, ask these, a few at a time, and skip any whos
 
 - Which car or cars do you have? Make, model, and petrol, diesel, hybrid or electric. (`mobility/vehicles.md`) Why: So reminders, fuel or charging fit each car.
 - When are the next service and inspection due, and roughly how many kilometres is it on? (`mobility/vehicles.md`) Why: So I can remind you in time. Service often goes by kilometres.
-- Which countries do you drive in? (`mobility/profile.md`) Why: So vignettes and toll passes never run out.
 - What do you pay for the car regularly? Leasing or a loan, tax, insurance, and when each is due. (`mobility/vehicles.md`) Why: So I remind you before each payment and show what the car costs you.
 - Do you also use the car for work? (`mobility/profile.md`) Why: So I can keep a logbook and split costs between work and private.
+- Which countries do you drive in? (`mobility/profile.md`) Why: So vignettes and toll passes never run out.
 
 Ask the rest later, one or two at a time, when they first matter:
 
@@ -205,3 +205,12 @@ When asked about this skill, explain it in three short sentences:
 - What it does: I look after your cars: service, inspection, tyres, tolls, parking, fuel and charging, and what the car costs you each month.
 - What it needs to know: Your cars, their next due dates, where you drive, what you pay regularly, and whether you drive for work.
 - What it does alone, and what waits for a yes: I keep dates, collect bills and remind by myself. I book, buy or pay nothing without your yes.
+
+## What each job needs
+
+- **Service and inspection:** needs Vehicles, Due; better with Countries, Tyres.
+- **Car costs:** needs Vehicles, Costs; better with Bills.
+- **Work trips:** needs Business; better with Logbook.
+- **Getting around:** needs Getting around; better with Parking, Fuel, Pass, Rental.
+
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first.

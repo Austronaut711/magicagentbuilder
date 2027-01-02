@@ -12,16 +12,16 @@
       "why": "So I can plan with everyone in mind and remember their dates."
     },
     {
-      "key": "you.work",
-      "ask": "Is this for your private life only, or also for your work or business?",
-      "save": "profile.md",
-      "why": "So I know whether to help with work things too."
-    },
-    {
       "key": "you.goals",
       "ask": "What should I help you with most right now?",
       "save": "memory.md",
       "why": "So I start with what matters most to you."
+    },
+    {
+      "key": "you.work",
+      "ask": "Is this for your private life only, or also for your work or business?",
+      "save": "profile.md",
+      "why": "So I know whether to help with work things too."
     }
   ],
   "later": [
@@ -36,6 +36,20 @@
       "ask": "Here's what I know about you now. Anything wrong or missing?",
       "when": "day 7",
       "save": "memory.md"
+    }
+  ],
+  "jobs": [
+    {
+      "name": "Know you",
+      "must": [
+        "people.household",
+        "you.goals"
+      ],
+      "more": [
+        "you.work",
+        "people.close",
+        "memory.recap"
+      ]
     }
   ]
 }

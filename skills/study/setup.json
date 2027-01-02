@@ -13,12 +13,6 @@
   ],
   "start": [
     {
-      "key": "study.help",
-      "ask": "Where would help make the biggest difference for you? Staying on top of deadlines, revising for exams, understanding the material, or keeping motivated?",
-      "save": "study/profile.md",
-      "why": "So we start where it helps you most."
-    },
-    {
       "key": "study.what",
       "ask": "What are you studying, and where?",
       "save": "study/profile.md",
@@ -30,6 +24,19 @@
       "area": "deadlines",
       "save": "study/deadlines.md",
       "why": "So I can plan back from them."
+    },
+    {
+      "key": "study.time",
+      "ask": "How many hours a week can you study, and when?",
+      "area": "exams",
+      "save": "study/profile.md",
+      "why": "So the plan fits your week."
+    },
+    {
+      "key": "study.help",
+      "ask": "Where would help make the biggest difference for you? Staying on top of deadlines, revising for exams, understanding the material, or keeping motivated?",
+      "save": "study/profile.md",
+      "why": "So we start where it helps you most."
     },
     {
       "key": "study.exams",
@@ -44,13 +51,6 @@
       "area": "understanding",
       "save": "study/profile.md",
       "why": "So I prepare it that way."
-    },
-    {
-      "key": "study.time",
-      "ask": "How many hours a week can you study, and when?",
-      "area": "exams",
-      "save": "study/profile.md",
-      "why": "So the plan fits your week."
     },
     {
       "key": "study.motivation",
@@ -72,6 +72,24 @@
       "ask": "Do you study with others I should plan with?",
       "when": "the first group session",
       "save": "study/profile.md"
+    }
+  ],
+  "jobs": [
+    {
+      "name": "Study plan",
+      "must": [
+        "study.what",
+        "study.dates",
+        "study.time"
+      ],
+      "more": [
+        "study.exams",
+        "study.how",
+        "study.motivation",
+        "study.help",
+        "study.partners",
+        "study.portal"
+      ]
     }
   ]
 }

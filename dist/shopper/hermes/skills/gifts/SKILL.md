@@ -182,3 +182,10 @@ When asked about this skill, explain it in three short sentences:
 - What it does: I remember the people you give to, suggest ideas in time and within budget, and buy at the best moment.
 - What it needs to know: Who you give to, your budget, and how early I should remind you.
 - What it does alone, and what waits for a yes: I remember, suggest and watch prices by myself. I buy only after your yes.
+
+## What each job needs
+
+- **Gift ideas:** needs People, Budget; better with Tastes, Kind.
+- **Reminders and prices:** needs Remind; better with Watch.
+
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first.

@@ -26,29 +26,10 @@
       "why": "So I build a template for each kind and plan the next one faster."
     },
     {
-      "key": "events.team",
-      "ask": "Who plans with you, and who decides? A partner, colleagues, a team, volunteers?",
-      "save": "events/profile.md",
-      "why": "So I can share tasks and keep the right people in the loop."
-    },
-    {
-      "key": "events.invite",
-      "ask": "How do you usually invite people: a message, an email, a card, or a page they sign up on? Any regular guest lists, like the team or the family?",
-      "save": "events/profile.md",
-      "why": "So invites go the way your guests expect, to the right list."
-    },
-    {
       "key": "events.sizes",
       "ask": "How big are they usually, and are some public or with tickets?",
       "save": "events/profile.md",
       "why": "So each event gets only the parts its size needs.",
-      "only": "they plan for work, for clients, or often"
-    },
-    {
-      "key": "events.suppliers",
-      "ask": "Which venues, caterers, DJs, photographers or hire companies do you work with regularly?",
-      "save": "events/suppliers.md",
-      "why": "So I ask them first and keep their terms in one place.",
       "only": "they plan for work, for clients, or often"
     },
     {
@@ -64,6 +45,25 @@
       "save": "events/clients.md",
       "area": "events for clients",
       "why": "So each client has their events, quotes and invoices together."
+    },
+    {
+      "key": "events.team",
+      "ask": "Who plans with you, and who decides? A partner, colleagues, a team, volunteers?",
+      "save": "events/profile.md",
+      "why": "So I can share tasks and keep the right people in the loop."
+    },
+    {
+      "key": "events.invite",
+      "ask": "How do you usually invite people: a message, an email, a card, or a page they sign up on? Any regular guest lists, like the team or the family?",
+      "save": "events/profile.md",
+      "why": "So invites go the way your guests expect, to the right list."
+    },
+    {
+      "key": "events.suppliers",
+      "ask": "Which venues, caterers, DJs, photographers or hire companies do you work with regularly?",
+      "save": "events/suppliers.md",
+      "why": "So I ask them first and keep their terms in one place.",
+      "only": "they plan for work, for clients, or often"
     },
     {
       "key": "events.company",
@@ -121,7 +121,8 @@
       "key": "events.food",
       "ask": "Do you usually ask guests about allergies and what they don't eat, and should I add that to the invite?",
       "when": "the first invite with food",
-      "save": "events/profile.md"
+      "save": "events/profile.md",
+      "safety": true
     },
     {
       "key": "events.thanks",
@@ -134,6 +135,53 @@
       "ask": "What went well and what would you change next time?",
       "when": "a few days after an event",
       "save": "events/lessons.md"
+    }
+  ],
+  "jobs": [
+    {
+      "name": "Plan an event",
+      "must": [
+        "events.role",
+        "events.kinds",
+        "events.sizes",
+        "events.budget"
+      ],
+      "more": [
+        "events.team",
+        "events.invite",
+        "events.suppliers",
+        "events.recurring",
+        "events.hire",
+        "events.acts",
+        "events.helpers",
+        "events.stay"
+      ]
+    },
+    {
+      "name": "Food for the guests",
+      "must": [
+        "events.food"
+      ],
+      "more": []
+    },
+    {
+      "name": "Quotes and invoices",
+      "must": [
+        "events.clients"
+      ],
+      "more": [
+        "events.company",
+        "events.club"
+      ]
+    },
+    {
+      "name": "After the event",
+      "must": [],
+      "more": [
+        "events.thanks",
+        "events.review",
+        "events.brand"
+      ]
     }
   ]
 }

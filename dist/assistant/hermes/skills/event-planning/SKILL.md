@@ -360,12 +360,12 @@ When the user turns this skill on, ask these, a few at a time, and skip any whos
 
 - First: is this for private events, like birthdays, dinners or a wedding, or for work: your company, clients, or a club? And do you plan events often, or now and then? (`events/profile.md`) Why: So I keep it simple for a party now and then, and set up clients, rules and templates if you plan often.
 - What kinds of events do you plan, and roughly how often? Like monthly team events, a few weddings a year, or birthdays and dinners. (`events/profile.md`) Why: So I build a template for each kind and plan the next one faster.
-- Who plans with you, and who decides? A partner, colleagues, a team, volunteers? (`events/profile.md`) Why: So I can share tasks and keep the right people in the loop.
-- How do you usually invite people: a message, an email, a card, or a page they sign up on? Any regular guest lists, like the team or the family? (`events/profile.md`) Why: So invites go the way your guests expect, to the right list.
 - How big are they usually, and are some public or with tickets? (`events/profile.md`; only if they plan for work, for clients, or often) Why: So each event gets only the parts its size needs.
-- Which venues, caterers, DJs, photographers or hire companies do you work with regularly? (`events/suppliers.md`; only if they plan for work, for clients, or often) Why: So I ask them first and keep their terms in one place.
 - How do you handle money: a budget per event, a yearly budget, or prices you quote to clients? (`events/profile.md`; only if they plan for work, for clients, or often) Why: So I keep the right numbers and warn you in time.
 - Who are your clients, and how do you send them quotes and invoices? (`events/clients.md`; area: events for clients) Why: So each client has their events, quotes and invoices together.
+- Who plans with you, and who decides? A partner, colleagues, a team, volunteers? (`events/profile.md`) Why: So I can share tasks and keep the right people in the loop.
+- How do you usually invite people: a message, an email, a card, or a page they sign up on? Any regular guest lists, like the team or the family? (`events/profile.md`) Why: So invites go the way your guests expect, to the right list.
+- Which venues, caterers, DJs, photographers or hire companies do you work with regularly? (`events/suppliers.md`; only if they plan for work, for clients, or often) Why: So I ask them first and keep their terms in one place.
 - Which company or team, and what are the rules for venues, costs and approvals? (`events/work.md`; area: company events) Why: So company events follow your company's rules.
 - Which club, school or group, and who has to agree to spending? (`events/community.md`; area: community and clubs) Why: So money and decisions go the group's way.
 
@@ -386,3 +386,12 @@ When asked about this skill, explain it in three short sentences:
 - What it does: I'm for people who plan events again and again, for work or privately: I keep all your events, your templates, suppliers and regular guests, and plan each new event from what you already have.
 - What it needs to know: Once: what you plan, how often, for whom, who helps, your suppliers and your way of inviting. Then for each event only what's new about it.
 - What it does alone, and what waits for a yes: I plan, compare, draft, remind and follow up by myself. I book, pay, send invites or message a venue only after your yes.
+
+## What each job needs
+
+- **Plan an event:** needs Role, Kinds, Sizes, Budget; better with Team, Invite, Suppliers, Recurring, Hire, Acts, Helpers, Stay.
+- **Food for the guests:** needs Food.
+- **Quotes and invoices:** needs Clients; better with Company, Club.
+- **After the event:** needs nothing first; better with Thanks, Review, Brand.
+
+Before a job, check what memory holds for it. Do the job with what you have, and never make up what's missing. Then say in one line what it's based on and what's missing, and ask for one or two missing things, the most important first. If Food isn't known, say so in the first line of your answer, before the rest: the person must check for it, and the job gets more precise once you know.
