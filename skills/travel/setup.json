@@ -10,7 +10,12 @@
       "label": "Travel from",
       "ask": "Where do you usually start your trips from? Your home airport or station, or several.",
       "save": "profile.md",
-      "why": "So I search from the right place every time."
+      "why": "So I search from the right place every time.",
+      "also": [
+        "Home airport",
+        "Airport",
+        "Starts from"
+      ]
     },
     {
       "key": "travel.with",

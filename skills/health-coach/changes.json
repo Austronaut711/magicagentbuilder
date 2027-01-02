@@ -4,7 +4,8 @@
     "what": [
       "Knows what each job needs, and asks for the most important things first.",
       "Does what it can with what it knows, says what's missing, and asks for it.",
-      "Keeps each answer in one line, so nothing is saved twice."
+      "Keeps each answer in one line, so nothing is saved twice.",
+      "Counts an answer also when it's written in other words, like height or allergies on a line of their own."
     ]
   },
   {

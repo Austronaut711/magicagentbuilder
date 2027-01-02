@@ -62,6 +62,9 @@ function checkSetup(dir, s) {
     if (q.label !== undefined && (typeof q.label !== "string" || !/^[A-Za-z][A-Za-z0-9 '-]{0,29}$/.test(q.label)))
       out.push(`${dir}: setup ${q.key}: label must be 1-30 letters, digits, spaces`);
     if (q.safety !== undefined && q.safety !== true) out.push(`${dir}: setup ${q.key}: safety can only be true`);
+    // Other words a line of it may start with ("Height" for "Body"): they count as it, and are moved into its line.
+    if (q.also !== undefined && !(Array.isArray(q.also) && q.also.length <= 8 && q.also.every((w) => typeof w === "string" && /^[A-Za-z][A-Za-z0-9 '-]{0,29}$/.test(w))))
+      out.push(`${dir}: setup ${q.key}: also must list up to 8 words like labels`);
   }
   // Every question has a label: the tick on the skill page comes from its line (owner, Jan 2, 2027).
   for (const q of [...(s.start ?? []), ...(s.later ?? [])]) {

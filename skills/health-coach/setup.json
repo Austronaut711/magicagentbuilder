@@ -10,7 +10,11 @@
       "ask": "What do you want to reach with your health, and what's the real reason behind it, in your own words? A date too, if you have one.",
       "save": "health/profile.md",
       "why": "So everything works toward it, and I can remind you why when it gets hard.",
-      "label": "Goal"
+      "label": "Goal",
+      "also": [
+        "Goals",
+        "Why"
+      ]
     },
     {
       "key": "health.yes",
@@ -25,7 +29,14 @@
       "save": "health/profile.md",
       "why": "So every meal is one you'll actually eat.",
       "safety": true,
-      "label": "Food"
+      "label": "Food",
+      "also": [
+        "Allergies",
+        "Intolerances",
+        "Diet",
+        "Likes",
+        "Dislikes"
+      ]
     },
     {
       "key": "health.care",
@@ -33,7 +44,12 @@
       "save": "health/profile.md",
       "why": "So nothing I suggest goes against it, and I can help improve what was off.",
       "safety": true,
-      "label": "Conditions and medicines"
+      "label": "Conditions and medicines",
+      "also": [
+        "Conditions",
+        "Medicines",
+        "Medication"
+      ]
     },
     {
       "key": "health.home",
@@ -41,7 +57,11 @@
       "save": "health/profile.md",
       "why": "So portions, recipes and the shopping list fit your home, your budget and everyone's allergies.",
       "safety": true,
-      "label": "Household"
+      "label": "Household",
+      "also": [
+        "Budget",
+        "Shops at"
+      ]
     },
     {
       "key": "health.coaching",
@@ -55,21 +75,39 @@
       "ask": "A few basics for the estimates: your age, height and weight, and whether I should estimate as a man or a woman. Skip any you'd rather not say.",
       "save": "health/profile.md",
       "why": "So calorie and activity numbers fit you.",
-      "label": "Body"
+      "label": "Body",
+      "also": [
+        "Age",
+        "Height",
+        "Weight",
+        "Sex",
+        "BMI"
+      ]
     },
     {
       "key": "health.day",
       "ask": "What does a normal day look like? When you get up and go to bed, when and what you eat and drink, and how you move.",
       "save": "health/profile.md",
       "why": "So the plan starts from your real day.",
-      "label": "Normal day"
+      "label": "Normal day",
+      "also": [
+        "Active",
+        "Activity",
+        "Routine"
+      ]
     },
     {
       "key": "health.habits",
       "ask": "How are sleep and stress for you right now? And alcohol or smoking, if either is part of your week?",
       "save": "health/profile.md",
       "why": "They often move energy and weight more than food does.",
-      "label": "Sleep and habits"
+      "label": "Sleep and habits",
+      "also": [
+        "Sleep",
+        "Smoking",
+        "Alcohol",
+        "Stress"
+      ]
     },
     {
       "key": "health.log",
