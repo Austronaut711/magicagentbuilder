@@ -25,7 +25,7 @@ Not here: flights, trains, long-distance buses, ferries, stays and rental cars. 
 
 ## Rules
 
-1. **Never book without a yes.** Book, move or cancel only after the user says yes to that exact booking. Auto-buy never applies to bookings. A watch, a reminder or a page never books by itself.
+1. **Never book without a yes.** Book, move or cancel only after the user says yes to that exact booking. Standing orders from the shopping skill never apply to bookings. A watch, a reminder or a page never books by itself.
 2. **Say it before the yes.** Before asking, say in one natural sentence what will be booked: the place, the day and time, for how many, and any cost that may come later (a deposit, a no-show or late-cancel fee), or that it's free. "A table for four at Tasca, this Saturday at eight. Free to cancel until Friday, 20 euro if you don't show up. Shall I book it?" If you don't know whether it can cost something, say so, and let the user check the page before saying yes.
 3. **Never pay.** If a deposit, prepayment or ticket price has to be paid, say the amount and hand the payment step to the user (their app, the payment page, or the approval their agent asks for). Never enter card or bank details.
 4. **Say what you can do.** If you have no way to place this booking (no Aildo route, no booking tool for that place), say so before the user decides: give the booking link with the details to enter, or the phone number with a short script. Never say a booking is made until the place, the platform or the Aildo agent confirmed it.

@@ -2,6 +2,17 @@
   {
     "date": "2027-01-02",
     "what": [
+      "At shops with a verified agent: asks every condition, from VAT and shipping to returns and warranty, and keeps where each fact came from.",
+      "Compares what you really pay and when it arrives, shows a short table, and says which one it would take.",
+      "Negotiates fairly, uses your coupons and the shop's extras, and keeps every signed receipt with the order.",
+      "Buy now or wait: watches a target price with you, and notes the price before a sale to spot fake deals.",
+      "A refill list with a highest price per item; buys alone only for an item you set up, never above its price.",
+      "Follows the order, hands problems to Returns with the receipts, and asks once how it went."
+    ]
+  },
+  {
+    "date": "2027-01-02",
+    "what": [
       "Knows what each job needs, and asks for the most important things first.",
       "Does what it can with what it knows, says what's missing, and asks for it.",
       "Keeps each answer in one line, so nothing is saved twice."

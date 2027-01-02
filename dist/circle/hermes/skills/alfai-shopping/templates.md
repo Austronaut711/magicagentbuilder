@@ -83,13 +83,6 @@ Values: <sustainable, made in the EU, second-hand is fine, ...>
 Negotiation: <none, gentle, firm>
 Not-yet-certified shops: no
 
-## Auto-buy
-On: no
-Up to: <amount> per order
-Monthly cap: <amount>
-For: routine list only
-Shops: certified Aildo shops
-
 ## Routine
 Rhythm: weekly, Saturday 08:00
 Budget: <amount> per week
@@ -130,9 +123,21 @@ How often: <as they come, daily digest, weekly digest>
 Share wishes with related shops: no
 ```
 
+## Refill list layout
+
+Write `shopping/refills.md` in this layout, one line per item:
+
+```markdown
+# Refills
+- Espresso beans, Nordlicht Espresso Roast 1 kg · every 3 weeks · last 2026-12-12 · max €25 · offers first
+- Dishwasher tabs, any brand, 60 pack · every 6 weeks · last 2026-11-28 · max €12 · buy alone at Nordlicht Haushalt
+- Contact lenses, daily, -2.25, 90 pack · every 3 months · last 2026-10-05 · max €70 · offers first
+```
+
 `shopping/log.md` has one line per proposal or hold:
 
 ```markdown
 - 2026-12-12 · routine · Nordlicht Kaffee · Espresso Roast 1 kg · €23.66 · proposed
-- 2026-12-12 · routine · Nordlicht Kaffee · Espresso Roast 1 kg · €23.66 · held · tx_123
+- 2026-12-12 · routine · Nordlicht Kaffee · Espresso Roast 1 kg · €23.66 · held · tx_123 · receipts r_41, r_42
+- 2026-12-16 · routine · Nordlicht Kaffee · delivered on time, picked for free returns · good
 ```

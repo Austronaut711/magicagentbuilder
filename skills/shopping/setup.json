@@ -28,9 +28,9 @@
     {
       "key": "shop.refills",
       "label": "Refills",
-      "ask": "What runs out regularly? And may I reorder it on my own, within a limit per item?",
+      "ask": "What runs out regularly? For each: the usual product and size, how often it runs out, your highest price, and whether I show you offers first or may buy it alone within that price.",
       "area": "everyday",
-      "save": "shopping/profile.md",
+      "save": "shopping/refills.md",
       "why": "So you never run out, and nothing is bought above your limit."
     },
     {
